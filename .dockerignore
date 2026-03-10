@@ -1,0 +1,11 @@
+.git
+.gitignore
+.next
+.docker
+node_modules
+npm-debug.log
+README.md
+.env*
+*.md
+.vscode
+.idea

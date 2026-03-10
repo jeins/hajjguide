@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 40 33% 98%;
+        --foreground: 220 20% 25%;
+        --card: 0 0% 100%;
+        --card-foreground: 220 20% 25%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 220 20% 25%;
+        --secondary: 180 20% 95%;
+        --secondary-foreground: 220 15% 35%;
+        --muted: 180 15% 94%;
+        --muted-foreground: 220 10% 50%;
+        --accent: 174 60% 95%;
+        --accent-foreground: 174 60% 30%;
+        --destructive: 0 65% 60%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 180 15% 90%;
+        --input: 180 15% 92%;
+        --ring: 174 60% 45%;
+        --radius: 0.75rem;
+    }
+
+    .dark {
+        --background: 220 25% 10%;
+        --foreground: 180 15% 95%;
+        --card: 220 25% 14%;
+        --card-foreground: 180 15% 95%;
+        --popover: 220 25% 14%;
+        --popover-foreground: 180 15% 95%;
+        --secondary: 220 20% 18%;
+        --secondary-foreground: 180 15% 90%;
+        --muted: 220 20% 20%;
+        --muted-foreground: 180 10% 60%;
+        --accent: 174 40% 20%;
+        --accent-foreground: 174 60% 80%;
+        --destructive: 0 60% 45%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 220 20% 20%;
+        --input: 220 20% 22%;
+        --ring: 174 60% 45%;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground antialiased;
+        font-feature-settings:
+            'rlig' 1,
+            'calt' 1;
+    }
+}
+
+/* Mobile-first utilities */
+@layer utilities {
+    .safe-bottom {
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .safe-top {
+        padding-top: env(safe-area-inset-top);
+    }
+
+    /* Hide scrollbar but keep functionality */
+    .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+    }
+}
