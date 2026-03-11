@@ -24,7 +24,7 @@ export default function LocaleHome({ params }: { params: { locale: string } }) {
 
     return (
         <div className="container mx-auto px-4 py-6 pb-24">
-            <DateTimeDisplay locale={locale} />
+            <DateTimeDisplay />
             <h1 className="text-2xl font-semibold mt-4 mb-2">
                 {t('welcome', locale)}
             </h1>

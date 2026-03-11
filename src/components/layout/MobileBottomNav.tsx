@@ -20,7 +20,15 @@ export function MobileBottomNav({ locale }: { locale: string }) {
                 <div className="flex items-center justify-around py-2">
                     {navItems.map((item) => {
                         const href = `/${locale}/${item.href}`;
-                        const isActive = pathname === href;
+                        const normalizedPathname =
+                            pathname.endsWith('/') && pathname.length > 1
+                                ? pathname.slice(0, -1)
+                                : pathname;
+                        const normalizedHref =
+                            href.endsWith('/') && href.length > 1
+                                ? href.slice(0, -1)
+                                : href;
+                        const isActive = normalizedPathname === normalizedHref;
                         return (
                             <Link
                                 key={href}

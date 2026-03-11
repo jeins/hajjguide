@@ -2,7 +2,6 @@
 
 import { Sparkles } from 'lucide-react';
 import { t } from '@/lib/i18n';
-import { useState } from 'react';
 import { CompactDateDisplay } from '@/components/features';
 
 const LANG_OPTIONS = [
