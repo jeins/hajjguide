@@ -1,4 +1,5 @@
 # PROMPT 02 — Admin Control Panel
+
 ## Haji Guidance 2026 · JSON Content Manager
 
 ---
@@ -88,6 +89,7 @@ interface AdminAuthState {
 ```
 
 **Rules:**
+
 1. Compare against `import.meta.env.VITE_ADMIN_PASSWORD`
 2. Success → `isAuthenticated: true` in Zustand
 3. Failure → `loginError: 'Password salah. Coba lagi.'`
@@ -140,11 +142,13 @@ interface AdminAuthState {
 ```
 
 ### `ProtectedAdminRoute.tsx`:
+
 - Not authenticated → redirect to `/#/admin/login`
 - Authenticated → render `<Outlet />`
 - **Does NOT render** `BottomNav` or `TopBar` from the main app
 
 ### ⚠️ Admin Must NOT Be Visible From Main App UI:
+
 - **No link, button, or menu item** in the main app points to `/admin`
 - Admin is accessed **only by directly visiting** `/#/admin` in the browser
 - Do not add any admin entry point to `BottomNav`, `TopBar`, `HomePage`, or any other main app component
@@ -163,7 +167,7 @@ The admin sidebar must **dynamically discover** all `.json` files in `public/dat
 const JSON_FILE_MANIFEST = import.meta.glob('/public/data/*.json', {
   eager: false,
   query: '?url',
-  import: 'default'
+  import: 'default',
 })
 
 // Step 2: Extract metadata from paths
@@ -174,22 +178,22 @@ const JSON_FILE_MANIFEST = import.meta.glob('/public/data/*.json', {
 
 ```typescript
 interface DataFile {
-  key: string        // "doa"
-  filename: string   // "doa.json"
-  path: string       // "/data/doa.json" (public URL)
-  itemCount: number | null  // null until loaded
+  key: string // "doa"
+  filename: string // "doa.json"
+  path: string // "/data/doa.json" (public URL)
+  itemCount: number | null // null until loaded
 }
 
 interface UseDataFilesReturn {
   files: DataFile[]
   activeFile: DataFile | null
-  activeData: unknown          // current parsed JSON in editor
+  activeData: unknown // current parsed JSON in editor
   isLoading: boolean
   error: string | null
-  isDirty: boolean             // true when editor has unsaved changes
+  isDirty: boolean // true when editor has unsaved changes
   selectFile: (key: string) => Promise<void>
-  loadFile: (key: string) => Promise<void>   // explicit Load button action
-  saveFile: (key: string, data: unknown) => Promise<void>  // explicit Save button action
+  loadFile: (key: string) => Promise<void> // explicit Load button action
+  saveFile: (key: string, data: unknown) => Promise<void> // explicit Save button action
   updateActiveData: (newData: unknown) => void
 }
 ```
@@ -236,6 +240,7 @@ User clicks [Load] button
 ```
 
 ### Mobile fallback (≤768px):
+
 - Sidebar → horizontal scrollable tab strip at top
 - Editor takes full width below
 
@@ -246,6 +251,7 @@ User clicks [Load] button
 The admin panel has **only two primary actions**. No upload, no download, no copy-to-clipboard.
 
 ### `[Load]` Button:
+
 - Located in the editor header area
 - Fetches the selected file fresh from disk (`cache: 'no-store'`)
 - **If `isDirty = true`** → show `UnsavedWarningDialog` before loading (see below)
@@ -254,6 +260,7 @@ The admin panel has **only two primary actions**. No upload, no download, no cop
 - On error: inline error message `"Gagal memuat file. Coba lagi."`
 
 ### `[💾 Save]` Button:
+
 - Located in the editor header area, right-aligned
 - Saves the current editor state **back to the file on disk**
 - Uses the **File System Access API** (`window.showSaveFilePicker`) with fallback:
@@ -268,7 +275,7 @@ async function saveFile(filename: string, data: unknown): Promise<void> {
     try {
       const fileHandle = await window.showSaveFilePicker({
         suggestedName: filename,
-        types: [{ description: 'JSON File', accept: { 'application/json': ['.json'] } }]
+        types: [{ description: 'JSON File', accept: { 'application/json': ['.json'] } }],
       })
       const writable = await fileHandle.createWritable()
       await writable.write(blob)
@@ -276,7 +283,7 @@ async function saveFile(filename: string, data: unknown): Promise<void> {
       // Show success toast: "✓ doa.json berhasil disimpan"
       return
     } catch (err) {
-      if ((err as Error).name === 'AbortError') return  // user cancelled
+      if ((err as Error).name === 'AbortError') return // user cancelled
       // Fall through to download fallback
     }
   }
@@ -288,7 +295,7 @@ async function saveFile(filename: string, data: unknown): Promise<void> {
   a.download = filename
   a.click()
   URL.revokeObjectURL(url)
-  
+
   // Show fallback notice toast:
   // "File diunduh. Letakkan ke public/data/ lalu klik Load untuk memperbarui."
 }
@@ -307,6 +314,7 @@ async function saveFile(filename: string, data: unknown): Promise<void> {
 ## ⚠️ UNSAVED CHANGES WARNING — `UnsavedWarningDialog.tsx`
 
 Triggered when:
+
 1. User clicks `[Load]` while `isDirty = true`
 2. User clicks a different file in the sidebar while `isDirty = true`
 3. User clicks `[Logout]` while `isDirty = true`
@@ -332,6 +340,7 @@ Triggered when:
 - Must be a proper modal overlay (not browser `confirm()`)
 
 ### `isDirty` Indicators:
+
 - Orange dot `●` next to filename in sidebar
 - Editor header subtitle: `"● Perubahan belum disimpan"` in orange
 - Save button highlighted (primary teal style) when dirty
@@ -345,20 +354,28 @@ Triggered when:
 ```typescript
 export function deepClone<T>(value: T): T
 export function isObject(value: unknown): value is Record<string, unknown>
-export function getType(value: unknown): 'object' | 'array' | 'string' | 'number' | 'boolean' | 'null'
+export function getType(
+  value: unknown
+): 'object' | 'array' | 'string' | 'number' | 'boolean' | 'null'
 export function createDefaultValue(type: string): unknown
 export function pathToString(path: (string | number)[]): string
 export function getValueAtPath(root: unknown, path: (string | number)[]): unknown
 export function setValueAtPath(root: unknown, path: (string | number)[], newValue: unknown): unknown
 export function deleteAtPath(root: unknown, path: (string | number)[]): unknown
 export function renameKeyAtPath(root: unknown, path: (string | number)[], newKey: string): unknown
-export function reorderInParent(root: unknown, parentPath: (string | number)[], fromIndex: number, toIndex: number): unknown
+export function reorderInParent(
+  root: unknown,
+  parentPath: (string | number)[],
+  fromIndex: number,
+  toIndex: number
+): unknown
 export function collectCollapsiblePaths(value: unknown): Record<string, boolean>
 export function isArabicText(text: unknown): boolean
 export function isArabicField(label: unknown, path?: (string | number)[]): boolean
 ```
 
 ### `NodeRenderer.tsx` — Supports:
+
 - Collapse/expand toggle for objects and arrays
 - Type badge per node
 - Arabic auto-detect → `dir="rtl"` + Amiri font
@@ -369,14 +386,14 @@ export function isArabicField(label: unknown, path?: (string | number)[]): boole
 
 ### `PrimitiveEditor.tsx`:
 
-| Type | Input |
-|---|---|
-| `string` (< 80 chars) | `<input type="text">` |
-| `string` (≥ 80 chars) | `<textarea rows={3}>` |
-| `string` (Arabic) | `<textarea dir="rtl" font-family="Amiri">` |
-| `number` | `<input type="number">` |
-| `boolean` | Toggle switch |
-| `null` | Read-only badge: `"null"` |
+| Type                  | Input                                      |
+| --------------------- | ------------------------------------------ |
+| `string` (< 80 chars) | `<input type="text">`                      |
+| `string` (≥ 80 chars) | `<textarea rows={3}>`                      |
+| `string` (Arabic)     | `<textarea dir="rtl" font-family="Amiri">` |
+| `number`              | `<input type="number">`                    |
+| `boolean`             | Toggle switch                              |
+| `null`                | Read-only badge: `"null"`                  |
 
 ---
 
@@ -404,11 +421,24 @@ export function isArabicField(label: unknown, path?: (string | number)[]): boole
   z-index: 50;
 }
 
-.json-key  { color: var(--color-primary); font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; }
-.json-str  { color: #16a34a; }
-.json-num  { color: #2563eb; }
-.json-bool { color: #9333ea; }
-.json-null { color: var(--color-text-faint); }
+.json-key {
+  color: var(--color-primary);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  font-weight: 500;
+}
+.json-str {
+  color: #16a34a;
+}
+.json-num {
+  color: #2563eb;
+}
+.json-bool {
+  color: #9333ea;
+}
+.json-null {
+  color: var(--color-text-faint);
+}
 ```
 
 > Add `JetBrains Mono` from Google Fonts.
@@ -427,7 +457,7 @@ interface AdminStore {
   setAuthenticated: (val: boolean) => void
   incrementFailedAttempts: () => void
   resetFailedAttempts: () => void
-  lockAdmin: () => void               // lockedUntil = Date.now() + 5000
+  lockAdmin: () => void // lockedUntil = Date.now() + 5000
   setActiveFileKey: (key: string | null) => void
   logout: () => void
 }
@@ -506,4 +536,3 @@ interface AdminStore {
 7. **Reuse UI components** — `Button`, `Card`, `Badge` from `src/components/ui/`
 8. **Admin is isolated** — completely separate layout from main app shell
 9. **`.env` never committed** — enforce via `.gitignore`
-

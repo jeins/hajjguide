@@ -1,3 +1,5 @@
+export * from './AdminLoginPage'
+export * from './AdminPage'
 export * from './DoaPage'
 export * from './DzikirPage'
 export * from './HomePage'

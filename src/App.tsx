@@ -2,10 +2,34 @@ import { useEffect } from 'react'
 import { createHashRouter, RouterProvider } from 'react-router-dom'
 
 import { AppShell } from '@/components/layout'
-import { DoaPage, DzikirPage, HomePage, ManasikPage, NotFoundPage, ZiyarahPage } from '@/pages'
+import { ProtectedAdminRoute } from '@/features/admin/components/ProtectedAdminRoute'
+import {
+  AdminLoginPage,
+  AdminPage,
+  DoaPage,
+  DzikirPage,
+  HomePage,
+  ManasikPage,
+  NotFoundPage,
+  ZiyarahPage,
+} from '@/pages'
 import { useAppStore } from '@/store/useAppStore'
 
 const router = createHashRouter([
+  {
+    path: '/admin/login',
+    element: <AdminLoginPage />,
+  },
+  {
+    path: '/admin',
+    element: <ProtectedAdminRoute />,
+    children: [
+      {
+        index: true,
+        element: <AdminPage />,
+      },
+    ],
+  },
   {
     path: '/',
     element: <AppShell />,

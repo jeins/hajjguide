@@ -1,1 +1,158 @@
-[]
+[
+  {
+    "haji&Umrah": [
+      {
+        "bacaanNiatUmrahDiMiqat": {
+          "doaName": "Bacaan Niat Umrah di Miqat",
+          "latin": "Labbayka Allāhumma 'umratan",
+          "ar": "لَبَّيْكَ اللَّهُمَّ عُمْرَةً"
+        }
+      },
+      {
+        "bacaanNiatHaji": {
+          "doaName": "Bacaan Niat Haji",
+          "latin": "Labbaik Allahumma Hajjan",
+          "ar": "لَبَّيْكَ اللَّهُمَّ حَجًّا"
+        }
+      },
+      {
+        "bacaanTalbiyah": {
+          "doaName": "Bacaan Talbiyah",
+          "latin": "Labbaik Allohumma labbaik, labbaika laa syariika laka labbaik, innal hamda wanni'mata laka wal mulk laa syariika lak",
+          "ar": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيْكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنَّعْمَةَ لَكَ وَالْمُلْكَ لَا شَرِيْكَ لَكَ"
+        }
+      },
+      {
+        "doaMasukMasjidilHaram": {
+          "doaName": "Doa Masuk Masjidil Haram",
+          "latin": "Allohumma antas salaam wa minkas salaam fahayyinaa robbanaa bissalaam. Allohumma ftah lii abwaaba rohmatik.",
+          "ar": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ فَحَيْنَا رَبَّنَا بِالسَّلَامِ. اللَّهُمَّ افْتَحْ لِيْ أَبْوَابَ رَحْمَتِكَ."
+        }
+      },
+      {
+        "doaMelihatKabah": {
+          "doaName": "Doa Melihat Kabah",
+          "latin": "Allohumma zid haadzal baita tasyriifan wa ta'zhiman wa takriiman wa mahaabatan wa zid man syarrofahu wa karromahu mimman hajjahu awi'tamarohu tasyriifan wa ta'zhiman wa takriiman wa birron",
+          "ar": "اللَّهُمَّ زِدْ هَذَا الْبَيْتِ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَمَهَابَةً وَزِدْ مَنْ شَرَّفَهُ وَكَرَّمَهُ مِمَّنْ حَجَّهُ أَوِ اعْتَمَرَهُ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَبِرًّا"
+        }
+      },
+      {
+        "doaHendakMemulaiThowaf": {
+          "doaName": "Doa Hendak Memulai Thowaf",
+          "latin": "Bismillaahi Allohu Akbar, Allahumma iimanan bika wa tashdiqan bikitaabika wa wafaa-an bi'ahdika wa-ittibaa-an lisunnati nabiyyika Muhammadin shallallahu 'alaihi wasallam",
+          "ar": "بِسْمِ ٱللَّٰهِ ٱللَّٰهُ أَكْبَرُ، ٱللَّهُمَّ إِيْمَانًا بِكَ وَتَصْدِيقًا بِكِتَابِكَ وَوَفَاءً بِعَهْدِكَ وَاتِّبَاعًا لِسُنَّةِ نَبِيِّكَ مُحَمَّدٍ صَلَّى ٱللَّٰهُ عَلَيْهِ وَسَلَّمَ"
+        }
+      },
+      {
+        "dzikirThawaf": {
+          "doaName": "Dzikir Thawaf",
+          "latin": "Subhaanalloohi walhamdu lillaahi wa laa ilaaha illalloohu walloohu akbar wa laa haula wa laa quwwata illaa billaahi",
+          "ar": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ"
+        }
+      },
+      {
+        "dzikirDariRukunYamaniHinggaRukunHajarAswad": {
+          "doaName": "Dzikir Dari Rukun Yamani Hingga Rukun Hajar Aswad",
+          "latin": "Bismillāhi Allāhu Akbar, rabbana ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāba n-nār. Wa adkhilnā al-jannata maʿa al-abrār yā ʿazīzu yā ghaffāru yā rabbal-ʿālamīn.",
+          "ar": "بِسْمِ اللَّهِ اللَّهُ أَكْبَرُ، رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ. وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ يَا عَزِيزُ يَا غَفَّارُ يَا رَبَّ الْعَالَمِينَ."
+        }
+      },
+      {
+        "doaKetikaMeminumAirZam-zam": {
+          "doaName": "Doa Ketika Meminum Air Zam-zam",
+          "latin": "Allohumma innii as aluka 'ilman naafi'an wa rizqon waasi'an wa syifaa-an min kulli daa-in wa saqomin birohmatika yaa arhamar roohimiin",
+          "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَشِفَاءً مِنْ كُلِّ دَاءٍ وَسَقَمٍ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ"
+        }
+      },
+      {
+        "doaDiantaraDuaPilarHijau": {
+          "doaName": "Doa Diantara Dua Pilar Hijau",
+          "latin": "Robbighfir warham wa'fu wa takarrom wa tajaawaz 'ammaa ta'lam innaka ta'lamu maa laa na'lam innaka antalloohul a'azzul akrom",
+          "ar": "رَبِّ اغْفِرْ وَارْحَمْ وَاعْفُ وَتَكَرَّمْ وَتَجَاوَزْ عَمَّا تَعْلَمْ إِنَّكَ تَعْلَمْ مَا لَا تَعْلَمْ إِنَّكَ أَنْتَ اللَّهُ الْأَعْزُّ الْأَكْرَمُ"
+        }
+      },
+      {
+        "doaMendakiBukitShafaAtauMarwah": {
+          "doaName": "Doa Mendaki Bukit Shafa Atau Marwah",
+          "latin": "Innash shofaa wal marwata min sya'aairillah faman hajjal baita awi'tamaro falaa junaaha 'alaihi ayyaththowwafa bihimaa waman tathowwa'a khoiron fainnallooha syaakirun 'aliim (abda-u bimaa bada-alloohu bih)",
+          "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوْ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَوْفَ بِهِمَا وَمَنْ تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ (أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ)"
+        }
+      },
+      {
+        "doaDiPuncakShafaDanMarwah(SambilMenghadapKa'bah)": {
+          "doaName": "Doa Di Puncak Shafa dan Marwah (Sambil Menghadap Ka'bah)",
+          "latin": "Alloohu Akbar 3X, Laa ilaaha illalloohu wahdahu laa syariikalah lahul mulku walahul hamdu wahuwa 'alaa kulli syai'in qodiir. Laa ilaaha illalloohu wahdah anjaza wa'dah wa nashoro 'abdah wa hazamal ahzaaba wahdah",
+          "ar": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ أَنْجَزَ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الْأَحْزَابَ وَحْدَهُ"
+        }
+      },
+      {
+        "doaMelontarJumrah": {
+          "doaName": "Doa Melontar Jumrah",
+          "latin": "Bismillahi Allahu akbar, rajman lil-shayatin wa ridhan lil-Rahman. Allahumma ja'alhu hajjan mabruran wa sa'yan mashkuran",
+          "ar": "بِسْمِ اللهِ اللهُ أَكْبَرُ رَجْمًا لِلشَّيَاطِينِ وَرِضًا لِلرَّحْمَنِ. اللَّهُمَّ اجْعَلْهُ حَجًّا مَبْرُورًا وَسَعْيًا مَشْكُورًا"
+        }
+      },
+      {
+        "doaSaatTibaDiMina": {
+          "doaName": "Doa Saat Tiba di Mina",
+          "latin": "Allohumma haadzaa minaa famnun 'alayya bimaa mananta bihi 'alaa auliyaa-ika wa ahli thoo'atika",
+          "ar": "اللَّهُمَّ هَذَا مِنًى فَامْنُنْ عَلَيَّ بِمَا مَنَنْتَ بِهِ عَلَى أَوْلِيَائِكَ وَأَهْلِ طَاعَتِكَ"
+        }
+      },
+      {
+        "doaKetikaSampaiDiMuzdalifah": {
+          "doaName": "Doa Ketika Sampai di Muzdalifah",
+          "latin": "Allohumma inna haadzihi Muzdalifata jumi'at fiha alsinatun mukhtalifatun tas'aluka hawa'ija mutanawwi'atan faj'alni mimman da'aka fastajabta lahu wa tawakkala 'alaika fakafaitahu yaa arhamar raahimiin",
+          "ar": "اللَّهُمَّ إِنَّ هَذِهِ مُزْدَلِفَةَ جُمِعَتْ فِيْهَا أَلْسِنَةٌ مُخْتَلِفَةٌ تَسْأَلُكَ حَوَائِجَ مُتَنَوِّعَةً فَاجْعَلْنِي مِمَّنْ دَعَاكَ فَاسْتَجَبْتَ لَهُ وَتَوَكَّلْ عَلَيْكَ فَكَفَيْتَهُ يَا أَرْحَمَ الرَّاحِمِينَ"
+        }
+      },
+      {
+        "doaBercukur(Tahallul)": {
+          "doaName": "Doa Bercukur (Tahallul)",
+          "latin": "Allahumma ighfir lil-muhalliqiina wal-muqassiriina",
+          "ar": "اللَّهُمَّ اغْفِرْ لِلْمُحَلِّقِينَ وَالْمُقَصِّرِينَ"
+        }
+      }
+    ]
+  },
+  {
+    "kegiatanSehariHari": [
+      {
+        "doaBepergianSaatKeluarRumah": {
+          "doaName": "Doa Bepergian Saat Keluar Rumah",
+          "latin": "Bismillaahi robbi a'uudzu bika min an azilla au adhilla au azhlima au uzhlima au ajhila au yujhalu 'alayya",
+          "ar": "بِسْمِ اللهِ رَبِّ أَعُوذُ بِكَ مِنْ أَنْ أَزِلَّ أَوْ أَضِلَّ أَوْ أَظْلِمَ أَوْ أُظْلِمَ أَوْ أَجْهِلَ أَوْ يُجْهَلُ عَلَيَّ"
+        }
+      },
+      {
+        "doaBerangkatBepergian": {
+          "doaName": "Doa Berangkat Bepergian",
+          "latin": "Allohumma inni a'udzu bika min wa'tha'i as-safar wa kabatil munqalab wal hawri ba'da al-kawari wa da'watil mazluumi wa suu'il manzhari fil ahli wal mali",
+          "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ وَكَابَةِ الْمُنْقَلَبِ وَالْحَوْرِ بَعْدَ الْكَوَارِ وَدَعْوَةِ الْمَظْلُومِ وَسُوْءِ الْمَنْظَرِ فِي الْأَهْلِ وَالْمَالِ"
+        }
+      },
+      {
+        "doaKetikaSudahDudukDiKendaraan": {
+          "doaName": "Doa Ketika Sudah Duduk di Kendaraan",
+          "latin": "Alhamdu lillaahi subhaanal ladzii sakhkhoro lanaa haadzaa wamaa kunnaa lahu muqriniina wa innaa ilaa robbinaa lamunqalibuun",
+          "ar": "الْحَمْدُ لِلَّهِ سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ"
+        }
+      },
+
+      {
+        "bacaanShalawatNabi": {
+          "doaName": "Bacaan Shalawat Nabi",
+          "latin": "Allahumma salli 'ala Muhammad wa 'ala ali Muhammad",
+          "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ"
+        }
+      },
+      {
+        "doaSesudahShalawat": {
+          "doaName": "Doa Sesudah Shalawat",
+          "latin": "Allahumma inna nas'aluka ridhaka wal-jannah wa na'udzu bika min sakhatik wan-nar. Rabbana atina fiddunya hasanah wa fil-akhirati hasanah wa qina 'adhab an-nar.",
+          "ar": "اللهم إنا نسألك رضاك والجنة ونعوذ بك من سخطك والنار. ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار."
+        }
+      }
+    ]
+  }
+]
