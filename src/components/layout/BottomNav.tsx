@@ -46,6 +46,11 @@ const navItems: NavItem[] = [
 export function BottomNav() {
   const location = useLocation()
   const setActiveTab = useAppStore((state) => state.setActiveTab)
+  const hideBottomNav = useAppStore((state) => state.layout.hideBottomNav)
+
+  if (hideBottomNav) {
+    return null
+  }
 
   return (
     <nav
@@ -54,7 +59,11 @@ export function BottomNav() {
     >
       <ul className="grid grid-cols-4 gap-1">
         {navItems.map((item) => {
-          const isActive = item.matchPaths.includes(location.pathname)
+          const isActive = item.matchPaths.some((path) =>
+            path === '/'
+              ? location.pathname === path
+              : location.pathname === path || location.pathname.startsWith(`${path}/`)
+          )
           const Icon = item.icon
 
           return (

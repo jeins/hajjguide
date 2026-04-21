@@ -391,6 +391,13 @@ After completing the scaffold, **automatically generate `DOCS.md`** at the proje
 
 - Step-by-step checklist
 
+### Adding a new Doa category
+
+1. Add a new category object to `public/data/doa.json`
+2. Follow the existing structure: `{ "categoryId": [{ "doaId": { doaName, latin, ar } }] }`
+3. Add the category icon to `CATEGORY_ICONS` in `src/features/doa/hooks/useDoaData.ts`
+4. No additional view code is needed — the category will appear automatically on `/#/doa`
+
 ## 8. Development Commands
 
 - npm run dev

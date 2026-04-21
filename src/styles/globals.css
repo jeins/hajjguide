@@ -38,6 +38,8 @@
   --space-3: 12px;
   --space-4: 16px;
   --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
 
   --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.06), 0 0 1px rgba(0, 0, 0, 0.04);
   --shadow-nav: 0 -1px 0 rgba(0, 0, 0, 0.08), 0 -4px 16px rgba(0, 0, 0, 0.04);
@@ -132,6 +134,74 @@ button {
 .top-bar {
   padding-top: var(--safe-area-top);
   height: calc(var(--top-bar-height) + var(--safe-area-top));
+}
+
+.doa-arabic-block {
+  background: var(--color-primary-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8) var(--space-5);
+  direction: rtl;
+  text-align: center;
+}
+
+.doa-arabic-text {
+  color: var(--color-text);
+  font-family: 'Amiri', serif;
+  line-height: 2.4;
+}
+
+.doa-latin-text {
+  color: var(--color-primary);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-style: italic;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.doa-section-label {
+  margin-bottom: var(--space-2);
+  color: var(--color-text-faint);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.category-icon-circle {
+  display: flex;
+  height: 48px;
+  width: 48px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  background: var(--color-primary-light);
+  font-size: 24px;
+}
+
+.doa-nav-bar {
+  display: flex;
+  min-height: 64px;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-divider);
+}
+
+.doa-nav-btn {
+  display: flex;
+  height: 44px;
+  width: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: white;
+}
+
+.doa-nav-btn:disabled {
+  background: var(--color-border);
+  color: var(--color-text-faint);
 }
 
 .json-key {

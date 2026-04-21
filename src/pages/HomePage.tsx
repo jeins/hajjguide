@@ -78,11 +78,11 @@ export function HomePage() {
         : 'Buka koneksi internet untuk memuat data ini pertama kali.'
       : error === 'fetch-failed'
         ? 'Data belum bisa diperbarui. Coba lagi sebentar lagi.'
-      : isPrayerCached
-        ? `Data lokal tersimpan di memori${cachedCount > 0 ? ` (${cachedCount} cache)` : ''}`
-        : isOffline
-          ? 'Offline · menunggu data tersimpan tersedia'
-          : 'Data belum dimuat - tap Refresh'
+        : isPrayerCached
+          ? `Data lokal tersimpan di memori${cachedCount > 0 ? ` (${cachedCount} cache)` : ''}`
+          : isOffline
+            ? 'Offline · menunggu data tersimpan tersedia'
+            : 'Data belum dimuat - tap Refresh'
 
   const handleRefresh = async () => {
     invalidateAll()
@@ -114,28 +114,7 @@ export function HomePage() {
         </div>
       </Card>
 
-      <Card className="bg-[var(--color-surface)]">
-        <div className="flex items-center justify-between gap-4">
-          <div className="space-y-1">
-            <p className="text-sm font-semibold text-[var(--color-text)]">Status Data Lokal</p>
-            <p className="text-sm leading-6 text-[var(--color-text-muted)]">{statusMessage}</p>
-          </div>
-          <Button
-            aria-label="Refresh data lokal"
-            className="h-11 w-11 rounded-full px-0"
-            variant="secondary"
-            onClick={() => void handleRefresh()}
-          >
-            <RefreshCw className="h-4 w-4" />
-          </Button>
-        </div>
-      </Card>
-
       <section className="space-y-3">
-        <div className="flex items-center justify-between">
-          <h2 className="text-base font-semibold text-[var(--color-text)]">Akses Cepat</h2>
-          <Badge variant="muted">2 × 2</Badge>
-        </div>
         <div className="grid grid-cols-2 gap-3">
           {quickActions.map((item) => {
             const Icon = item.icon
@@ -162,7 +141,24 @@ export function HomePage() {
         </div>
       </section>
 
-      <Card className="bg-[var(--color-surface-2)]">
+      <Card className="bg-[var(--color-surface)]">
+        <div className="flex items-center justify-between gap-4">
+          <div className="space-y-1">
+            <p className="text-sm font-semibold text-[var(--color-text)]">Status Data Lokal</p>
+            <p className="text-sm leading-6 text-[var(--color-text-muted)]">{statusMessage}</p>
+          </div>
+          <Button
+            aria-label="Refresh data lokal"
+            className="h-11 w-11 rounded-full px-0"
+            variant="secondary"
+            onClick={() => void handleRefresh()}
+          >
+            <RefreshCw className="h-4 w-4" />
+          </Button>
+        </div>
+      </Card>
+
+      {/* <Card className="bg-[var(--color-surface-2)]">
         <div className="space-y-1">
           <p className="text-sm font-semibold text-[var(--color-text)]">
             {data?.location ?? 'Makkah'}
@@ -172,7 +168,7 @@ export function HomePage() {
             `public/data/jadwal-sholat.json`.
           </p>
         </div>
-      </Card>
+      </Card> */}
     </div>
   )
 }

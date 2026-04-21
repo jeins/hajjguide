@@ -49,6 +49,14 @@ const router = createHashRouter([
         },
       },
       {
+        path: 'doa/:categoryId/:doaIndex',
+        element: <DoaPage />,
+        handle: {
+          title: 'Doa & Dzikir',
+          showBack: true,
+        },
+      },
+      {
         path: 'dzikir',
         element: <DzikirPage />,
         handle: {
