@@ -4,6 +4,23 @@ import { Badge, Button, Card, EmptyState, SkeletonCard } from '@/components/ui'
 import { useJsonCache } from '@/hooks/useJsonCache'
 import type { ManasikItem } from '@/types'
 
+function getManasikDescription(
+  error: 'offline-no-cache' | 'fetch-failed' | null,
+  count: number
+): string {
+  if (error === 'offline-no-cache') {
+    return count > 0
+      ? 'Offline · menampilkan langkah manasik yang sudah tersimpan.'
+      : 'Buka koneksi internet untuk memuat data manasik ini pertama kali.'
+  }
+
+  if (error === 'fetch-failed') {
+    return 'Data manasik belum bisa diperbarui. Coba lagi sebentar lagi.'
+  }
+
+  return `Placeholder JSON aktif. Saat ini ada ${count} langkah di cache lokal.`
+}
+
 export function ManasikPage() {
   const { data, error, isLoading, refresh } = useJsonCache<ManasikItem[]>(
     'manasik',
@@ -28,7 +45,7 @@ export function ManasikPage() {
             variant="secondary"
             size="sm"
             leftIcon={<RefreshCw className="h-4 w-4" />}
-            onClick={refresh}
+            onClick={() => void refresh()}
           >
             Refresh
           </Button>
@@ -42,11 +59,7 @@ export function ManasikPage() {
           <EmptyState
             icon={<ListChecks className="h-6 w-6" />}
             title="Langkah manasik belum tersedia"
-            description={
-              error
-                ? error
-                : `Placeholder JSON aktif. Saat ini ada ${data?.length ?? 0} langkah di cache lokal.`
-            }
+            description={getManasikDescription(error, data?.length ?? 0)}
           />
         </Card>
       )}

@@ -24,8 +24,8 @@ export function TopBar() {
   const showBack = currentHandle?.showBack ?? !rootTabs.has(location.pathname)
 
   return (
-    <header className="absolute inset-x-0 top-0 z-20 h-[var(--top-bar-height)] border-b border-[var(--color-divider)] bg-[var(--color-bg)]/95 backdrop-blur-xl">
-      <div className="flex h-full items-center justify-between px-4">
+    <header className="top-bar absolute inset-x-0 top-0 z-20 border-b border-[var(--color-divider)] bg-[var(--color-bg)]/95 backdrop-blur-xl">
+      <div className="flex h-[var(--top-bar-height)] items-center justify-between px-4">
         <div className="w-12">
           {showBack ? (
             <Button

@@ -112,18 +112,18 @@ export function useDataFiles(): UseDataFilesReturn {
       setError(null)
 
       try {
-        const response = await fetch(file.path, {
+        const bypassedResponse = await fetch(`${file.path}?admin=1`, {
           cache: 'no-store',
           headers: {
             Accept: 'application/json',
           },
         })
 
-        if (!response.ok) {
+        if (!bypassedResponse.ok) {
           throw new Error('Gagal memuat file. Coba lagi.')
         }
 
-        const json = (await response.json()) as unknown
+        const json = (await bypassedResponse.json()) as unknown
 
         setActiveFileKey(key)
         setLoadedFileKey(key)

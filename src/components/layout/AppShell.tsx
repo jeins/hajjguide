@@ -1,6 +1,7 @@
 import { useRef } from 'react'
 import { Outlet } from 'react-router-dom'
 
+import { InstallBanner, OfflineBanner } from '@/components/ui'
 import { useScrollReset } from '@/hooks/useScrollReset'
 
 import { BottomNav } from './BottomNav'
@@ -14,12 +15,14 @@ export function AppShell() {
   return (
     <div className="relative mx-auto h-dvh w-full max-w-md overflow-hidden bg-[var(--color-bg)] text-[var(--color-text)]">
       <TopBar />
+      <OfflineBanner />
       <main
         ref={contentRef}
-        className="absolute inset-x-0 top-0 bottom-0 overflow-y-auto px-4 pt-[calc(var(--top-bar-height)+1rem)] pb-[calc(var(--bottom-nav-height)+var(--safe-area-bottom)+1.5rem)]"
+        className="page-content absolute inset-x-0 top-0 bottom-0 overflow-y-auto px-4 pt-[calc(var(--top-bar-height)+var(--safe-area-top)+1rem)]"
       >
         <Outlet />
       </main>
+      <InstallBanner />
       <BottomNav />
     </div>
   )

@@ -6,6 +6,15 @@ interface UseJsonCacheOptions {
   forceRefresh?: boolean
 }
 
+type JsonCacheError = 'offline-no-cache' | 'fetch-failed' | null
+
+async function bustSwCache(url: string): Promise<void> {
+  if ('caches' in window) {
+    const cache = await caches.open('json-data-cache')
+    await cache.delete(url)
+  }
+}
+
 export function useJsonCache<T>(
   key: string,
   url: string,
@@ -13,15 +22,30 @@ export function useJsonCache<T>(
 ): {
   data: T | null
   isLoading: boolean
-  error: string | null
-  refresh: () => void
+  error: JsonCacheError
+  isOffline: boolean
+  refresh: () => Promise<void>
 } {
   const entry = useCacheStore((state) => state.cache[key])
   const setCache = useCacheStore((state) => state.setCache)
   const invalidate = useCacheStore((state) => state.invalidate)
   const [isLoading, setIsLoading] = useState<boolean>(() => !entry || entry.isStale)
-  const [error, setError] = useState<string | null>(null)
+  const [error, setError] = useState<JsonCacheError>(null)
+  const [isOffline, setIsOffline] = useState<boolean>(() => !navigator.onLine)
   const forceRefreshHandledRef = useRef(false)
+
+  useEffect(() => {
+    const handleOnline = () => setIsOffline(false)
+    const handleOffline = () => setIsOffline(true)
+
+    window.addEventListener('online', handleOnline)
+    window.addEventListener('offline', handleOffline)
+
+    return () => {
+      window.removeEventListener('online', handleOnline)
+      window.removeEventListener('offline', handleOffline)
+    }
+  }, [])
 
   useEffect(() => {
     if (!options?.forceRefresh) {
@@ -48,26 +72,25 @@ export function useJsonCache<T>(
       try {
         const response = await fetch(url, {
           signal: controller.signal,
-          cache: 'no-store',
           headers: {
             Accept: 'application/json',
           },
         })
 
         if (!response.ok) {
-          throw new Error(`Gagal memuat ${key}: ${response.status}`)
+          throw new Error('fetch-failed')
         }
 
         const json = (await response.json()) as T
 
         setCache(key, json)
         setIsLoading(false)
-      } catch (fetchError) {
+      } catch {
         if (controller.signal.aborted) {
           return
         }
 
-        setError(fetchError instanceof Error ? fetchError.message : 'Terjadi kesalahan lokal')
+        setError(!navigator.onLine ? 'offline-no-cache' : 'fetch-failed')
         setIsLoading(false)
       }
     }
@@ -77,14 +100,38 @@ export function useJsonCache<T>(
     return () => controller.abort()
   }, [entry, key, options?.forceRefresh, setCache, url])
 
-  const refresh = useCallback(() => {
+  const refresh = useCallback(async () => {
     invalidate(key)
-  }, [invalidate, key])
+    await bustSwCache(url)
+    setIsLoading(true)
+    setError(null)
+
+    try {
+      const response = await fetch(url, {
+        cache: 'no-store',
+        headers: {
+          Accept: 'application/json',
+        },
+      })
+
+      if (!response.ok) {
+        throw new Error('fetch-failed')
+      }
+
+      const freshData = (await response.json()) as T
+      setCache(key, freshData)
+    } catch {
+      setError(!navigator.onLine ? 'offline-no-cache' : 'fetch-failed')
+    } finally {
+      setIsLoading(false)
+    }
+  }, [invalidate, key, setCache, url])
 
   return {
     data: (entry?.data as T | undefined) ?? null,
     isLoading,
     error,
+    isOffline,
     refresh,
   }
 }

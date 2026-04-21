@@ -57,7 +57,7 @@ export function HomePage() {
   const navigate = useNavigate()
   const invalidateAll = useCacheStore((state) => state.invalidateAll)
   const cache = useCacheStore((state) => state.cache)
-  const { data, isLoading, error, refresh } = useJsonCache<PrayerTimesData>(
+  const { data, isLoading, error, isOffline, refresh } = useJsonCache<PrayerTimesData>(
     'jadwal-sholat',
     '/data/jadwal-sholat.json'
   )
@@ -72,16 +72,22 @@ export function HomePage() {
 
   const statusMessage = isLoading
     ? 'Memuat data lokal...'
-    : error
-      ? 'Gagal memuat data lokal - tap Refresh'
+    : error === 'offline-no-cache'
+      ? data
+        ? 'Offline · menampilkan data tersimpan. Coba refresh lagi saat online.'
+        : 'Buka koneksi internet untuk memuat data ini pertama kali.'
+      : error === 'fetch-failed'
+        ? 'Data belum bisa diperbarui. Coba lagi sebentar lagi.'
       : isPrayerCached
         ? `Data lokal tersimpan di memori${cachedCount > 0 ? ` (${cachedCount} cache)` : ''}`
-        : 'Data belum dimuat - tap Refresh'
+        : isOffline
+          ? 'Offline · menunggu data tersimpan tersedia'
+          : 'Data belum dimuat - tap Refresh'
 
-  const handleRefresh = () => {
+  const handleRefresh = async () => {
+    invalidateAll()
     startTransition(() => {
-      invalidateAll()
-      refresh()
+      void refresh()
     })
   }
 
@@ -118,7 +124,7 @@ export function HomePage() {
             aria-label="Refresh data lokal"
             className="h-11 w-11 rounded-full px-0"
             variant="secondary"
-            onClick={handleRefresh}
+            onClick={() => void handleRefresh()}
           >
             <RefreshCw className="h-4 w-4" />
           </Button>

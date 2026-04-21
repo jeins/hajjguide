@@ -5,6 +5,20 @@ import { Badge, Card, EmptyState, SkeletonCard } from '@/components/ui'
 import { useJsonCache } from '@/hooks/useJsonCache'
 import type { DoaItem } from '@/types'
 
+function getDoaDescription(error: 'offline-no-cache' | 'fetch-failed' | null, count: number): string {
+  if (error === 'offline-no-cache') {
+    return count > 0
+      ? 'Offline · menampilkan data doa yang sudah pernah tersimpan.'
+      : 'Buka koneksi internet untuk memuat data doa ini pertama kali.'
+  }
+
+  if (error === 'fetch-failed') {
+    return 'Data doa belum bisa diperbarui. Coba lagi sebentar lagi.'
+  }
+
+  return `Placeholder JSON aktif. Saat ini ada ${count} item di /public/data/doa.json.`
+}
+
 export function DoaPage() {
   const { data, error, isLoading, refresh } = useJsonCache<DoaItem[]>('doa', '/data/doa.json')
 
@@ -41,14 +55,10 @@ export function DoaPage() {
         <EmptyState
           icon={<Sparkles className="h-6 w-6" />}
           title="Belum ada data doa"
-          description={
-            error
-              ? error
-              : `Placeholder JSON aktif. Saat ini ada ${data?.length ?? 0} item di /public/data/doa.json.`
-          }
+          description={getDoaDescription(error, data?.length ?? 0)}
           action={{
             label: 'Muat ulang',
-            onClick: refresh,
+            onClick: () => void refresh(),
           }}
         />
       </Card>

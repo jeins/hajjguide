@@ -4,6 +4,23 @@ import { Badge, Card, EmptyState, SkeletonCard } from '@/components/ui'
 import { useJsonCache } from '@/hooks/useJsonCache'
 import type { DzikirItem } from '@/types'
 
+function getDzikirDescription(
+  error: 'offline-no-cache' | 'fetch-failed' | null,
+  count: number
+): string {
+  if (error === 'offline-no-cache') {
+    return count > 0
+      ? 'Offline · menampilkan dzikir yang sudah tersimpan di perangkat.'
+      : 'Buka koneksi internet untuk memuat konten dzikir ini pertama kali.'
+  }
+
+  if (error === 'fetch-failed') {
+    return 'Konten dzikir belum bisa diperbarui. Coba lagi sebentar lagi.'
+  }
+
+  return `Cache key "dzikir" siap digunakan. Saat ini ada ${count} item lokal.`
+}
+
 export function DzikirPage() {
   const { data, error, isLoading, refresh } = useJsonCache<DzikirItem[]>(
     'dzikir',
@@ -38,14 +55,10 @@ export function DzikirPage() {
         <EmptyState
           icon={<MoonStar className="h-6 w-6" />}
           title="Konten dzikir belum diisi"
-          description={
-            error
-              ? error
-              : `Cache key "dzikir" siap digunakan. Saat ini ada ${data?.length ?? 0} item lokal.`
-          }
+          description={getDzikirDescription(error, data?.length ?? 0)}
           action={{
             label: 'Refresh cache',
-            onClick: refresh,
+            onClick: () => void refresh(),
           }}
         />
       </Card>

@@ -432,3 +432,52 @@ Before considering this prompt complete, verify ALL of the following:
 4. **DO NOT use `any` type** — TypeScript strict mode must be respected throughout
 5. **Mobile-first** — design at 375px, every spacing and font decision starts mobile
 6. **Nusuk aesthetic** — refer to the design tokens above; the app must feel like a native iOS/Android app rendered in a browser
+
+---
+
+## 10. PWA Architecture
+
+- **Tool:** `vite-plugin-pwa` with Workbox `generateSW`
+- **registerType:** `prompt` — prevents surprise service worker cache eviction
+- **App shell:** JS, CSS, HTML, fonts, and icons are cached for installable offline use
+- **JSON data:** `/data/*.json` uses runtime `CacheFirst` for strict offline-first behavior
+- **Install flow:** `beforeinstallprompt` is handled through `usePwaInstall`
+- **Standalone mode:** manifest uses `display: standalone` for native-like launch without browser chrome
+
+### Why CacheFirst (not StaleWhileRevalidate)?
+
+Content changes only when editors explicitly publish new JSON through the admin workflow.
+`CacheFirst` protects offline reliability by always serving the stored copy first.
+Fresh data is only requested when the user taps refresh, which clears the relevant service worker
+cache entry and then performs a real network fetch.
+
+## 11. Offline Data Strategy
+
+| Cache | Contents | Strategy |
+| --- | --- | --- |
+| app-shell cache | JS, CSS, HTML, manifest assets | Precache |
+| json-data-cache | `/data/*.json` | CacheFirst |
+| font-cache | Google Fonts CSS and font files | CacheFirst |
+| image-cache | Images, icons, static graphics | CacheFirst |
+
+### Manual refresh flow
+
+1. `bustSwCache(url)` deletes the entry from `json-data-cache`
+2. `fetch(url, { cache: 'no-store' })` forces a real network request
+3. If online, Workbox stores the fresh response and the UI updates
+4. If offline, the app shows a friendly notice instead of a raw fetch error
+
+### Edge cases
+
+- **Refresh while offline:** the old service worker entry is removed, so the app shows `Tidak ada koneksi. Coba lagi saat online.`
+- **Never cached + offline:** the app shows `Buka koneksi internet untuk memuat data ini pertama kali.`
+- **Admin reads:** admin JSON loading bypasses the offline service worker route so editors see the latest file contents while working online
+
+## 12. Testing PWA
+
+- **Install:** Chrome or Edge → DevTools → Application → Manifest
+- **Offline:** DevTools → Network → Offline → reload the app
+- **Cache inspection:** DevTools → Application → Cache Storage → `json-data-cache`
+- **Service worker status:** DevTools → Application → Service Workers
+- **Development tip:** enable `Bypass for network` in DevTools when debugging cache behavior
+- **Asset note:** placeholder icons in `public/icons/` and `public/apple-touch-icon.png` must be replaced with final production artwork before release

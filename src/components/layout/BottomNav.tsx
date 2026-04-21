@@ -49,7 +49,7 @@ export function BottomNav() {
 
   return (
     <nav
-      className="absolute inset-x-0 bottom-0 z-20 border-t border-[var(--color-border)] bg-[var(--color-surface)] px-2 pt-2 pb-[calc(0.5rem+var(--safe-area-bottom))] shadow-[var(--shadow-nav)]"
+      className="bottom-nav absolute inset-x-0 bottom-0 z-20 border-t border-[var(--color-border)] bg-[var(--color-surface)] px-2 pt-2 shadow-[var(--shadow-nav)]"
       aria-label="Navigasi utama"
     >
       <ul className="grid grid-cols-4 gap-1">

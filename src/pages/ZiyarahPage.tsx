@@ -4,6 +4,23 @@ import { Badge, Button, Card, EmptyState, SkeletonCard } from '@/components/ui'
 import { useJsonCache } from '@/hooks/useJsonCache'
 import type { ZiyarahItem } from '@/types'
 
+function getZiyarahDescription(
+  error: 'offline-no-cache' | 'fetch-failed' | null,
+  count: number
+): string {
+  if (error === 'offline-no-cache') {
+    return count > 0
+      ? 'Offline · menampilkan data ziyarah yang sudah tersimpan.'
+      : 'Buka koneksi internet untuk memuat data ziyarah ini pertama kali.'
+  }
+
+  if (error === 'fetch-failed') {
+    return 'Data ziyarah belum bisa diperbarui. Coba lagi sebentar lagi.'
+  }
+
+  return `File /public/data/ziyarah.json tersedia dan saat ini berisi ${count} item.`
+}
+
 export function ZiyarahPage() {
   const { data, error, isLoading, refresh } = useJsonCache<ZiyarahItem[]>(
     'ziyarah',
@@ -28,7 +45,7 @@ export function ZiyarahPage() {
             variant="ghost"
             size="sm"
             leftIcon={<RefreshCw className="h-4 w-4" />}
-            onClick={refresh}
+            onClick={() => void refresh()}
           >
             Refresh
           </Button>
@@ -42,11 +59,7 @@ export function ZiyarahPage() {
           <EmptyState
             icon={<MapPinned className="h-6 w-6" />}
             title="Data ziyarah masih kosong"
-            description={
-              error
-                ? error
-                : `File /public/data/ziyarah.json tersedia dan saat ini berisi ${data?.length ?? 0} item.`
-            }
+            description={getZiyarahDescription(error, data?.length ?? 0)}
           />
         </Card>
       )}
