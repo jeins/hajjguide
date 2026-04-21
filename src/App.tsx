@@ -49,6 +49,14 @@ const router = createHashRouter([
         },
       },
       {
+        path: 'doa/:categoryId',
+        element: <DoaPage />,
+        handle: {
+          title: 'Doa & Dzikir',
+          showBack: true,
+        },
+      },
+      {
         path: 'doa/:categoryId/:doaIndex',
         element: <DoaPage />,
         handle: {
@@ -76,6 +84,29 @@ const router = createHashRouter([
         element: <ManasikPage />,
         handle: {
           title: 'Manasik',
+        },
+      },
+      {
+        path: 'manasik/buku',
+        element: <ManasikPage />,
+        handle: {
+          title: 'Manasik',
+          showBack: true,
+        },
+      },
+      {
+        path: 'manasik/video',
+        element: <ManasikPage />,
+        handle: {
+          title: 'Manasik',
+        },
+      },
+      {
+        path: 'manasik/video/:subCategoryId',
+        element: <ManasikPage />,
+        handle: {
+          title: 'Manasik',
+          showBack: true,
         },
       },
       {

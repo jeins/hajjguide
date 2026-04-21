@@ -1,4 +1,4 @@
-import { SearchX, Sparkles } from 'lucide-react'
+import { SearchX } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 

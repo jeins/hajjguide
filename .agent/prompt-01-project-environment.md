@@ -398,6 +398,19 @@ After completing the scaffold, **automatically generate `DOCS.md`** at the proje
 3. Add the category icon to `CATEGORY_ICONS` in `src/features/doa/hooks/useDoaData.ts`
 4. No additional view code is needed — the category will appear automatically on `/#/doa`
 
+### Adding a new Manasik video sub-category
+
+1. Add a new object to the `video` array in `public/data/manasik.json`
+2. Use a camelCase key for the sub-category ID and an array of `{ judul, url }` items as the value
+3. Each `url` should be a valid YouTube watch URL
+4. No additional code changes are needed — the sub-category card will appear automatically
+
+### Adding a new Manasik buku
+
+1. Add a new object to the `buku` array in `public/data/manasik.json`
+2. `url` should be a Google Drive share URL in the `/file/d/{ID}/view` format
+3. The app converts that share URL into a direct download URL automatically
+
 ## 8. Development Commands
 
 - npm run dev
