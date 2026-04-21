@@ -1,0 +1,71 @@
+import { useEffect } from 'react'
+import { createHashRouter, RouterProvider } from 'react-router-dom'
+
+import { AppShell } from '@/components/layout'
+import { DoaPage, DzikirPage, HomePage, ManasikPage, NotFoundPage, ZiyarahPage } from '@/pages'
+import { useAppStore } from '@/store/useAppStore'
+
+const router = createHashRouter([
+  {
+    path: '/',
+    element: <AppShell />,
+    children: [
+      {
+        index: true,
+        element: <HomePage />,
+        handle: {
+          title: 'Beranda',
+        },
+      },
+      {
+        path: 'doa',
+        element: <DoaPage />,
+        handle: {
+          title: 'Doa & Dzikir',
+        },
+      },
+      {
+        path: 'dzikir',
+        element: <DzikirPage />,
+        handle: {
+          title: 'Dzikir',
+          showBack: true,
+        },
+      },
+      {
+        path: 'ziyarah',
+        element: <ZiyarahPage />,
+        handle: {
+          title: 'Ziyarah',
+        },
+      },
+      {
+        path: 'manasik',
+        element: <ManasikPage />,
+        handle: {
+          title: 'Manasik',
+        },
+      },
+      {
+        path: '*',
+        element: <NotFoundPage />,
+        handle: {
+          title: 'Halaman Tidak Ditemukan',
+          showBack: true,
+        },
+      },
+    ],
+  },
+])
+
+function App() {
+  const theme = useAppStore((state) => state.theme)
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme)
+  }, [theme])
+
+  return <RouterProvider router={router} />
+}
+
+export default App

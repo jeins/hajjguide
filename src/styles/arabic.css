@@ -1,0 +1,16 @@
+.arabic-text {
+  direction: rtl;
+  font-family: 'Amiri', serif;
+  line-height: 2.2;
+  text-align: right;
+  unicode-bidi: plaintext;
+}
+
+.arabic-inline {
+  direction: rtl;
+  font-family: 'Amiri', serif;
+}
+
+[lang='ar'] {
+  font-family: 'Amiri', serif;
+}

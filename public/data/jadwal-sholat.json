@@ -1,0 +1,12 @@
+{
+  "location": "Makkah Al-Mukarramah",
+  "timezone": "Asia/Riyadh",
+  "updatedAt": "2026-01-01T00:00:00.000Z",
+  "prayers": {
+    "fajr": "04:50",
+    "dhuhr": "12:10",
+    "asr": "15:30",
+    "maghrib": "18:40",
+    "isha": "20:00"
+  }
+}

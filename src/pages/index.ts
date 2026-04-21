@@ -1,0 +1,6 @@
+export * from './DoaPage'
+export * from './DzikirPage'
+export * from './HomePage'
+export * from './ManasikPage'
+export * from './NotFoundPage'
+export * from './ZiyarahPage'
