@@ -20,9 +20,9 @@ export function AppShell() {
         ref={contentRef}
         className="page-content absolute inset-x-0 top-0 bottom-0 overflow-y-auto px-4 pt-[calc(var(--top-bar-height)+var(--safe-area-top)+1rem)]"
       >
+        <InstallBanner />
         <Outlet />
       </main>
-      <InstallBanner />
       <BottomNav />
     </div>
   )

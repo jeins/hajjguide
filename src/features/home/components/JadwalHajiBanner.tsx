@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom'
 
 import { Card, SkeletonCard } from '@/components/ui'
 import { useJadwalHajiData } from '@/features/jadwalHaji'
+import hajjRouteIcon from '@/assets/hajj_route.png'
 
 function getBannerDescription(error: 'offline-no-cache' | 'fetch-failed' | null) {
   if (error === 'offline-no-cache') {
@@ -19,7 +20,6 @@ function getBannerDescription(error: 'offline-no-cache' | 'fetch-failed' | null)
 export function JadwalHajiBanner() {
   const navigate = useNavigate()
   const { data, isLoading, error } = useJadwalHajiData()
-  const bannerIconSrc = `${import.meta.env.BASE_URL}icons/hajj_route.png`
 
   if (isLoading && !data) {
     return <SkeletonCard size="lg" />
@@ -35,7 +35,7 @@ export function JadwalHajiBanner() {
         <div className="relative z-[1] space-y-4">
           <div className="flex items-start justify-between gap-3">
             <img
-              src={bannerIconSrc}
+              src={hajjRouteIcon}
               alt="Ilustrasi rute haji"
               className="h-14 w-14 rounded-2xl object-contain drop-shadow-[0_8px_18px_rgba(0,0,0,0.18)]"
             />

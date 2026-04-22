@@ -78,6 +78,59 @@ function adminFileSavePlugin() {
   }
 }
 
+function patchPwaManifestPlugin() {
+  return {
+    name: 'patch-pwa-manifest',
+    async closeBundle() {
+      const manifestPath = path.resolve(__dirname, 'dist/manifest.webmanifest')
+
+      try {
+        const manifestRaw = await fs.readFile(manifestPath, 'utf8')
+        const manifest = JSON.parse(manifestRaw) as {
+          id?: string
+          start_url?: string
+          scope?: string
+          icons?: Array<{
+            src?: string
+            sizes?: string
+            type?: string
+            purpose?: string
+          }>
+        }
+
+        manifest.id = './'
+        manifest.start_url = './'
+        manifest.scope = './'
+        manifest.icons = [
+          {
+            src: 'pwa-192x192.png',
+            sizes: '192x192',
+            type: 'image/png',
+          },
+          {
+            src: 'pwa-512x512.png',
+            sizes: '512x512',
+            type: 'image/png',
+          },
+          {
+            src: 'pwa-maskable-512x512.png',
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'any maskable',
+          },
+        ]
+
+        await fs.writeFile(manifestPath, JSON.stringify(manifest), 'utf8')
+      } catch (error) {
+        console.warn(
+          '[patch-pwa-manifest] Failed to update manifest.webmanifest:',
+          error instanceof Error ? error.message : error
+        )
+      }
+    },
+  }
+}
+
 export default defineConfig({
   base: './',
   plugins: [
@@ -88,32 +141,39 @@ export default defineConfig({
       registerType: 'prompt',
       strategies: 'generateSW',
       injectRegister: 'auto',
-      includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'icons/*.png'],
+      includeAssets: [
+        'favicon.ico',
+        'apple-touch-icon.png',
+        'pwa-192x192.png',
+        'pwa-512x512.png',
+        'pwa-maskable-512x512.png',
+        'icons/*.png',
+      ],
       manifest: {
-        id: '/',
-        name: 'Haji Guidance 2026',
-        short_name: 'Haji Guidance',
+        id: './',
+        name: 'Teman Haji',
+        short_name: 'Teman Haji',
         description: 'Panduan ibadah haji: doa, dzikir, manasik, dan ziyarah.',
         theme_color: '#01696f',
         background_color: '#f2f2f7',
         display: 'standalone',
         orientation: 'portrait',
-        start_url: '/',
-        scope: '/',
+        start_url: './',
+        scope: './',
         lang: 'id',
         icons: [
           {
-            src: '/icons/pwa-192x192.png',
+            src: 'pwa-192x192.png',
             sizes: '192x192',
             type: 'image/png',
           },
           {
-            src: '/icons/pwa-512x512.png',
+            src: 'pwa-512x512.png',
             sizes: '512x512',
             type: 'image/png',
           },
           {
-            src: '/icons/pwa-maskable-512x512.png',
+            src: 'pwa-maskable-512x512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'any maskable',
@@ -183,6 +243,7 @@ export default defineConfig({
         ],
       },
     }),
+    patchPwaManifestPlugin(),
   ],
   resolve: {
     alias: {
