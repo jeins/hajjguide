@@ -1,5 +1,12 @@
 import { startTransition, useMemo } from 'react'
-import { BookHeart, BookOpen, Clock3, List, MapPin, RefreshCw } from 'lucide-react'
+import {
+  BookMarked,
+  Clock3,
+  MapPinned,
+  MoonStar,
+  RefreshCw,
+  ScrollText,
+} from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 
 import { Badge, Button, Card } from '@/components/ui'
@@ -23,7 +30,7 @@ interface QuickAction {
   label: string
   description: string
   route: string
-  icon: typeof BookOpen
+  icon: typeof BookMarked
 }
 
 const quickActions: QuickAction[] = [
@@ -31,25 +38,25 @@ const quickActions: QuickAction[] = [
     label: 'Doa',
     description: 'Kumpulan doa inti untuk perjalanan ibadah.',
     route: '/doa',
-    icon: BookOpen,
+    icon: BookMarked,
   },
   {
     label: 'Dzikir',
     description: 'Dzikir harian dan pengingat ringkas.',
     route: '/dzikir',
-    icon: BookHeart,
+    icon: MoonStar,
   },
   {
     label: 'Ziyarah',
     description: 'Lokasi penting untuk dikunjungi.',
     route: '/ziyarah',
-    icon: MapPin,
+    icon: MapPinned,
   },
   {
     label: 'Manasik',
     description: 'Rangkaian ritual dengan urutan jelas.',
     route: '/manasik',
-    icon: List,
+    icon: ScrollText,
   },
 ]
 

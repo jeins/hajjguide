@@ -1,4 +1,4 @@
-import { BookOpen, Home, List, MapPin } from 'lucide-react'
+import { BookHeart, type LucideIcon, MapPinned, MoonStar, ScrollText } from 'lucide-react'
 import { NavLink, useLocation } from 'react-router-dom'
 
 import { cn } from '@/utils/cn'
@@ -9,7 +9,7 @@ interface NavItem {
   route: string
   value: AppTab
   matchPaths: string[]
-  icon: typeof Home
+  icon: LucideIcon
 }
 
 const navItems: NavItem[] = [
@@ -18,28 +18,28 @@ const navItems: NavItem[] = [
     route: '/',
     value: 'home',
     matchPaths: ['/'],
-    icon: Home,
+    icon: MoonStar,
   },
   {
     label: 'Doa & Dzikir',
     route: '/doa',
     value: 'doa',
     matchPaths: ['/doa', '/dzikir'],
-    icon: BookOpen,
+    icon: BookHeart,
   },
   {
     label: 'Ziyarah',
     route: '/ziyarah',
     value: 'ziyarah',
     matchPaths: ['/ziyarah'],
-    icon: MapPin,
+    icon: MapPinned,
   },
   {
     label: 'Manasik',
     route: '/manasik',
     value: 'manasik',
     matchPaths: ['/manasik'],
-    icon: List,
+    icon: ScrollText,
   },
 ]
 
