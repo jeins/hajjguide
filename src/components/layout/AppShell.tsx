@@ -13,15 +13,17 @@ export function AppShell() {
   useScrollReset(contentRef)
 
   return (
-    <div className="relative mx-auto h-dvh w-full max-w-md overflow-hidden bg-[var(--color-bg)] text-[var(--color-text)]">
+    <div className="relative mx-auto h-dvh w-full overflow-hidden bg-[var(--color-bg)] text-[var(--color-text)]">
       <TopBar />
       <OfflineBanner />
       <main
         ref={contentRef}
-        className="page-content absolute inset-x-0 top-0 bottom-0 overflow-y-auto px-4 pt-[calc(var(--top-bar-height)+var(--safe-area-top)+1rem)]"
+        className="page-content absolute inset-x-0 top-0 bottom-0 overflow-y-auto px-4 pt-[calc(var(--top-bar-height)+var(--safe-area-top)+1rem)] md:px-6 lg:px-8"
       >
-        <InstallBanner />
-        <Outlet />
+        <div className="mx-auto w-full max-w-5xl">
+          <InstallBanner />
+          <Outlet />
+        </div>
       </main>
       <BottomNav />
     </div>

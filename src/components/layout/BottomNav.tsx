@@ -54,10 +54,10 @@ export function BottomNav() {
 
   return (
     <nav
-      className="bottom-nav fixed inset-x-0 bottom-0 left-1/2 z-40 w-full max-w-md -translate-x-1/2 bg-[color:color-mix(in_srgb,var(--color-surface)_92%,white_8%)] px-2 pt-2 shadow-[var(--shadow-nav)] backdrop-blur-xl"
+      className="bottom-nav fixed inset-x-0 bottom-0 left-1/2 z-40 w-full max-w-5xl -translate-x-1/2 bg-[color:color-mix(in_srgb,var(--color-surface)_92%,white_8%)] px-2 pt-2 shadow-[var(--shadow-nav)] backdrop-blur-xl md:px-4"
       aria-label="Navigasi utama"
     >
-      <ul className="grid grid-cols-4 gap-1">
+      <ul className="mx-auto grid max-w-3xl grid-cols-4 gap-1">
         {navItems.map((item) => {
           const isActive = item.matchPaths.some((path) =>
             path === '/'

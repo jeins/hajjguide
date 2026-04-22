@@ -60,7 +60,7 @@ export function TopBar() {
 
   return (
     <header className="top-bar absolute inset-x-0 top-0 z-20 border-b border-[var(--color-divider)] bg-[var(--color-bg)]/95 backdrop-blur-xl">
-      <div className="flex h-[var(--top-bar-height)] items-center justify-between px-4">
+      <div className="mx-auto flex h-[var(--top-bar-height)] w-full max-w-5xl items-center justify-between px-4 md:px-6 lg:px-8">
         <div className="w-12">
           {showBack ? (
             <Button

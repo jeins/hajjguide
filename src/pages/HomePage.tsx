@@ -108,7 +108,7 @@ export function HomePage() {
       <JadwalHajiBanner />
 
       <section className="space-y-3">
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
           {quickActions.map((item) => {
             const Icon = item.icon
 
