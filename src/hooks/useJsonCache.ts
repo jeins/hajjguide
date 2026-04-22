@@ -8,11 +8,24 @@ interface UseJsonCacheOptions {
 
 type JsonCacheError = 'offline-no-cache' | 'fetch-failed' | null
 
-async function bustSwCache(url: string): Promise<void> {
-  if ('caches' in window) {
-    const cache = await caches.open('json-data-cache')
-    await cache.delete(url)
+const JSON_DATA_CACHE_NAME = 'json-data-cache'
+
+async function persistJsonCache(url: string, response: Response): Promise<void> {
+  if (!('caches' in window)) {
+    return
   }
+
+  const cache = await caches.open(JSON_DATA_CACHE_NAME)
+  await cache.put(url, response)
+}
+
+async function bustSwCache(url: string): Promise<void> {
+  if (!('caches' in window)) {
+    return
+  }
+
+  const cache = await caches.open(JSON_DATA_CACHE_NAME)
+  await cache.delete(url)
 }
 
 export function useJsonCache<T>(
@@ -81,6 +94,7 @@ export function useJsonCache<T>(
           throw new Error('fetch-failed')
         }
 
+        await persistJsonCache(url, response.clone())
         const json = (await response.json()) as T
 
         setCache(key, json)
@@ -118,6 +132,7 @@ export function useJsonCache<T>(
         throw new Error('fetch-failed')
       }
 
+      await persistJsonCache(url, response.clone())
       const freshData = (await response.json()) as T
       setCache(key, freshData)
     } catch {

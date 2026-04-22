@@ -83,6 +83,7 @@ function patchPwaManifestPlugin() {
     name: 'patch-pwa-manifest',
     async closeBundle() {
       const manifestPath = path.resolve(__dirname, 'dist/manifest.webmanifest')
+      const indexHtmlPath = path.resolve(__dirname, 'dist/index.html')
 
       try {
         const manifestRaw = await fs.readFile(manifestPath, 'utf8')
@@ -127,6 +128,21 @@ function patchPwaManifestPlugin() {
           error instanceof Error ? error.message : error
         )
       }
+
+      try {
+        const indexHtml = await fs.readFile(indexHtmlPath, 'utf8')
+        const sanitizedHtml = indexHtml.replace(
+          /<script id="vite-plugin-pwa:register-sw"[^>]*><\/script>/,
+          ''
+        )
+
+        await fs.writeFile(indexHtmlPath, sanitizedHtml, 'utf8')
+      } catch (error) {
+        console.warn(
+          '[patch-pwa-manifest] Failed to update index.html:',
+          error instanceof Error ? error.message : error
+        )
+      }
     },
   }
 }
@@ -140,7 +156,7 @@ export default defineConfig({
     VitePWA({
       registerType: 'prompt',
       strategies: 'generateSW',
-      injectRegister: 'auto',
+      injectRegister: false,
       includeAssets: [
         'favicon.ico',
         'apple-touch-icon.png',
@@ -183,6 +199,8 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2}'],
         cleanupOutdatedCaches: true,
+        clientsClaim: true,
+        navigateFallback: 'index.html',
         runtimeCaching: [
           {
             urlPattern: /\/data\/.*\.json$/,

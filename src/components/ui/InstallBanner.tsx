@@ -4,9 +4,10 @@ import { Button } from '@/components/ui/Button'
 import { usePwaInstall } from '@/hooks/usePwaInstall'
 
 export function InstallBanner() {
-  const { canInstall, isInstalled, install, dismiss } = usePwaInstall()
+  const { canInstall, isInstalled, showBanner, installLabel, installDescription, install, dismiss } =
+    usePwaInstall()
 
-  if (!canInstall || isInstalled) {
+  if (!showBanner || isInstalled) {
     return null
   }
 
@@ -25,8 +26,7 @@ export function InstallBanner() {
                   Install Teman Haji
                 </p>
                 <p className="text-xs leading-5 text-[var(--color-text-muted)]">
-                  Tambahkan ke layar utama agar terasa seperti aplikasi mobile dan tetap nyaman
-                  dipakai offline.
+                  {installDescription}
                 </p>
               </div>
               <button
@@ -40,13 +40,19 @@ export function InstallBanner() {
             </div>
 
             <div className="mt-3 flex justify-end">
-              <Button
-                size="sm"
-                leftIcon={<Download className="h-4 w-4" />}
-                onClick={() => void install()}
-              >
-                Install App
-              </Button>
+              {canInstall ? (
+                <Button
+                  size="sm"
+                  leftIcon={<Download className="h-4 w-4" />}
+                  onClick={() => void install()}
+                >
+                  {installLabel}
+                </Button>
+              ) : (
+                <span className="rounded-full bg-[var(--color-primary-light)] px-3 py-1.5 text-[11px] font-semibold tracking-[0.04em] text-[var(--color-primary)] uppercase">
+                  {installLabel}
+                </span>
+              )}
             </div>
           </div>
         </div>
