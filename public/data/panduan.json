@@ -1,0 +1,280 @@
+[
+  {
+    "panduanUmrah": [
+      {
+        "mengenakanIhram": {
+          "title": "Mengenakan Ihram",
+          "subtitle": "Miqat",
+          "description": "Di Miqat, niatkan Umrah. Bersuci & kenakan pakaian Ihram (dua kain putih tidak berjahit untuk pria), dan ucapkan Talbiyah: 'Labbayk Allāhumma Umratan.'",
+          "steps": [
+            {
+              "title": "Bersuci (Ghusl)",
+              "description": "Lakukan ghusl (mandi wajib) sebelum berihram. Potong kuku, rapikan rambut berlebih, dan gunakan kamar mandi. Ini terakhir kalinya Anda bisa merawat diri hingga Umrah selesai."
+            },
+            {
+              "title": "Kenakan pakaian Ihram",
+              "description": "Pria mengenakan dua kain putih tidak berjahit — izar (kain bawah) dililitkan di pinggang dan rida (kain atas) disampirkan di bahu. Wanita mengenakan pakaian sopan biasa dan tidak boleh menutupi wajah atau tangan."
+            },
+            {
+              "title": "Gunakan parfum sebelum niat",
+              "description": "Disunnahkan memakai parfum di badan (bukan di kain Ihram) sebelum berniat. Setelah berniat, parfum dan produk beraroma menjadi terlarang."
+            },
+            {
+              "title": "Shalat dua rakaat",
+              "description": "Shalat dua rakaat sunnah di Miqat (atau sebelum sampai). Baca Surah al-Kafirun pada rakaat pertama dan Surah al-Ikhlas pada rakaat kedua. Shalat ini dianjurkan tetapi tidak wajib."
+            },
+            {
+              "title": "Niatkan (Niyyah)",
+              "description": "Di Miqat, niatkan dalam hati untuk Umrah dan ucapkan: 'Labbayk Allāhumma Umratan' (Aku memenuhi panggilan-Mu, ya Allah, untuk Umrah). Niat inilah yang resmi memasukkan Anda ke dalam keadaan Ihram."
+            },
+            {
+              "title": "Membaca Talbiyah",
+              "description": "Mulailah sering membaca Talbiyah: 'Labbayk Allāhumma labbayk, labbayka lā sharīka laka labbayk. Innal-ḥamda wan-ni'mata laka wal-mulk, lā sharīka lak.' Terus membacanya sampai memulai Tawaf."
+            },
+            {
+              "title": "Patuhi larangan Ihram",
+              "description": "Selama Ihram, hindari: memotong rambut atau kuku, menggunakan parfum, menutup kepala (pria), memakai pakaian berjahit (pria), berburu, hubungan suami istri, serta bertengkar atau berkelahi. Wanita tidak boleh menutup wajah atau memakai sarung tangan."
+            }
+          ]
+        },
+        "tawaf": {
+          "title": "Tawaf (Mengelilingi Ka'bah)",
+          "subtitle": "Masjid Al-Haram",
+          "description": "Mengelilingi Ka'bah tujuh kali berlawanan arah jarum jam, dimulai dari Hajar Aswad. Pria hendaknya melakukan Idtiba (membuka bahu kanan) sepanjang tawaf dan Raml (berjalan cepat) pada tiga putaran pertama.",
+          "steps": [
+            {
+              "title": "Persiapan Tawaf",
+              "description": "Pastikan Anda dalam keadaan wudhu. Pria hendaknya melakukan Idtiba dengan meletakkan bagian tengah Ihram di bawah ketiak kanan dan mengalungkan ujungnya di bahu kiri, membiarkan bahu kanan terbuka."
+            },
+            {
+              "title": "Mulai di Hajar Aswad",
+              "description": "Berdiri menghadap Hajar Aswad. Niatkan untuk Tawaf. Jika memungkinkan, sentuh atau cium Hajar Aswad. Jika tidak, tunjuk ke arahnya dengan tangan kanan dan ucapkan 'Bismillah, Allahu Akbar.'"
+            },
+            {
+              "title": "Berputar berlawanan arah jarum jam",
+              "description": "Berjalan berlawanan arah jarum jam mengelilingi Ka'bah, dengan Ka'bah di sisi kiri Anda. Pada tiga putaran pertama, pria hendaknya melakukan Raml (berjalan cepat dengan langkah pendek). Empat putaran sisanya berjalan dengan kecepatan normal."
+            },
+            {
+              "title": "Berdoa selama setiap putaran",
+              "description": "Tidak ada doa khusus untuk Tawaf kecuali antara Rukun Yamani dan Hajar Aswad, di mana Anda membaca: 'Rabbana atina fid-dunya hasanah wa fil-akhirati hasanah wa qina adhaban-nar.' Anda boleh berdoa secara pribadi sepanjang tawaf."
+            },
+            {
+              "title": "Menyentuh Rukun Yamani",
+              "description": "Saat melewati Rukun Yamani, sentuh dengan tangan kanan jika memungkinkan tanpa mendorong atau berdesakan. Jangan menciumnya. Jika tidak bisa menjangkaunya, lanjutkan berjalan — jangan menunjuk ke arahnya."
+            },
+            {
+              "title": "Selesaikan tujuh putaran",
+              "description": "Selesaikan ketujuh putaran. Setiap kali melewati Hajar Aswad, ucapkan 'Allahu Akbar' dan tunjuk ke arahnya dengan tangan kanan. Setelah menyelesaikan putaran ketujuh di Hajar Aswad, Tawaf Anda selesai."
+            },
+            {
+              "title": "Shalat dua rakaat di Maqam Ibrahim",
+              "description": "Setelah menyelesaikan Tawaf, shalat dua rakaat di belakang Maqam Ibrahim. Baca Surah al-Kafirun pada rakaat pertama dan Surah al-Ikhlas pada rakaat kedua. Jika area terlalu ramai, Anda boleh shalat di mana saja di masjid."
+            }
+          ]
+        },
+        "minumZamzam": {
+          "title": "Minum Air Zamzam",
+          "subtitle": "Masjid Al-Haram",
+          "description": "Setelah shalat di belakang Maqam Ibrahim, minum air Zamzam. Menghadap Ka'bah, ucapkan 'Bismillah,' dan berdoa saat minum.",
+          "steps": [
+            {
+              "title": "Menuju stasiun air Zamzam",
+              "description": "Setelah shalat dua rakaat di belakang Maqam Ibrahim, menuju ke dispenser air Zamzam yang tersedia di seluruh Masjid al-Haram. Air Zamzam dingin dan bersuhu ruangan tersedia di setiap lantai."
+            },
+            {
+              "title": "Menghadap Ka'bah",
+              "description": "Berdiri atau duduk menghadap arah Ka'bah sebelum minum. Ini adalah Sunnah Nabi ﷺ saat minum air Zamzam."
+            },
+            {
+              "title": "Ucapkan Bismillah",
+              "description": "Mulailah dengan mengucapkan 'Bismillah' (Dengan nama Allah) sebelum minum, seperti sebelum makan atau minum apa pun."
+            },
+            {
+              "title": "Berdoa sebelum minum",
+              "description": "Berdoalah dengan tulus sebelum atau saat minum. Nabi ﷺ bersabda: 'Air Zamzam adalah untuk tujuan apa pun ia diminum.' Mintalah kepada Allah kesehatan, ampunan, petunjuk, atau kebutuhan apa pun."
+            },
+            {
+              "title": "Minum sepuasnya",
+              "description": "Minumlah air Zamzam sepuasnya. Disunnahkan minum dalam tiga tegukan dan mengucapkan 'Alhamdulillah' setelah selesai. Nabi ﷺ minum Zamzam sambil berdiri, jadi baik berdiri maupun duduk diperbolehkan."
+            },
+            {
+              "title": "Tuangkan sedikit ke kepala (opsional)",
+              "description": "Diriwayatkan bahwa Nabi ﷺ menuangkan air Zamzam di atas kepalanya. Anda boleh melakukan hal ini juga untuk mencari keberkahan. Kemudian menuju ke Safa untuk memulai Sa'i."
+            }
+          ]
+        },
+        "sai": {
+          "title": "Sa' i (Berjalan antara Safa dan Marwah)",
+          "subtitle": "Safa & Marwah",
+          "description": "Berjalan antara Safa dan Marwah tujuh kali (Safa → Marwah = 1, Marwah → Safa = 2, dst.). Mulai di Safa dan berakhir di Marwah. Di Safa, menghadap Ka'bah, angkat tangan dan berdoa. Pria hendaknya berlari kecil di antara dua tanda hijau.",
+          "steps": [
+            {
+              "title": "Menuju Bukit Safa",
+              "description": "Setelah menyelesaikan Tawaf dan minum air Zamzam, menuju ke Bukit Safa. Saat mendekati, bacalah: 'Innas-Safa wal-Marwata min sha'a'irillah.'"
+            },
+            {
+              "title": "Berdoa di Safa",
+              "description": "Naiklah ke Safa hingga bisa melihat Ka'bah. Menghadap Ka'bah, angkat tangan, dan pujilah Allah. Ucapkan 'La ilaha illallah' dan 'Allahu Akbar,' lalu berdoa secara pribadi. Ulangi dzikir dan doa tiga kali — ini adalah Sunnah."
+            },
+            {
+              "title": "Berjalan menuju Marwah",
+              "description": "Turun dari Safa dan berjalan menuju Marwah. Saat mencapai lampu hijau (yang menandai lembah), pria hendaknya berlari kecil di antara dua tanda hijau. Wanita berjalan dengan kecepatan normal sepanjang jalan."
+            },
+            {
+              "title": "Berdoa di Marwah",
+              "description": "Setibanya di Marwah, menghadap arah Ka'bah, angkat tangan, dan ulangi dzikir dan doa yang sama seperti di Safa. Ini menyelesaikan satu putaran (Safa → Marwah = putaran 1)."
+            },
+            {
+              "title": "Lanjutkan tujuh putaran",
+              "description": "Lanjutkan berjalan bolak-balik: Marwah → Safa = putaran 2, Safa → Marwah = putaran 3, dan seterusnya. Selesaikan ketujuh putaran — Anda akan berakhir di Marwah. Berdoalah dengan bebas selama berjalan di antara bukit."
+            },
+            {
+              "title": "Berlari kecil di antara tanda hijau (pria)",
+              "description": "Pada setiap putaran, pria hendaknya berlari kecil di antara dua pasang lampu hijau. Ini mengenang pencarian air yang mendesak oleh Hajar (AS). Di luar tanda hijau, berjalanlah dengan kecepatan normal dan berdoa."
+            },
+            {
+              "title": "Selesaikan Sa'i di Marwah",
+              "description": "Setelah menyelesaikan putaran ketujuh di Marwah, Sa'i Anda selesai. Berdoalah untuk terakhir kalinya. Anda sekarang siap untuk langkah berikutnya — mencukur atau memotong rambut untuk keluar dari keadaan Ihram."
+            }
+          ]
+        },
+        "tahalul": {
+          "title": "Tahalul (Mencukur atau Memotong Rambut)",
+          "subtitle": "Mekah",
+          "description": "Setelah menyelesaikan Sa'i, pria mencukur kepala (halq — lebih utama) atau memendekkan rambut secara merata (taqsir). Wanita memotong rambut sepanjang ujung jari dari ujung rambut. Ini menyelesaikan Umrah dan Anda bebas dari semua larangan Ihram.",
+          "steps": [
+            {
+              "title": "Keluar dari Masjid al-Haram",
+              "description": "Setelah menyelesaikan Sa'i di Marwah, keluarlah dari masjid. Menuju ke salah satu dari banyak tempat pangkas rambut yang terletak di dekat Haram, terutama di area Marwah yang banyak tersedia."
+            },
+            {
+              "title": "Pilih Halq atau Taqsir (pria)",
+              "description": "Pria memiliki dua pilihan: Halq (mencukur seluruh kepala) yang lebih utama dan dipuji oleh Nabi ﷺ tiga kali, atau Taqsir (memendekkan rambut secara merata dari semua sisi minimal sepanjang ujung jari)."
+            },
+            {
+              "title": "Wanita memotong rambut",
+              "description": "Wanita hendaknya mengumpulkan rambut dan memotong kira-kira sepanjang ujung jari (sekitar 1–2 cm) dari ujungnya. Wanita tidak mencukur kepala. Ini bisa dilakukan secara pribadi di penginapan."
+            },
+            {
+              "title": "Pastikan rambut dipotong dari semua bagian",
+              "description": "Untuk Taqsir, pastikan rambut dipotong dari seluruh kepala, bukan hanya satu bagian. Ulama menganjurkan memotong dari semua sisi agar ritual sah. Untuk Halq, seluruh kepala harus dicukur."
+            },
+            {
+              "title": "Anda sekarang keluar dari Ihram",
+              "description": "Setelah rambut dicukur atau dipotong, semua larangan Ihram dicabut. Anda sekarang boleh memakai pakaian biasa, menggunakan parfum, dan melanjutkan aktivitas normal. Umrah Anda telah selesai — Alhamdulillah!"
+            },
+            {
+              "title": "Berdoa syukur",
+              "description": "Bersyukurlah kepada Allah karena telah memungkinkan Anda menyelesaikan Umrah. Berdoalah agar ibadah Anda diterima. Dianjurkan shalat dua rakaat syukur (Salat asy-Syukr) dan terus berdoa, karena Anda dalam keadaan yang diberkahi."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "laranganIhram": [
+      {
+        "title": "Mengenakan Pakaian Berjahit",
+        "target": "Pria",
+        "description": "Pria tidak boleh mengenakan pakaian berjahit — kemeja, celana, pakaian dalam, kaus kaki, atau sepatu yang menutupi mata kaki. Hanya dua kain Ihram putih tidak berjahit dan sandal yang diperbolehkan."
+      },
+      {
+        "title": "Menutup Kepala",
+        "target": "Pria",
+        "description": "Pria tidak boleh menutup kepala dengan apapun yang menempel di kepala — topi, sorban, helm, handuk, dll. Menggunakan payung untuk berteduh diperbolehkan."
+      },
+      {
+        "title": "Menutup Wajah",
+        "target": "Wanita",
+        "description": "Wanita tidak boleh mengenakan niqab (cadar) atau sarung tangan selama Ihram. Namun, mereka boleh menurunkan kain longgar di atas wajah saat pria non-mahram lewat."
+      },
+      {
+        "title": "Memotong atau Mencabut Rambut",
+        "target": "Semua",
+        "description": "Dilarang memotong, mencukur, mencabut, atau menghilangkan rambut dari bagian tubuh manapun selama dalam keadaan Ihram. Ini termasuk rambut kepala, rambut wajah, dan rambut tubuh."
+      },
+      {
+        "title": "Memotong Kuku",
+        "target": "Semua",
+        "description": "Memotong kuku tangan atau kuku kaki tidak diperbolehkan selama Ihram. Jika kuku patah secara alami, tidak ada denda."
+      },
+      {
+        "title": "Menggunakan Parfum atau Produk Beraroma",
+        "target": "Semua",
+        "description": "Mengoleskan parfum, cologne, sabun beraroma, atau zat wangi lainnya ke tubuh atau pakaian dilarang. Ini termasuk deodoran, sampo, dan losion beraroma."
+      },
+      {
+        "title": "Menikah atau Melamar",
+        "target": "Semua",
+        "description": "Seseorang dalam keadaan Ihram tidak boleh menikah, dinikahkan, atau melamar. Akad nikah yang dilakukan selama Ihram dianggap tidak sah."
+      },
+      {
+        "title": "Hubungan Suami Istri",
+        "target": "Semua",
+        "description": "Hubungan suami istri dilarang keras selama Ihram. Jika dilakukan sebelum Tahallul pertama, maka Haji atau Umrah menjadi batal seluruhnya."
+      },
+      {
+        "title": "Bertengkar & Perilaku Dosa",
+        "target": "Semua",
+        "description": "Berkata kotor, perbuatan dosa, atau pertengkaran yang tidak perlu sangat dilarang. Allah berfirman: 'Barangsiapa melaksanakan haji, maka tidak boleh berkata kotor, berbuat fasik, dan bertengkar.' (QS Al-Baqarah: 197)"
+      }
+    ]
+  },
+  {
+    "barangKoperBesar": [
+      {
+        "title": "Pakaian Musim Panas dan Pakaian Pribadi",
+        "description": "Bawalah pakaian musim panas berbahan katun yang mudah menyerap keringat dan tidak menyerap panas secara berlebihan. Sertakan celana, kemeja, kaus kaki, piyama, serta pakaian dalam secukupnya sesuai lama tinggal. Bagi jemaah perempuan, pakaian yang dibawa hendaknya sesuai dengan ketentuan hijab dan menutup aurat secara sempurna."
+      },
+      {
+        "title": "Perlengkapan Ibadah",
+        "description": "Sertakan Al-Qur’an ukuran kecil, buku panduan Haji dan Umrah, peci, serta tasbih. Perlengkapan ini dapat pula dimasukkan ke dalam tas kabin sesuai kebutuhan selama perjalanan."
+      },
+      {
+        "title": "Perlengkapan Kebersihan dan Perawatan Diri",
+        "description": "Bawalah perlengkapan kebersihan pribadi, seperti sikat dan pasta gigi, sabun, sampo, serta perlengkapan mandi lainnya. Peralatan cukur, gunting kuku, gunting rambut, atau alat cukur sekali pakai harus dimasukkan ke dalam koper bagasi utama. Perlu diperhatikan bahwa benda tajam, seperti pisau dan gunting, tidak diperkenankan dibawa dalam tas kabin."
+      },
+      {
+        "title": "Obat-obatan dan Perlengkapan Kesehatan",
+        "description": "Obat-obatan yang dikonsumsi secara rutin wajib dibawa dalam jumlah yang mencukupi selama masa ibadah. Sertakan pula krim tabir surya (sunscreen) dan perlengkapan kesehatan pribadi lainnya sesuai kebutuhan."
+      },
+      {
+        "title": "Sandal untuk Ihram",
+        "description": "Bawalah sandal yang sesuai dengan ketentuan ihram, khusus pria yaitu terbuka pada bagian tumit dan punggung kaki juga terlihat semua jari-jari kaki. Bagi jemaah laki-laki, diutamakan seluruh jari kaki terlihat sesuai ketentuan fikih ihram."
+      },
+      {
+        "title": "Perlengkapan Ihram",
+        "description": "Kain ihram untuk pria, Baju Ihram (busana muslimah pada umumnya) untuk perempuan dan sabuk penyimpan uang dapat disimpan di dalam koper utama dan digunakan sesuai jadwal pelaksanaan ibadah."
+      }
+    ]
+  },
+  {
+    "barangKoperKecil": [
+      {
+        "title": "Uang Saku",
+        "description": "Uang secukupnya untuk masa haji. (Untuk perjalanan, uang saku harian sekitar 25–45 USD sudah cukup.)"
+      },
+      {
+        "title": "Dokumen Perjalanan",
+        "description": "Paspor (untuk passport WNI harus membawa resident permit), buku/kartu vaksinasi meningitis, dan dokumen penting lainnya. Bukan di koper yang diserahkan ke bagasi."
+      },
+      {
+        "title": "Obat/Barang Pribadi",
+        "description": "Obat-obatan kecil/rutin, sajadah, bekal perjalanan, dan barang lain yang mungkin diperlukan di perjalanan harus dimasukkan ke dalam tas tangan atau tas punggung yang sesuai (maksimal 8 kg). Tas ini tidak boleh diserahkan ke bagasi pesawat kecuali jika ada cairan dengan jumlah yang banyak."
+      },
+      {
+        "title": "Perlengkapan Pribadi",
+        "description": "Ponsel (kartu SIM bisa dibeli di Arab Saudi), tissue, kacamata hitam, dan handuk kecil akan memberikan kemudahan tambahan."
+      },
+      {
+        "title": "Perangkat Smartphone",
+        "description": "Powerbank (baterai cadangan untuk mengisi daya ponsel) akan sangat dibutuhkan di tenda Arafah/Mina."
+      },
+      {
+        "title": "Adaptor & Earphone",
+        "description": "Earphone untuk perangkat audio harus memiliki colokan 3,5 mm. Di Arab Saudi, stopkontak listrik umumnya memiliki tiga lubang, sehingga adaptor diperlukan."
+      }
+    ]
+  }
+]
