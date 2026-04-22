@@ -10,6 +10,7 @@ import {
 import { useNavigate } from 'react-router-dom'
 
 import { Badge, Button, Card } from '@/components/ui'
+import { JadwalHajiBanner } from '@/features/home/components/JadwalHajiBanner'
 import { useJsonCache } from '@/hooks/useJsonCache'
 import { useCacheStore } from '@/store/useCacheStore'
 
@@ -120,6 +121,8 @@ export function HomePage() {
           </div>
         </div>
       </Card>
+
+      <JadwalHajiBanner />
 
       <section className="space-y-3">
         <div className="grid grid-cols-2 gap-3">

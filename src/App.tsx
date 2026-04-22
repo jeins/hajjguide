@@ -14,6 +14,7 @@ import {
   DoaPage,
   DzikirPage,
   HomePage,
+  JadwalHajiPage,
   ManasikPage,
   NotFoundPage,
   PanduanPage,
@@ -90,6 +91,14 @@ const router = createHashRouter([
         element: <ZiyarahPage />,
         handle: {
           title: 'Ziyarah',
+        },
+      },
+      {
+        path: 'jadwal-haji',
+        element: <JadwalHajiPage />,
+        handle: {
+          title: 'Jadwal Haji 2026',
+          showBack: true,
         },
       },
       {

@@ -131,6 +131,10 @@ button {
   padding-bottom: calc(var(--bottom-nav-height) + var(--safe-area-bottom) + var(--space-4));
 }
 
+.page-content:has(> .page-content--no-top-padding) {
+  padding-top: 0;
+}
+
 .top-bar {
   padding-top: var(--safe-area-top);
   height: calc(var(--top-bar-height) + var(--safe-area-top));
@@ -364,6 +368,186 @@ button {
   color: white;
 }
 
+.home-section-label {
+  padding: 0 var(--space-1);
+  margin-bottom: var(--space-2);
+  color: var(--color-text-faint);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.jadwal-banner {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #014d52 0%, #01696f 60%, #0a8a91 100%);
+}
+
+.jadwal-banner::before {
+  content: '';
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.jadwal-banner::after {
+  content: '';
+  position: absolute;
+  right: 40px;
+  bottom: -20px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.day-selector {
+  display: flex;
+  gap: var(--space-2);
+  overflow-x: auto;
+  scrollbar-width: none;
+  background: var(--color-bg);
+  position: sticky;
+  top: calc(var(--top-bar-height) + var(--safe-area-top));
+  z-index: 10;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.day-selector::-webkit-scrollbar {
+  display: none;
+}
+
+.day-tab {
+  display: flex;
+  min-width: 56px;
+  flex-shrink: 0;
+  cursor: pointer;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  border-radius: var(--radius-lg);
+  padding: 8px 14px;
+  transition: all 0.2s ease;
+}
+
+.day-tab--active {
+  background: var(--color-primary);
+  color: white;
+  box-shadow: 0 4px 12px rgba(1, 105, 111, 0.3);
+}
+
+.day-tab--inactive {
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  border: 1.5px solid var(--color-border);
+}
+
+.day-tab-number {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.day-tab-label {
+  max-width: 52px;
+  text-align: center;
+  font-size: 9px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  opacity: 0.8;
+}
+
+.day-header {
+  animation: fade-slide-in 0.25s ease;
+}
+
+.timeline-container {
+  position: relative;
+  padding-left: 28px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 0;
+  top: 20px;
+  z-index: 1;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--color-bg);
+  border-radius: 50%;
+  background: var(--color-primary);
+  box-shadow: 0 0 0 2px var(--color-primary);
+}
+
+.timeline-line {
+  position: absolute;
+  left: 5px;
+  top: 32px;
+  bottom: -12px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--color-primary) 0%, rgba(1, 105, 111, 0.15) 100%);
+}
+
+.activity-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  margin-bottom: var(--space-3);
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+
+.activity-card--open {
+  box-shadow: 0 4px 16px rgba(1, 105, 111, 0.12);
+  border-left: 3px solid var(--color-primary);
+}
+
+.activity-card-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-4);
+  cursor: pointer;
+}
+
+.activity-title {
+  padding-right: 32px;
+  color: var(--color-text);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.activity-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.activity-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
 .json-key {
   color: var(--color-primary);
   font-family: 'JetBrains Mono', monospace;
@@ -432,5 +616,17 @@ button {
 
   80% {
     transform: translateX(4px);
+  }
+}
+
+@keyframes fade-slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
