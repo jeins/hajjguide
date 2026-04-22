@@ -4,6 +4,7 @@ import {
   Clock3,
   MapPinned,
   RefreshCw,
+  Scroll,
   ScrollText,
 } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
@@ -11,7 +12,6 @@ import { useNavigate } from 'react-router-dom'
 import { Badge, Button, Card } from '@/components/ui'
 import { useJsonCache } from '@/hooks/useJsonCache'
 import { useCacheStore } from '@/store/useCacheStore'
-import { cn } from '@/utils/cn'
 
 interface PrayerTimesData {
   location: string
@@ -39,6 +39,12 @@ const quickActions: QuickAction[] = [
     description: 'Kumpulan doa inti dan dzikir harian dalam satu alur.',
     route: '/doa',
     icon: BookMarked,
+  },
+  {
+    label: 'Panduan',
+    description: 'Panduan umrah, larangan ihram, dan checklist barang.',
+    route: '/panduan',
+    icon: Scroll,
   },
   {
     label: 'Ziyarah',
@@ -104,7 +110,7 @@ export function HomePage() {
               Selamat Datang, Jamaah <span aria-hidden="true">🕌</span>
             </h1>
             <p className="max-w-[28ch] text-sm leading-6 text-white/80">
-              Fondasi aplikasi sudah siap untuk menemani doa, dzikir, media, dan ziyarah selama
+              Fondasi aplikasi sudah siap untuk menemani doa, panduan, media, dan ziyarah selama
               perjalanan Haji 2026.
             </p>
           </div>
@@ -117,17 +123,14 @@ export function HomePage() {
 
       <section className="space-y-3">
         <div className="grid grid-cols-2 gap-3">
-          {quickActions.map((item, index) => {
+          {quickActions.map((item) => {
             const Icon = item.icon
-            const isLastOddItem =
-              quickActions.length % 2 !== 0 && index === quickActions.length - 1
-
             return (
               <Card
                 key={item.route}
                 pressable
                 onClick={() => navigate(item.route)}
-                className={cn('min-h-32 space-y-3', isLastOddItem && 'col-span-2')}
+                className="min-h-32 space-y-3"
               >
                 <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--color-primary-light)] text-[var(--color-primary)]">
                   <Icon className="h-5 w-5" />

@@ -16,6 +16,7 @@ import {
   HomePage,
   ManasikPage,
   NotFoundPage,
+  PanduanPage,
   ZiyarahPage,
 } from '@/pages'
 import { useAppStore } from '@/store/useAppStore'
@@ -89,6 +90,45 @@ const router = createHashRouter([
         element: <ZiyarahPage />,
         handle: {
           title: 'Ziyarah',
+        },
+      },
+      {
+        path: 'panduan',
+        element: <PanduanPage />,
+        handle: {
+          title: 'Panduan Haji',
+        },
+      },
+      {
+        path: 'panduan/umrah',
+        element: <PanduanPage />,
+        handle: {
+          title: 'Panduan Umrah',
+          showBack: true,
+        },
+      },
+      {
+        path: 'panduan/larangan',
+        element: <PanduanPage />,
+        handle: {
+          title: 'Larangan Ihram',
+          showBack: true,
+        },
+      },
+      {
+        path: 'panduan/koper-besar',
+        element: <PanduanPage />,
+        handle: {
+          title: 'Koper Besar',
+          showBack: true,
+        },
+      },
+      {
+        path: 'panduan/koper-kecil',
+        element: <PanduanPage />,
+        handle: {
+          title: 'Koper Kecil / Kabin',
+          showBack: true,
         },
       },
       {

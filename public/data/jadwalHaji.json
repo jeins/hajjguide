@@ -1,0 +1,140 @@
+[
+  {
+    "date": "8 Dzulhijjah",
+    "name": "Hari Tarwiyah",
+    "description": "Jamaah bersiap dan menuju Mina",
+    "steps": [
+      {
+        "title": "Megenakan Ihram Haji",
+        "time": "Pagi",
+        "place": "Penginapan di Mekah",
+        "details": "Lakukan ghusl / bersuci, kenakan pakaian Ihram, dan niatkan Haji: Labbayk Allāhumma Hajjan."
+      },
+      {
+        "title": "Menuju Mina",
+        "time": "Sebelum Dzuhur",
+        "place": "Mina",
+        "details": "Pergi ke Mina dan masuk tenda. Shalat Dzuhur, Ashar, Maghrib, dan Isya (diqashar)."
+      },
+      {
+        "title": "Bermalam di Mina",
+        "time": "Malam",
+        "place": "Mina",
+        "details": "Istirahat dan perbanyak dzikir, membaca Al-Quran, dan persiapan untuk hari Arafah."
+      }
+    ]
+  },
+  {
+    "date": "9 Dzulhijjah",
+    "name": "Hari Arafah",
+    "description": "Puncak ibadah Haji, wukuf di Arafah",
+    "steps": [
+      {
+        "title": "Berangkat ke Arafah",
+        "time": "Setelah Subuh",
+        "place": "Arafah",
+        "details": "Pergi ke Padang Arafah, tempat wukuf. Shalat Dzuhur dan Ashar (diqashar) di Arafah."
+      },
+      {
+        "title": "Wukuf di Arafah",
+        "time": "Dzuhur hingga Maghrib",
+        "place": "Arafah",
+        "details": "Ibadah terpenting dalam Haji. Habiskan seluruh sore dengan doa, dzikir, dan permohonan. Jamak Dzuhur dan Ashar. Nabi ﷺ bersabda: 'Haji adalah Arafah.'"
+      },
+      {
+        "title": "Malam di Muzdalifah",
+        "time": "Setelah Maghrib",
+        "place": "Muzdalifah",
+        "details": "Setelah Maghrib, pergi ke Muzdalifah. Shalat Maghrib dan Isya (diqashar) di Muzdalifah. Bermalam di sana. Mengumpulkan krikil untuk lempar Jumrah 49 / 70 butir."
+      }
+    ]
+  },
+  {
+    "date": "10 Dzulhijjah",
+    "name": "Hari Nahr (Idul Adha)",
+    "description": "Lempar Jumrah, penyembelihan hewan kurban, Mencukur / Memotong Rambut, Tawaf ifadah & sa'i",
+    "steps": [
+      {
+        "title": "Lempar Jumrah Aqabah",
+        "time": "Setelah Subuh",
+        "place": "Jamarat, Mina",
+        "details": "Pergi ke Mina untuk melempar Jumrah Aqabah dengan 7 kerikil."
+      },
+      {
+        "title": "Penyembelihan Hewan Kurban",
+        "time": "Setelah Lempar Jumrah",
+        "place": "Mina",
+        "details": "Sembelih hewan kurban sesuai dengan ketentuan. Melalui Nusuk / Hisar."
+      },
+      {
+        "title": "Mencukur / Memotong Rambut",
+        "time": "Setelah Berkurban",
+        "place": "Mina",
+        "details": "Pria mencukur atau memotong; wanita memotong sepanjang ujung jari. Tahallul pertama — sebagian besar larangan Ihram dicabut."
+      },
+      {
+        "title": "Tawaf Ifadah & Sa'i",
+        "time": "Kapan Saja / Tunda",
+        "place": "Masjid Al-Haram, Mekah",
+        "details": "Kembali ke Mekah untuk melakukan Tawaf Ifadah, yang merupakan rukun Haji. Setelah itu, shalat di belakang Maqam Ibrahim dan minum air Zamzam."
+      }
+    ]
+  },
+  {
+    "date": "11 Dzulhijjah",
+    "name": "Hari Tasyriq 1",
+    "description": "Lempar Jumrah & berdiam di Mina",
+    "steps": [
+      {
+        "title": "Lempar Jumrah",
+        "time": "Setelah Dzuhur",
+        "place": "Jamarat, Mina",
+        "details": "Lempar Sughra (7), lalu Wusta (7), lalu Kubra (7) — berurutan. Total: 21 kerikil."
+      },
+      {
+        "title": "Berdiam di Mina",
+        "time": "Malam",
+        "place": "Mina",
+        "details": "Habiskan hari dengan berdiam di Mina, beribadah, dan memperbanyak dzikir. Shalat Dzuhur, Ashar, Maghrib, dan Isya (diqashar)."
+      }
+    ]
+  },
+  {
+    "date": "12 Dzulhijjah",
+    "name": "Hari Tasyriq 2",
+    "description": "Lempar Jumrah & berdiam di Mina",
+    "steps": [
+      {
+        "title": "Lempar Jumrah",
+        "time": "Setelah Dzuhur",
+        "place": "Jamarat, Mina",
+        "details": "Lempar Sughra (7), lalu Wusta (7), lalu Kubra (7) — berurutan. Total: 21 kerikil. Jika pergi hari ini, tinggalkan Mina sebelum Maghrib."
+      },
+      {
+        "title": "Pilihan: Tinggal atau Pergi",
+        "time": "Sebelum Maghrib",
+        "place": "Mina",
+        "details": "Anda boleh meninggalkan Mina sebelum Maghrib (ta'ajjul) atau tinggal untuk tanggal 13 demi pahala tambahan. Jika matahari terbenam, Anda harus tinggal."
+      }
+    ]
+  },
+  {
+    "date": "13 Dzulhijjah",
+    "name": "Hari Tasyriq 3",
+    "description": "Lempar Jumrah & berdiam di Mina",
+    "steps": [
+      {
+        "title": "Lempar Jumrah",
+        "time": "Setelah Dzuhur",
+        "place": "Jamarat, Mina",
+        "details": "Lempar Sughra (7), lalu Wusta (7), lalu Kubra (7) — berurutan. Total: 21 kerikil"
+      },
+      {
+        "title": "Tawaf Wada (Perpisahan)",
+        "time": "Siang hingga Malam",
+        "place": "Masjid Al-Haram, Mekah",
+        "details": "Lakukan Tawaf Wada sebagai ibadah terakhir di Mekah. Wanita haid dibebaskan. Berdoalah dengan sungguh-sungguh."
+      }
+    ]
+  }
+]
