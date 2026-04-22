@@ -54,7 +54,7 @@ export function BottomNav() {
 
   return (
     <nav
-      className="bottom-nav absolute inset-x-0 bottom-0 z-20 bg-[color:color-mix(in_srgb,var(--color-surface)_92%,white_8%)] px-2 pt-2 shadow-[var(--shadow-nav)] backdrop-blur-xl"
+      className="bottom-nav fixed inset-x-0 bottom-0 left-1/2 z-40 w-full max-w-md -translate-x-1/2 bg-[color:color-mix(in_srgb,var(--color-surface)_92%,white_8%)] px-2 pt-2 shadow-[var(--shadow-nav)] backdrop-blur-xl"
       aria-label="Navigasi utama"
     >
       <ul className="grid grid-cols-4 gap-1">
