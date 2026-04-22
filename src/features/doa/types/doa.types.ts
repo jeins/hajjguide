@@ -3,6 +3,7 @@ export interface RawDoaItem {
   latin: string
   ar: string
   arti?: string
+  terjemahan?: string
   referensi?: string
 }
 
@@ -15,7 +16,7 @@ export interface RawDoaSubCategoryEntry {
 }
 
 export interface RawCategoryEntry {
-  [categoryId: string]: Array<RawDoaEntry | RawDoaSubCategoryEntry>
+  [categoryId: string]: Array<RawDoaEntry | RawDoaSubCategoryEntry | RawDoaItem>
 }
 
 export interface DoaItem {
@@ -48,6 +49,7 @@ export interface DoaCategory {
   subCategories: DoaSubCategory[]
   totalCount: number
   hasStructuredSections: boolean
+  opensDirectly: boolean
 }
 
 export interface DoaSearchResult {

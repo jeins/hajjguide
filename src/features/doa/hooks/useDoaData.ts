@@ -14,8 +14,9 @@ import type {
 } from '../types/doa.types'
 
 const CATEGORY_ICONS: Record<string, string> = {
-  'umrah&Haji': '\u{1F54C}',
+  'haji&Umrah': '\u{1F54C}',
   kegiatanSehariHari: '\u{1F319}',
+  dzikirPagi: '\u{1F305}',
 }
 
 const DEFAULT_SUBCATEGORY_ID = '__default__'
@@ -60,23 +61,26 @@ export function formatCategoryLabel(id: string): string {
 }
 
 function normalizeDoaItem(
-  entry: RawDoaEntry,
+  entry: RawDoaEntry | RawDoaItem,
   index: number,
   categoryId: string,
   categoryLabel: string,
   subCategoryId: string | null,
   subCategoryLabel: string | null
 ): DoaItem | null {
-  const [doaId, rawValue] = Object.entries(entry)[0] ?? []
+  const value = isDirectDoaItem(entry)
+    ? entry
+    : ((Object.entries(entry)[0] ?? [null, null])[1] as RawDoaItem | null)
+  const generatedId = isDirectDoaItem(entry)
+    ? `${categoryId}-${slugify(entry.doaName || `doa-${index + 1}`)}-${index}`
+    : (Object.entries(entry)[0] ?? [null])[0]
 
-  if (!doaId || !rawValue) {
+  if (!generatedId || !value) {
     return null
   }
 
-  const value = rawValue as RawDoaItem
-
   return {
-    id: doaId,
+    id: generatedId,
     index,
     categoryId,
     categoryLabel,
@@ -85,17 +89,36 @@ function normalizeDoaItem(
     doaName: value.doaName,
     latin: value.latin,
     ar: value.ar,
-    arti: value.arti,
+    arti: value.arti ?? value.terjemahan,
     referensi: value.referensi,
   }
 }
 
 function isSubCategoryEntry(
-  entry: RawDoaEntry | RawDoaSubCategoryEntry
+  entry: RawDoaEntry | RawDoaSubCategoryEntry | RawDoaItem
 ): entry is RawDoaSubCategoryEntry {
+  if (isDirectDoaItem(entry)) {
+    return false
+  }
+
   const firstValue = Object.values(entry)[0]
 
   return Array.isArray(firstValue)
+}
+
+function isDirectDoaItem(entry: RawDoaEntry | RawDoaSubCategoryEntry | RawDoaItem): entry is RawDoaItem {
+  return (
+    typeof (entry as RawDoaItem).doaName === 'string' &&
+    typeof (entry as RawDoaItem).latin === 'string' &&
+    typeof (entry as RawDoaItem).ar === 'string'
+  )
+}
+
+function slugify(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
 }
 
 function normalizeCategories(rawCategories: RawCategoryEntry[] | null): DoaCategory[] {
@@ -112,7 +135,8 @@ function normalizeCategories(rawCategories: RawCategoryEntry[] | null): DoaCateg
 
     const categoryLabel = formatCategoryLabel(categoryId)
     const subCategories: DoaSubCategory[] = []
-    const flatEntries: RawDoaEntry[] = []
+    const flatEntries: Array<RawDoaEntry | RawDoaItem> = []
+    let containsDirectEntries = false
     let currentIndex = 0
 
     rawEntries.forEach((entry) => {
@@ -146,6 +170,10 @@ function normalizeCategories(rawCategories: RawCategoryEntry[] | null): DoaCateg
         return
       }
 
+      if (isDirectDoaItem(entry)) {
+        containsDirectEntries = true
+      }
+
       flatEntries.push(entry)
     })
 
@@ -177,6 +205,7 @@ function normalizeCategories(rawCategories: RawCategoryEntry[] | null): DoaCateg
         totalCount: items.length,
         hasStructuredSections:
           subCategories.length > 1 || subCategories.some((subCategory) => !subCategory.isDefault),
+        opensDirectly: containsDirectEntries,
       },
     ]
   })

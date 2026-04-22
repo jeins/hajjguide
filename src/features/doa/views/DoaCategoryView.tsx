@@ -114,7 +114,13 @@ export function DoaCategoryView({ categories, searchDoa }: DoaCategoryViewProps)
               icon={category.icon}
               label={category.label}
               totalCount={category.totalCount}
-              onClick={() => navigate(`/doa/${category.id}`)}
+              onClick={() =>
+                navigate(
+                  category.hasStructuredSections || !category.opensDirectly || category.items.length === 0
+                    ? `/doa/${category.id}`
+                    : `/doa/${category.id}/0`
+                )
+              }
             />
           ))}
 
