@@ -14,9 +14,10 @@ import type {
 } from '../types/doa.types'
 
 const CATEGORY_ICONS: Record<string, string> = {
-  'haji&Umrah': '\u{1F54C}',
+  'umrah&Haji': '\u{1F54C}',
   kegiatanSehariHari: '\u{1F319}',
   dzikirPagi: '\u{1F305}',
+  dzikirPetang: '\u{1F307}',
 }
 
 const DEFAULT_SUBCATEGORY_ID = '__default__'
@@ -106,7 +107,9 @@ function isSubCategoryEntry(
   return Array.isArray(firstValue)
 }
 
-function isDirectDoaItem(entry: RawDoaEntry | RawDoaSubCategoryEntry | RawDoaItem): entry is RawDoaItem {
+function isDirectDoaItem(
+  entry: RawDoaEntry | RawDoaSubCategoryEntry | RawDoaItem
+): entry is RawDoaItem {
   return (
     typeof (entry as RawDoaItem).doaName === 'string' &&
     typeof (entry as RawDoaItem).latin === 'string' &&

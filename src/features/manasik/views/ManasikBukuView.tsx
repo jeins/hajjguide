@@ -15,7 +15,7 @@ export function ManasikBukuView({ bukuItems }: ManasikBukuViewProps) {
     <div className="space-y-4 pb-4">
       <ResourceTabBar
         activeTab="buku"
-        onChange={(tab) => navigate(tab === 'buku' ? '/manasik/buku' : '/manasik/video')}
+        onChange={(tab) => navigate(tab === 'buku' ? '/media/buku' : '/media/video')}
       />
 
       <div className="space-y-3">

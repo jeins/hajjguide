@@ -3,7 +3,6 @@ import {
   BookMarked,
   Clock3,
   MapPinned,
-  MoonStar,
   RefreshCw,
   ScrollText,
 } from 'lucide-react'
@@ -12,6 +11,7 @@ import { useNavigate } from 'react-router-dom'
 import { Badge, Button, Card } from '@/components/ui'
 import { useJsonCache } from '@/hooks/useJsonCache'
 import { useCacheStore } from '@/store/useCacheStore'
+import { cn } from '@/utils/cn'
 
 interface PrayerTimesData {
   location: string
@@ -35,16 +35,10 @@ interface QuickAction {
 
 const quickActions: QuickAction[] = [
   {
-    label: 'Doa',
-    description: 'Kumpulan doa inti untuk perjalanan ibadah.',
+    label: 'Doa & Dzikir',
+    description: 'Kumpulan doa inti dan dzikir harian dalam satu alur.',
     route: '/doa',
     icon: BookMarked,
-  },
-  {
-    label: 'Dzikir',
-    description: 'Dzikir harian dan pengingat ringkas.',
-    route: '/dzikir',
-    icon: MoonStar,
   },
   {
     label: 'Ziyarah',
@@ -53,9 +47,9 @@ const quickActions: QuickAction[] = [
     icon: MapPinned,
   },
   {
-    label: 'Manasik',
-    description: 'Rangkaian ritual dengan urutan jelas.',
-    route: '/manasik',
+    label: 'Media',
+    description: 'Video dan buku panduan untuk persiapan ibadah.',
+    route: '/media',
     icon: ScrollText,
   },
 ]
@@ -110,7 +104,7 @@ export function HomePage() {
               Selamat Datang, Jamaah <span aria-hidden="true">🕌</span>
             </h1>
             <p className="max-w-[28ch] text-sm leading-6 text-white/80">
-              Fondasi aplikasi sudah siap untuk menemani doa, dzikir, manasik, dan ziyarah selama
+              Fondasi aplikasi sudah siap untuk menemani doa, dzikir, media, dan ziyarah selama
               perjalanan Haji 2026.
             </p>
           </div>
@@ -123,15 +117,17 @@ export function HomePage() {
 
       <section className="space-y-3">
         <div className="grid grid-cols-2 gap-3">
-          {quickActions.map((item) => {
+          {quickActions.map((item, index) => {
             const Icon = item.icon
+            const isLastOddItem =
+              quickActions.length % 2 !== 0 && index === quickActions.length - 1
 
             return (
               <Card
                 key={item.route}
                 pressable
                 onClick={() => navigate(item.route)}
-                className="min-h-32 space-y-3"
+                className={cn('min-h-32 space-y-3', isLastOddItem && 'col-span-2')}
               >
                 <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--color-primary-light)] text-[var(--color-primary)]">
                   <Icon className="h-5 w-5" />

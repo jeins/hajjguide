@@ -1,6 +1,3 @@
-import { Bookmark, BookmarkCheck } from 'lucide-react'
-import { useState } from 'react'
-
 import { useAppStore } from '@/store/useAppStore'
 
 const MIN_FONT_SIZE = 24

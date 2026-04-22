@@ -22,7 +22,7 @@ export function ManasikCategoryView({
     <div className="space-y-4 pb-4">
       <ResourceTabBar
         activeTab={activeTab}
-        onChange={(tab) => navigate(tab === 'buku' ? '/manasik/buku' : '/manasik/video')}
+        onChange={(tab) => navigate(tab === 'buku' ? '/media/buku' : '/media/video')}
       />
 
       <Card className="bg-[linear-gradient(145deg,_rgba(1,105,111,1)_0%,_rgba(39,139,145,0.92)_100%)] text-white">
@@ -31,9 +31,9 @@ export function ManasikCategoryView({
             <GraduationCap className="h-6 w-6" />
           </div>
           <div className="space-y-1.5">
-            <p className="text-lg font-bold tracking-[-0.02em]">Materi Manasik Haji</p>
+            <p className="text-lg font-bold tracking-[-0.02em]">Media Haji Guidance</p>
             <p className="text-sm leading-6 text-white/80">
-              Pilih kategori video untuk membuka pemutar dan playlist pembelajaran manasik.
+              Pilih kategori video untuk membuka pemutar dan playlist pembelajaran.
             </p>
           </div>
         </div>
@@ -44,7 +44,7 @@ export function ManasikCategoryView({
           key={subCategory.id}
           label={subCategory.label}
           videoCount={subCategory.videoCount}
-          onClick={() => navigate(`/manasik/video/${subCategory.id}`)}
+          onClick={() => navigate(`/media/video/${subCategory.id}`)}
         />
       ))}
     </div>

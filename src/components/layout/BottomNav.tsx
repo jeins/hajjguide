@@ -35,10 +35,10 @@ const navItems: NavItem[] = [
     icon: MapPinned,
   },
   {
-    label: 'Manasik',
-    route: '/manasik',
-    value: 'manasik',
-    matchPaths: ['/manasik'],
+    label: 'Media',
+    route: '/media',
+    value: 'media',
+    matchPaths: ['/media'],
     icon: ScrollText,
   },
 ]

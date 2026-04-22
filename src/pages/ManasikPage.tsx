@@ -14,15 +14,15 @@ import { useAppStore } from '@/store/useAppStore'
 function getEmptyStateCopy(error: 'offline-no-cache' | 'fetch-failed' | null) {
   if (error === 'offline-no-cache') {
     return {
-      title: 'Konten manasik belum tersedia offline',
-      description: 'Buka koneksi internet untuk memuat materi manasik ini pertama kali.',
+      title: 'Konten media belum tersedia offline',
+      description: 'Buka koneksi internet untuk memuat media ini pertama kali.',
       icon: <CloudOff className="h-6 w-6" />,
     }
   }
 
   return {
-    title: 'Data manasik belum bisa dimuat',
-    description: 'Coba lagi sebentar lagi atau segarkan cache manasik.',
+    title: 'Data media belum bisa dimuat',
+    description: 'Coba lagi sebentar lagi atau segarkan cache media.',
     icon: <AlertCircle className="h-6 w-6" />,
   }
 }
@@ -46,7 +46,7 @@ export function ManasikPage() {
       setLayoutState({
         title: activeSubCategory.label,
         showBack: true,
-        backPath: '/manasik/video',
+        backPath: '/media/video',
         actions: [],
         hideBottomNav: false,
       })
@@ -55,9 +55,9 @@ export function ManasikPage() {
 
     if (activeTab === 'buku') {
       setLayoutState({
-        title: 'Manasik Haji',
+        title: 'Media',
         showBack: true,
-        backPath: '/manasik',
+        backPath: '/media',
         actions: [],
         hideBottomNav: false,
       })
@@ -65,7 +65,7 @@ export function ManasikPage() {
     }
 
     setLayoutState({
-      title: 'Manasik Haji',
+      title: 'Media',
       showBack: false,
       backPath: null,
       actions: [],
@@ -113,10 +113,10 @@ export function ManasikPage() {
         <EmptyState
           icon={<Video className="h-6 w-6" />}
           title="Kategori video tidak ditemukan"
-          description="Kategori video yang Anda buka belum tersedia pada data Manasik."
+          description="Kategori video yang Anda buka belum tersedia pada data media."
           action={{
             label: 'Kembali ke video',
-            onClick: () => navigate('/manasik/video'),
+            onClick: () => navigate('/media/video'),
           }}
         />
       </Card>
@@ -137,7 +137,7 @@ export function ManasikPage() {
         <EmptyState
           icon={<BookOpen className="h-6 w-6" />}
           title="Kategori video belum tersedia"
-          description="Tambahkan sub-kategori video di public/data/manasik.json untuk menampilkannya di sini."
+          description="Tambahkan sub-kategori video di public/data/media.json untuk menampilkannya di sini."
           action={{
             label: 'Refresh data',
             onClick: () => void refresh(),

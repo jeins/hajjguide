@@ -1,5 +1,10 @@
 import { useEffect } from 'react'
-import { createHashRouter, RouterProvider } from 'react-router-dom'
+import {
+  createHashRouter,
+  Navigate,
+  RouterProvider,
+  useParams,
+} from 'react-router-dom'
 
 import { AppShell } from '@/components/layout'
 import { ProtectedAdminRoute } from '@/features/admin/components/ProtectedAdminRoute'
@@ -14,6 +19,13 @@ import {
   ZiyarahPage,
 } from '@/pages'
 import { useAppStore } from '@/store/useAppStore'
+
+function LegacyManasikVideoRedirect() {
+  const { subCategoryId } = useParams()
+  const target = subCategoryId ? `/media/video/${subCategoryId}` : '/media/video'
+
+  return <Navigate to={target} replace />
+}
 
 const router = createHashRouter([
   {
@@ -80,34 +92,50 @@ const router = createHashRouter([
         },
       },
       {
-        path: 'manasik',
+        path: 'media',
         element: <ManasikPage />,
         handle: {
-          title: 'Manasik',
+          title: 'Media',
         },
+      },
+      {
+        path: 'media/buku',
+        element: <ManasikPage />,
+        handle: {
+          title: 'Media',
+          showBack: true,
+        },
+      },
+      {
+        path: 'media/video',
+        element: <ManasikPage />,
+        handle: {
+          title: 'Media',
+        },
+      },
+      {
+        path: 'media/video/:subCategoryId',
+        element: <ManasikPage />,
+        handle: {
+          title: 'Media',
+          showBack: true,
+        },
+      },
+      {
+        path: 'manasik',
+        element: <Navigate to="/media" replace />,
       },
       {
         path: 'manasik/buku',
-        element: <ManasikPage />,
-        handle: {
-          title: 'Manasik',
-          showBack: true,
-        },
+        element: <Navigate to="/media/buku" replace />,
       },
       {
         path: 'manasik/video',
-        element: <ManasikPage />,
-        handle: {
-          title: 'Manasik',
-        },
+        element: <Navigate to="/media/video" replace />,
       },
       {
         path: 'manasik/video/:subCategoryId',
-        element: <ManasikPage />,
-        handle: {
-          title: 'Manasik',
-          showBack: true,
-        },
+        element: <LegacyManasikVideoRedirect />,
       },
       {
         path: '*',

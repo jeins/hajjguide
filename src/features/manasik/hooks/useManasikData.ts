@@ -14,8 +14,7 @@ import type {
 } from '../types/manasik.types'
 
 export function extractYouTubeId(url: string): string {
-  const regex =
-    /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([^&\n?#]+)/
+  const regex = /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([^&\n?#]+)/
   const match = url.match(regex)
 
   return match?.[1] ?? ''
@@ -108,8 +107,8 @@ interface UseManasikDataReturn {
 
 export function useManasikData(): UseManasikDataReturn {
   const { data, isLoading, error, isOffline, refresh } = useJsonCache<RawManasikEntry[]>(
-    'manasik',
-    '/data/manasik.json'
+    'media',
+    '/data/media.json'
   )
 
   const normalizedData = useMemo(() => normalizeManasikData(data), [data])

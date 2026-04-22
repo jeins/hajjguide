@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 
-export type AppTab = 'home' | 'doa' | 'ziyarah' | 'manasik'
+export type AppTab = 'home' | 'doa' | 'ziyarah' | 'media'
 export type AppTheme = 'light' | 'dark'
 export type TopBarAction = 'focus-search' | 'open-doa-index'
 

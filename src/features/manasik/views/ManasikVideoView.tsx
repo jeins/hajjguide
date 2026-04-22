@@ -29,7 +29,7 @@ export function ManasikVideoView({ subCategory, isOffline }: ManasikVideoViewPro
       <div className="space-y-4 pb-4">
         <ResourceTabBar
           activeTab="video"
-          onChange={(tab) => navigate(tab === 'buku' ? '/manasik/buku' : '/manasik/video')}
+          onChange={(tab) => navigate(tab === 'buku' ? '/media/buku' : '/media/video')}
         />
 
         <Card>
@@ -46,7 +46,7 @@ export function ManasikVideoView({ subCategory, isOffline }: ManasikVideoViewPro
     <div className="space-y-4 pb-4">
       <ResourceTabBar
         activeTab="video"
-        onChange={(tab) => navigate(tab === 'buku' ? '/manasik/buku' : '/manasik/video')}
+        onChange={(tab) => navigate(tab === 'buku' ? '/media/buku' : '/media/video')}
       />
 
       <div ref={playerRef} className="-mx-4">
