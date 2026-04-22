@@ -5,6 +5,7 @@ import { cn } from '@/utils/cn'
 interface DoaListItemProps {
   index: number
   title: string
+  subtitle?: string | null
   active?: boolean
   compact?: boolean
   onClick: () => void
@@ -13,6 +14,7 @@ interface DoaListItemProps {
 export function DoaListItem({
   index,
   title,
+  subtitle,
   active = false,
   compact = false,
   onClick,
@@ -36,15 +38,22 @@ export function DoaListItem({
       >
         {index + 1}
       </span>
-      <span
-        className={cn(
-          'min-w-0 flex-1 truncate',
-          compact ? 'text-sm font-medium' : 'text-base font-semibold',
-          active ? 'text-[var(--color-primary)]' : 'text-[var(--color-text)]'
-        )}
-      >
-        {title}
-      </span>
+      <div className="min-w-0 flex-1">
+        <span
+          className={cn(
+            'block truncate',
+            compact ? 'text-sm font-medium' : 'text-base font-semibold',
+            active ? 'text-[var(--color-primary)]' : 'text-[var(--color-text)]'
+          )}
+        >
+          {title}
+        </span>
+        {subtitle ? (
+          <span className="mt-0.5 block truncate text-xs text-[var(--color-text-faint)]">
+            {subtitle}
+          </span>
+        ) : null}
+      </div>
       <ChevronRight
         className={cn(
           compact ? 'h-4 w-4' : 'h-5 w-5',

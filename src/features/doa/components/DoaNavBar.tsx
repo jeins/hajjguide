@@ -19,7 +19,7 @@ export function DoaNavBar({
   const isLast = currentIndex >= totalCount - 1
 
   return (
-    <div className="doa-nav-bar sticky bottom-0 z-10 -mx-4 mt-6 rounded-t-[24px] px-5 pb-[calc(var(--safe-area-bottom)+0.75rem)] pt-3 shadow-[var(--shadow-nav)]">
+    <div className="doa-nav-bar fixed inset-x-0 bottom-0 z-30 mx-auto w-full max-w-md rounded-t-[24px] px-5 pb-[calc(var(--safe-area-bottom)+0.75rem)] pt-3 shadow-[var(--shadow-nav)] backdrop-blur-xl">
       <button
         type="button"
         className="doa-nav-btn"

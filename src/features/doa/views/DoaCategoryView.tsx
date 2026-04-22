@@ -62,7 +62,12 @@ export function DoaCategoryView({ categories, searchDoa }: DoaCategoryViewProps)
                 onClick={() => navigate(`/doa/${result.categoryId}/${result.doa.index}`)}
               >
                 <div className="space-y-3">
-                  <Badge variant="muted">{result.categoryLabel}</Badge>
+                  <div className="flex flex-wrap gap-2">
+                    <Badge variant="muted">{result.categoryLabel}</Badge>
+                    {result.subCategoryLabel ? (
+                      <Badge variant="gold">{result.subCategoryLabel}</Badge>
+                    ) : null}
+                  </div>
                   <div className="flex items-start justify-between gap-3">
                     <div className="min-w-0">
                       <p className="text-sm font-semibold text-[var(--color-text)]">
@@ -109,7 +114,7 @@ export function DoaCategoryView({ categories, searchDoa }: DoaCategoryViewProps)
               icon={category.icon}
               label={category.label}
               totalCount={category.totalCount}
-              onClick={() => navigate(`/doa/${category.id}/0`)}
+              onClick={() => navigate(`/doa/${category.id}`)}
             />
           ))}
 

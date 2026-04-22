@@ -1,117 +1,138 @@
 [
   {
-    "haji&Umrah": [
+    "umrah&Haji": [
       {
-        "bacaanNiatUmrahDiMiqat": {
-          "doaName": "Bacaan Niat Umrah di Miqat",
-          "latin": "Labbayka Allāhumma 'umratan",
-          "ar": "لَبَّيْكَ اللَّهُمَّ عُمْرَةً"
-        }
+        "niat&Talbiyah": [
+          {
+            "bacaanNiatUmrahDiMiqat": {
+              "doaName": "Bacaan Niat Umrah di Miqat",
+              "latin": "Labbayka Allāhumma 'umratan",
+              "ar": "لَبَّيْكَ اللَّهُمَّ عُمْرَةً"
+            }
+          },
+          {
+            "bacaanNiatHaji": {
+              "doaName": "Bacaan Niat Haji",
+              "latin": "Labbaik Allahumma Hajjan",
+              "ar": "لَبَّيْكَ اللَّهُمَّ حَجًّا"
+            }
+          },
+          {
+            "bacaanTalbiyah": {
+              "doaName": "Bacaan Talbiyah",
+              "latin": "Labbaik Allohumma labbaik, labbaika laa syariika laka labbaik, innal hamda wanni'mata laka wal mulk laa syariika lak",
+              "ar": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيْكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنَّعْمَةَ لَكَ وَالْمُلْكَ لَا شَرِيْكَ لَكَ"
+            }
+          }
+        ]
       },
       {
-        "bacaanNiatHaji": {
-          "doaName": "Bacaan Niat Haji",
-          "latin": "Labbaik Allahumma Hajjan",
-          "ar": "لَبَّيْكَ اللَّهُمَّ حَجًّا"
-        }
+        "keadatangan": [
+          {
+            "doaMasukMasjidilHaram": {
+              "doaName": "Doa Masuk Masjidil Haram",
+              "latin": "Allohumma antas salaam wa minkas salaam fahayyinaa robbanaa bissalaam. Allohumma ftah lii abwaaba rohmatik.",
+              "ar": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ فَحَيْنَا رَبَّنَا بِالسَّلَامِ. اللَّهُمَّ افْتَحْ لِيْ أَبْوَابَ رَحْمَتِكَ."
+            }
+          },
+          {
+            "doaMelihatKabah": {
+              "doaName": "Doa Melihat Kabah",
+              "latin": "Allohumma zid haadzal baita tasyriifan wa ta'zhiman wa takriiman wa mahaabatan wa zid man syarrofahu wa karromahu mimman hajjahu awi'tamarohu tasyriifan wa ta'zhiman wa takriiman wa birron",
+              "ar": "اللَّهُمَّ زِدْ هَذَا الْبَيْتِ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَمَهَابَةً وَزِدْ مَنْ شَرَّفَهُ وَكَرَّمَهُ مِمَّنْ حَجَّهُ أَوِ اعْتَمَرَهُ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَبِرًّا"
+            }
+          }
+        ]
       },
       {
-        "bacaanTalbiyah": {
-          "doaName": "Bacaan Talbiyah",
-          "latin": "Labbaik Allohumma labbaik, labbaika laa syariika laka labbaik, innal hamda wanni'mata laka wal mulk laa syariika lak",
-          "ar": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيْكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنَّعْمَةَ لَكَ وَالْمُلْكَ لَا شَرِيْكَ لَكَ"
-        }
+        "tawaf": [
+          {
+            "doaHendakMemulaiThowaf": {
+              "doaName": "Doa Hendak Memulai Thowaf",
+              "latin": "Bismillaahi Allohu Akbar, Allahumma iimanan bika wa tashdiqan bikitaabika wa wafaa-an bi'ahdika wa-ittibaa-an lisunnati nabiyyika Muhammadin shallallahu 'alaihi wasallam",
+              "ar": "بِسْمِ ٱللَّٰهِ ٱللَّٰهُ أَكْبَرُ، ٱللَّهُمَّ إِيْمَانًا بِكَ وَتَصْدِيقًا بِكِتَابِكَ وَوَفَاءً بِعَهْدِكَ وَاتِّبَاعًا لِسُنَّةِ نَبِيِّكَ مُحَمَّدٍ صَلَّى ٱللَّٰهُ عَلَيْهِ وَسَلَّمَ"
+            }
+          },
+          {
+            "dzikirThawaf": {
+              "doaName": "Dzikir Thawaf",
+              "latin": "Subhaanalloohi walhamdu lillaahi wa laa ilaaha illalloohu walloohu akbar wa laa haula wa laa quwwata illaa billaahi",
+              "ar": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ"
+            }
+          },
+          {
+            "dzikirDariRukunYamaniHinggaRukunHajarAswad": {
+              "doaName": "Dzikir Dari Rukun Yamani Hingga Rukun Hajar Aswad",
+              "latin": "Bismillāhi Allāhu Akbar, rabbana ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāba n-nār. Wa adkhilnā al-jannata maʿa al-abrār yā ʿazīzu yā ghaffāru yā rabbal-ʿālamīn.",
+              "ar": "بِسْمِ اللَّهِ اللَّهُ أَكْبَرُ، رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ. وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ يَا عَزِيزُ يَا غَفَّارُ يَا رَبَّ الْعَالَمِينَ."
+            }
+          },
+          {
+            "doaKetikaMeminumAirZam-zam": {
+              "doaName": "Doa Ketika Meminum Air Zam-zam",
+              "latin": "Allohumma innii as aluka 'ilman naafi'an wa rizqon waasi'an wa syifaa-an min kulli daa-in wa saqomin birohmatika yaa arhamar roohimiin",
+              "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَشِفَاءً مِنْ كُلِّ دَاءٍ وَسَقَمٍ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ"
+            }
+          }
+        ]
       },
       {
-        "doaMasukMasjidilHaram": {
-          "doaName": "Doa Masuk Masjidil Haram",
-          "latin": "Allohumma antas salaam wa minkas salaam fahayyinaa robbanaa bissalaam. Allohumma ftah lii abwaaba rohmatik.",
-          "ar": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ فَحَيْنَا رَبَّنَا بِالسَّلَامِ. اللَّهُمَّ افْتَحْ لِيْ أَبْوَابَ رَحْمَتِكَ."
-        }
+        "sa'i&Tahallul": [
+          {
+            "doaDiantaraDuaPilarHijau": {
+              "doaName": "Doa Diantara Dua Pilar Hijau",
+              "latin": "Robbighfir warham wa'fu wa takarrom wa tajaawaz 'ammaa ta'lam innaka ta'lamu maa laa na'lam innaka antalloohul a'azzul akrom",
+              "ar": "رَبِّ اغْفِرْ وَارْحَمْ وَاعْفُ وَتَكَرَّمْ وَتَجَاوَزْ عَمَّا تَعْلَمْ إِنَّكَ تَعْلَمْ مَا لَا تَعْلَمْ إِنَّكَ أَنْتَ اللَّهُ الْأَعْزُّ الْأَكْرَمُ"
+            }
+          },
+          {
+            "doaMendakiBukitShafaAtauMarwah": {
+              "doaName": "Doa Mendaki Bukit Shafa Atau Marwah",
+              "latin": "Innash shofaa wal marwata min sya'aairillah faman hajjal baita awi'tamaro falaa junaaha 'alaihi ayyaththowwafa bihimaa waman tathowwa'a khoiron fainnallooha syaakirun 'aliim (abda-u bimaa bada-alloohu bih)",
+              "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوْ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَوْفَ بِهِمَا وَمَنْ تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ (أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ)"
+            }
+          },
+          {
+            "doaDiPuncakShafaDanMarwah(SambilMenghadapKa'bah)": {
+              "doaName": "Doa Di Puncak Shafa dan Marwah (Sambil Menghadap Ka'bah)",
+              "latin": "Alloohu Akbar 3X, Laa ilaaha illalloohu wahdahu laa syariikalah lahul mulku walahul hamdu wahuwa 'alaa kulli syai'in qodiir. Laa ilaaha illalloohu wahdah anjaza wa'dah wa nashoro 'abdah wa hazamal ahzaaba wahdah",
+              "ar": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ أَنْجَزَ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الْأَحْزَابَ وَحْدَهُ"
+            }
+          },
+
+          {
+            "doaBercukur(Tahallul)": {
+              "doaName": "Doa Bercukur (Tahallul)",
+              "latin": "Allahumma ighfir lil-muhalliqiina wal-muqassiriina",
+              "ar": "اللَّهُمَّ اغْفِرْ لِلْمُحَلِّقِينَ وَالْمُقَصِّرِينَ"
+            }
+          }
+        ]
       },
       {
-        "doaMelihatKabah": {
-          "doaName": "Doa Melihat Kabah",
-          "latin": "Allohumma zid haadzal baita tasyriifan wa ta'zhiman wa takriiman wa mahaabatan wa zid man syarrofahu wa karromahu mimman hajjahu awi'tamarohu tasyriifan wa ta'zhiman wa takriiman wa birron",
-          "ar": "اللَّهُمَّ زِدْ هَذَا الْبَيْتِ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَمَهَابَةً وَزِدْ مَنْ شَرَّفَهُ وَكَرَّمَهُ مِمَّنْ حَجَّهُ أَوِ اعْتَمَرَهُ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَبِرًّا"
-        }
-      },
-      {
-        "doaHendakMemulaiThowaf": {
-          "doaName": "Doa Hendak Memulai Thowaf",
-          "latin": "Bismillaahi Allohu Akbar, Allahumma iimanan bika wa tashdiqan bikitaabika wa wafaa-an bi'ahdika wa-ittibaa-an lisunnati nabiyyika Muhammadin shallallahu 'alaihi wasallam",
-          "ar": "بِسْمِ ٱللَّٰهِ ٱللَّٰهُ أَكْبَرُ، ٱللَّهُمَّ إِيْمَانًا بِكَ وَتَصْدِيقًا بِكِتَابِكَ وَوَفَاءً بِعَهْدِكَ وَاتِّبَاعًا لِسُنَّةِ نَبِيِّكَ مُحَمَّدٍ صَلَّى ٱللَّٰهُ عَلَيْهِ وَسَلَّمَ"
-        }
-      },
-      {
-        "dzikirThawaf": {
-          "doaName": "Dzikir Thawaf",
-          "latin": "Subhaanalloohi walhamdu lillaahi wa laa ilaaha illalloohu walloohu akbar wa laa haula wa laa quwwata illaa billaahi",
-          "ar": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ"
-        }
-      },
-      {
-        "dzikirDariRukunYamaniHinggaRukunHajarAswad": {
-          "doaName": "Dzikir Dari Rukun Yamani Hingga Rukun Hajar Aswad",
-          "latin": "Bismillāhi Allāhu Akbar, rabbana ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāba n-nār. Wa adkhilnā al-jannata maʿa al-abrār yā ʿazīzu yā ghaffāru yā rabbal-ʿālamīn.",
-          "ar": "بِسْمِ اللَّهِ اللَّهُ أَكْبَرُ، رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ. وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ يَا عَزِيزُ يَا غَفَّارُ يَا رَبَّ الْعَالَمِينَ."
-        }
-      },
-      {
-        "doaKetikaMeminumAirZam-zam": {
-          "doaName": "Doa Ketika Meminum Air Zam-zam",
-          "latin": "Allohumma innii as aluka 'ilman naafi'an wa rizqon waasi'an wa syifaa-an min kulli daa-in wa saqomin birohmatika yaa arhamar roohimiin",
-          "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَشِفَاءً مِنْ كُلِّ دَاءٍ وَسَقَمٍ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ"
-        }
-      },
-      {
-        "doaDiantaraDuaPilarHijau": {
-          "doaName": "Doa Diantara Dua Pilar Hijau",
-          "latin": "Robbighfir warham wa'fu wa takarrom wa tajaawaz 'ammaa ta'lam innaka ta'lamu maa laa na'lam innaka antalloohul a'azzul akrom",
-          "ar": "رَبِّ اغْفِرْ وَارْحَمْ وَاعْفُ وَتَكَرَّمْ وَتَجَاوَزْ عَمَّا تَعْلَمْ إِنَّكَ تَعْلَمْ مَا لَا تَعْلَمْ إِنَّكَ أَنْتَ اللَّهُ الْأَعْزُّ الْأَكْرَمُ"
-        }
-      },
-      {
-        "doaMendakiBukitShafaAtauMarwah": {
-          "doaName": "Doa Mendaki Bukit Shafa Atau Marwah",
-          "latin": "Innash shofaa wal marwata min sya'aairillah faman hajjal baita awi'tamaro falaa junaaha 'alaihi ayyaththowwafa bihimaa waman tathowwa'a khoiron fainnallooha syaakirun 'aliim (abda-u bimaa bada-alloohu bih)",
-          "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوْ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَوْفَ بِهِمَا وَمَنْ تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ (أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ)"
-        }
-      },
-      {
-        "doaDiPuncakShafaDanMarwah(SambilMenghadapKa'bah)": {
-          "doaName": "Doa Di Puncak Shafa dan Marwah (Sambil Menghadap Ka'bah)",
-          "latin": "Alloohu Akbar 3X, Laa ilaaha illalloohu wahdahu laa syariikalah lahul mulku walahul hamdu wahuwa 'alaa kulli syai'in qodiir. Laa ilaaha illalloohu wahdah anjaza wa'dah wa nashoro 'abdah wa hazamal ahzaaba wahdah",
-          "ar": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ أَنْجَزَ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الْأَحْزَابَ وَحْدَهُ"
-        }
-      },
-      {
-        "doaMelontarJumrah": {
-          "doaName": "Doa Melontar Jumrah",
-          "latin": "Bismillahi Allahu akbar, rajman lil-shayatin wa ridhan lil-Rahman. Allahumma ja'alhu hajjan mabruran wa sa'yan mashkuran",
-          "ar": "بِسْمِ اللهِ اللهُ أَكْبَرُ رَجْمًا لِلشَّيَاطِينِ وَرِضًا لِلرَّحْمَنِ. اللَّهُمَّ اجْعَلْهُ حَجًّا مَبْرُورًا وَسَعْيًا مَشْكُورًا"
-        }
-      },
-      {
-        "doaSaatTibaDiMina": {
-          "doaName": "Doa Saat Tiba di Mina",
-          "latin": "Allohumma haadzaa minaa famnun 'alayya bimaa mananta bihi 'alaa auliyaa-ika wa ahli thoo'atika",
-          "ar": "اللَّهُمَّ هَذَا مِنًى فَامْنُنْ عَلَيَّ بِمَا مَنَنْتَ بِهِ عَلَى أَوْلِيَائِكَ وَأَهْلِ طَاعَتِكَ"
-        }
-      },
-      {
-        "doaKetikaSampaiDiMuzdalifah": {
-          "doaName": "Doa Ketika Sampai di Muzdalifah",
-          "latin": "Allohumma inna haadzihi Muzdalifata jumi'at fiha alsinatun mukhtalifatun tas'aluka hawa'ija mutanawwi'atan faj'alni mimman da'aka fastajabta lahu wa tawakkala 'alaika fakafaitahu yaa arhamar raahimiin",
-          "ar": "اللَّهُمَّ إِنَّ هَذِهِ مُزْدَلِفَةَ جُمِعَتْ فِيْهَا أَلْسِنَةٌ مُخْتَلِفَةٌ تَسْأَلُكَ حَوَائِجَ مُتَنَوِّعَةً فَاجْعَلْنِي مِمَّنْ دَعَاكَ فَاسْتَجَبْتَ لَهُ وَتَوَكَّلْ عَلَيْكَ فَكَفَيْتَهُ يَا أَرْحَمَ الرَّاحِمِينَ"
-        }
-      },
-      {
-        "doaBercukur(Tahallul)": {
-          "doaName": "Doa Bercukur (Tahallul)",
-          "latin": "Allahumma ighfir lil-muhalliqiina wal-muqassiriina",
-          "ar": "اللَّهُمَّ اغْفِرْ لِلْمُحَلِّقِينَ وَالْمُقَصِّرِينَ"
-        }
+        "haji": [
+          {
+            "doaMelontarJumrah": {
+              "doaName": "Doa Melontar Jumrah",
+              "latin": "Bismillahi Allahu akbar, rajman lil-shayatin wa ridhan lil-Rahman. Allahumma ja'alhu hajjan mabruran wa sa'yan mashkuran",
+              "ar": "بِسْمِ اللهِ اللهُ أَكْبَرُ رَجْمًا لِلشَّيَاطِينِ وَرِضًا لِلرَّحْمَنِ. اللَّهُمَّ اجْعَلْهُ حَجًّا مَبْرُورًا وَسَعْيًا مَشْكُورًا"
+            }
+          },
+          {
+            "doaSaatTibaDiMina": {
+              "doaName": "Doa Saat Tiba di Mina",
+              "latin": "Allohumma haadzaa minaa famnun 'alayya bimaa mananta bihi 'alaa auliyaa-ika wa ahli thoo'atika",
+              "ar": "اللَّهُمَّ هَذَا مِنًى فَامْنُنْ عَلَيَّ بِمَا مَنَنْتَ بِهِ عَلَى أَوْلِيَائِكَ وَأَهْلِ طَاعَتِكَ"
+            }
+          },
+          {
+            "doaKetikaSampaiDiMuzdalifah": {
+              "doaName": "Doa Ketika Sampai di Muzdalifah",
+              "latin": "Allohumma inna haadzihi Muzdalifata jumi'at fiha alsinatun mukhtalifatun tas'aluka hawa'ija mutanawwi'atan faj'alni mimman da'aka fastajabta lahu wa tawakkala 'alaika fakafaitahu yaa arhamar raahimiin",
+              "ar": "اللَّهُمَّ إِنَّ هَذِهِ مُزْدَلِفَةَ جُمِعَتْ فِيْهَا أَلْسِنَةٌ مُخْتَلِفَةٌ تَسْأَلُكَ حَوَائِجَ مُتَنَوِّعَةً فَاجْعَلْنِي مِمَّنْ دَعَاكَ فَاسْتَجَبْتَ لَهُ وَتَوَكَّلْ عَلَيْكَ فَكَفَيْتَهُ يَا أَرْحَمَ الرَّاحِمِينَ"
+            }
+          }
+        ]
       }
     ]
   },
@@ -138,7 +159,13 @@
           "ar": "الْحَمْدُ لِلَّهِ سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ"
         }
       },
-
+      {
+        "doaMasukMasjid": {
+          "doaName": "Doa Masuk Masjid",
+          "latin": "Allohumma ftah lii abwaaba rohmatik.",
+          "ar": " اللَّهُمَّ افْتَحْ لِيْ أَبْوَابَ رَحْمَتِكَ."
+        }
+      },
       {
         "bacaanShalawatNabi": {
           "doaName": "Bacaan Shalawat Nabi",
@@ -152,6 +179,184 @@
           "latin": "Allahumma inna nas'aluka ridhaka wal-jannah wa na'udzu bika min sakhatik wan-nar. Rabbana atina fiddunya hasanah wa fil-akhirati hasanah wa qina 'adhab an-nar.",
           "ar": "اللهم إنا نسألك رضاك والجنة ونعوذ بك من سخطك والنار. ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار."
         }
+      }
+    ]
+  },
+  {
+    "dzikirPagi": [
+      {
+        "doaName": "Al-Fatihah",
+        "latin": "Bismillāhir-Raḥmānir-Raḥīm. Al-ḥamdu lillāhi rabbil-'ālamīn. Ar-raḥmānir-raḥīm. Māliki yawmid-dīn. Iyyāka na'budu wa iyyāka nasta'īn. Ihdināṣ-ṣirāṭal-mustaqīm. Ṣirāṭallażīna an'amta 'alayhim ghayril-maghdūbi 'alayhim walā ḍ-ḍāllīn.",
+        "ar": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ الرَّحْمَٰنِ الرَّحِيمِ مَالِكِ يَوْمِ الدِّينِ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+        "terjemahan": "Dengan menyebut nama Allah Yang Maha Pengasih, Maha Penyayang. Segala puji bagi Allah, Tuhan seluruh alam. (Allah) Yang Maha Pengasih, Maha Penyayang. Pemilik hari pembalasan. Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami mohon pertolongan. Tunjukilah kami jalan yang lurus, yaitu jalan orang-orang yang telah Engkau anugerahkan nikmat kepada mereka, bukan jalan mereka yang dimurkai dan bukan pula jalan mereka yang sesat."
+      },
+      {
+        "doaName": "Al-Baqarah (1-5)",
+        "latin": "Dhallika al-kitābu lā rayba fīhi hudan lil-muttaqīn. Alladhīna yu’minūna bil-ghaybi wa yuqīmūna ṣ-ṣalāta wa mimmā razaqnāhum yunfiqūn. Wa alladhīna yu’minūna bimā unzila ilayka wa mā unzila min qablika wa bil-ākhirati hum yūqinūn. Ulāʾika ʿalā hudan min rabbihim wa ulāʾika hum al-muflihūn.",
+        "ar": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ هُدًى لِلْمُتَّقِينَ ۝ الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ ۝ وَالَّذِينَ يُؤْمِنُونَ بِمَا أُنزِلَ إِلَيْكَ وَمَا أُنزِلَ مِن قَبْلِكَ وَبِالْآخِرَةِ هُمْ يُوقِنُونَ ۝ أُولَٰئِكَ عَلَى هُدًى مِن رَّبِّهِمْ وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ",
+        "terjemahan": "Kitab (Al-Qur'an) ini tidak ada keraguan padanya; menjadi petunjuk bagi orang-orang yang bertakwa, yaitu orang-orang yang beriman kepada yang ghaib, mendirikan salat, dan menafkahkan sebagian rezeki yang Kami berikan kepada mereka; dan orang-orang yang beriman kepada apa yang diturunkan kepadamu (Muhammad) dan apa yang diturunkan sebelum kamu, serta mereka yakin terhadap adanya (kehidupan) akhirat. Mereka itulah yang mendapat petunjuk dari Tuhan mereka, dan mereka itulah orang-orang yang beruntung."
+      },
+      {
+        "doaName": "Al-Baqarah (255)",
+        "latin": "Allahu la ilaha illa Huwa, al-Hayyul-Qayyum. La ta'khudhuhu sinatun wa la nawm. Lahu ma fi as-samawati wa ma fi al-ard. Man dha allathee yashfa'u indahu illa bi-idhnihi? Ya'lamu ma bayna aydihim wa ma khalfahum, wa la yuhituna bi shay'in min 'ilmihi illa bima sha'a. Wasi'a kursiyyuhu as-samawati wal-ard, wa la ya'uduhu hifdhuhuma, wa Huwal 'Aliyyul-Adheem.",
+        "ar": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۚ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+        "terjemahan": ""
+      },
+      {
+        "doaName": "Al-Baqarah (256-257)",
+        "latin": "La ikraha fid-dini qad tabayyana'r-rushdu mina al-ghayyi. Fa man yakfur bi't-taghoot wa yu'minu billahi faqad istamsaka bil-'urwata al-wuthqa la infisama laha; wallahu sami'un 'alim. Allahu waliyyu alladhina amanu yukh'rijuhum mina az-zulumati ila an-nur; walladhina kafaru awliya'uhumu't-taghoot yukh'rijunahum mina an-nuri ila az-zulumati; ula'ika as-habu'n-nari hum fiha khalidun.",
+        "ar": "لَا إِكْرَاهَ فِي الدِّينِ ۖ قَد تَبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ ۚ فَمَنْ يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِنْ بِاللَّهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَىٰ لَا انفِصَامَ لَهَا ۗ وَاللَّهُ سَمِيعٌ عَلِيمٌ ٢٥٦ اللَّهُ وَلِيُّ الَّذِينَ آمَنُوا يُخْرِجُهُم مِّنَ الظُّلُمَاتِ إِلَى النُّورِ ۖ وَالَّذِينَ كَفَرُوا أَوْلِيَاؤُهُمُ الطَّاغُوتُ يُخْرِجُونَهُم مِّنَ النُّورِ إِلَى الظُّلُمَاتِ ۖ أُولَئِكَ أَصْحَابُ النَّارِ ۖ هُمْ فِيهَا خَالِدُونَ ٢٥٧",
+        "terjemahan": "There is no compulsion in religion. The right way has become clear from the wrong. So whoever disbelieves in Taghut and believes in Allah has grasped the most trustworthy handhold with no break in it. And Allah is Hearing and Knowing. (256) Allah is the ally of those who believe; He brings them out from darknesses into the light. And those who disbelieve—their allies are Taghut—they take them out of the light into darknesses. Those are the companions of the Fire; they will abide therein. (257)"
+      },
+      {
+        "doaName": "Al-Baqarah (284-285)",
+        "latin": "lillahi ma fi as-samawati wa ma fi al-ardi wa in tubdoo ma fi anfusikum aw tukhfoohu yuhasibkum bihi Allahu fayaghfiru liman yashaa wa yu'adhdhibu man yashaa wa Allahu 'ala kulli shay'in qadeer. Amana ar-rasoolu bima unzila ilayhi min rabbihi wal-mu'minoon; kullun amana billahi wa mala'ikatihi wa kutubihi wa rusulihi; la nufarriqu bayna ahadin min rusulihi; wa qaloo sami'na wa ata'na ghufranaka rabbana wa ilayka al-maseer.",
+        "ar": "لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ وَإِن تُبْدُوا مَا فِي أَنفُسِكُمْ أَوْ تُخْفُوهُ يُحَاسِبْكُم بِهِ اللَّهُ ۖ فَيَغْفِرُ لِمَن يَشَاءُ وَيُعَذِّبُ مَن يَشَاءُ ۗ وَاللَّهُ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ ٢٨٤\nآمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ ۚ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ",
+        "terjemahan": "Kepunyaan Allah-lah apa yang di langit dan apa yang di bumi. Jika kamu menampakkan apa yang ada dalam dirimu atau kamu menyembunyikannya, Allah akan mempertanggungjawabkannya. Dia mengampuni siapa yang dikehendaki-Nya dan menyiksa siapa yang dikehendaki-Nya; dan Allah Maha Kuasa atas segala sesuatu. (284) Rasul beriman kepada apa yang diturunkan kepadanya dari Tuhannya, dan (demikian pula) orang-orang yang beriman. Semuanya beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya dan rasul-rasul-Nya; mereka tidak membedakan seorang pun di antara rasul-rasul-Nya. Mereka berkata: \"Kami dengar dan kami taat.\" (Mereka berdoa:) \"Ampunan-Mu ya Tuhan kami, dan hanya kepada-Mulah tempat kembali.\""
+      },
+      {
+        "doaName": "Al-Baqarah (286)",
+        "latin": "Lā yukallifu Allāhu nafsan illā wus'ahā. Lahā mā kasabat wa 'alayhā mā iktasabat. Rabbana lā tu'ākhidh'nā in nasīnā aw akhṭa'nā. Rabbana wa lā taḥmil 'alaynā iṣ'ran kamā ḥamaltahu 'alā alladhīna min qablinā. Rabbana wa lā tuḥammil'nā mā lā ṭāqata lanā bihi. Wa'fu 'annā waghfir lanā warḥamnā. Anta mawlānā fa-unṣurnā 'alā al-qawmi al-kāfirīn.",
+        "ar": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۚ رَبَّنَا لَا تُؤَاخِذْنَا إِن نَسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۚ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَانَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+        "terjemahan": "Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya. Ia mendapat (pahala) dari kebaikan yang dilakukannya dan mendapat (siksa) dari kejahatan yang dilakukannya. (Mereka berdoa): \"Ya Tuhan kami, janganlah Engkau hukum kami jika kami lupa atau kami bersalah. Ya Tuhan kami, janganlah Engkau bebankan kepada kami beban yang berat sebagaimana Engkau bebankan kepada orang-orang sebelum kami. Ya Tuhan kami, janganlah Engkau pikulkan kepada kami apa yang tak sanggup kami memikulnya. Maafkanlah kami; ampunilah kami; dan rahmatilah kami. Engkaulah Penolong kami, maka tolonglah kami terhadap kaum yang kafir.\""
+      },
+      {
+        "doaName": "Al-Ikhlas | dibaca: 3x",
+        "latin": "Qul huwa Allāhu Aḥad. Allāhuṣ-Ṣamad. Lam yalid. Wa lam yūlad. Wa lam yakun lahu kufuwan Aḥad.",
+        "ar": "قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن لَهُ كُفُوًا أَحَدٌ",
+        "terjemahan": "Katakanlah: Dia-lah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. Dia tidak beranak dan tidak diperanakkan, dan tidak ada seorang pun yang setara dengan Dia."
+      },
+      {
+        "doaName": "Al-Falaq | dibaca: 3x",
+        "latin": "Qul a'udhu birabbi al-falaq. Min sharri ma khalaq. Wa min sharri ghaasiqin idha waqab. Wa min sharri an-naffathati fi al-uqad. Wa min sharri hasidin idha hasad.",
+        "ar": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۗ مِن شَرِّ مَا خَلَقَ ۗ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۗ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۗ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+        "terjemahan": "Katakanlah: “Aku berlindung kepada Tuhan yang menguasai subuh, dari kejahatan makhluk-Nya, dari kejahatan kegelapan apabila telah datang, dari kejahatan (perempuan-perempuan) yang meniup pada buhul-buhul, dan dari kejahatan orang yang dengki apabila ia dengki.”"
+      },
+      {
+        "doaName": "An-Nas | dibaca: 3x",
+        "latin": "Qul a'ūdhu birabbi-nnās\nMaliki-nnās\nIlāhi-nnās\nMin sharri-l-waswāsi l-khannās\nAlladhī yuwaswisu fī ṣudūri-nnās\nMina-l-jinnati wa-n-nās",
+        "ar": "قُلْ أَعُوذُ بِرَبِّ النَّاسِ\nمَلِكِ النَّاسِ\nإِلَٰهِ النَّاسِ\nمِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ\nالَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ\nمِنَ الْجِنَّةِ وَالنَّاسِ",
+        "terjemahan": "Katakanlah: \"Aku berlindung kepada Tuhan manusia, Raja manusia, dan sembahan manusia, dari kejahatan (bisikan) yang penuh tipu daya, yang membisikkan (kejahatan) ke dalam dada manusia, dari (golongan) jin dan manusia.\""
+      },
+      {
+        "doaName": "Doa 1",
+        "latin": "Aṣbaḥnā wa aṣbaḥa al-mulku lillāhi wa al-ḥamdu lillāhi, lā sharīka lahu, lā ilāha illā huwa, ilayhi an-nushūr.",
+        "ar": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ لَا شَرِيكَ لَهُ، لَا إِلَهَ إِلَّا هُوَ، إِلَيْهِ النُّشُورُ.",
+        "terjemahan": "Kami telah memasuki waktu pagi, dan kerajaan adalah milik Allah, segala puji bagi Allah. Tidak ada sekutu bagi-Nya, tidak ada Tuhan selain Dia. Kepada-Nya lah kembali."
+      },
+      {
+        "doaName": "Doa 2",
+        "latin": "Asbahna 'ala fitratil-islam, wa kalimatil-ikhlas, wa 'ala dini nabiyyina Muhammad sallallahu 'alayhi wa sallam, wa 'ala millati abiina Ibrahim hanifan wa ma kana minal mushrikin.",
+        "ar": "أَصْبَحْنَا عَلَى فِطْرَةِ الإِسْلَامِ، وَكَلِمَةِ الإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى مِلَّةِ أَبِيْنَا إِبْرَاهِيمَ حَنِيفًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ.",
+        "terjemahan": "Kami memasuki (mengawali) pagi ini atas fitrah Islam, atas kalimat ikhlas, atas agama Nabi kami Muhammad shallallahu 'alaihi wa sallam, dan atas agama bapak kami Ibrahim yang hanif, dan beliau bukan termasuk orang-orang musyrik."
+      },
+      {
+        "doaName": "Doa 3",
+        "latin": "Allahumma inni asbahtu minka fi ni'matin wa 'afiyatin wa sitrin. Fa-atimma 'ala ni'matika wa 'afiyatika wa sitrika fi ad-dunya wal-akhirah.",
+        "ar": "اللَّهُمَّ إِنِّي أَصْبَحْتُ مِنْكَ فِي نِعْمَةٍ، وَعَافِيَةٍ وَسِتْرٍ. فَأَتِمَّ عَلَىٰ نِعْمَتَكَ وَعَافِيَتَكَ وَسِتْرَكَ فِي الدُّنْيَا وَالآخِرَةِ.",
+        "terjemahan": "Ya Allah, sesungguhnya pada pagi ini aku mendapat nikmat, kesehatan dan terjagaan dari-Mu. Maka sempurnakanlah nikmat, kesehatan dan penjagaan-Mu untukku di dunia dan akhirat."
+      },
+      {
+        "doaName": "Doa 4",
+        "latin": "Allahumma ma asbaha bee min ni'matin aw bi-ahadin min khalqika faminka wahdaka la sharika laka, falaka al-hamdu wa laka ash-shukr.",
+        "ar": "اللهم ما أصبح بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك، فلك الحمد ولك الشكر.",
+        "terjemahan": "Ya Allah, segala nikmat yang aku peroleh pagi ini, atau yang diperoleh oleh seorang pun dari makhluk-Mu, maka semuanya dari-Mu semata; tidak ada sekutu bagi-Mu. Bagi-Mu segala puji dan bagi-Mu segala syukur."
+      },
+      {
+        "doaName": "Doa 5 Zikir Pujian",
+        "latin": "Yā rabb, laka al-ḥamdu kamā yanbaghī li-jalāli wajhika wa ʿaẓīmi sulṭānika",
+        "ar": "يَا رَبَّ لَكَ الْحَمْدُ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِكَ وَعَظِيمِ سُلْطَانِكَ",
+        "terjemahan": "Wahai Tuhan, untukMu pujian yang setanding dengan kebesaran serta kemuliaan wajahMu dan keagungan kekuasaanMu."
+      },
+      {
+        "doaName": "Doa 6 Ridha Islam",
+        "latin": "Radhitu billāhi rabban wa bil-islāmi dīnan wa bi-Muḥammadin nabiyyān wa rasūlan",
+        "ar": "رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا وَرَسُولًا",
+        "terjemahan": "Aku ridha bahwa Allah adalah Tuhanku, Islam adalah agamaku, dan Muhammad adalah nabiku dan rasulku."
+      },
+      {
+        "doaName": "Doa 7 Zikir Ridha Seberat Arasy",
+        "latin": "Subḥānallāhi wa yaḥmaduhu ʿadada khalqihi wa riḍā nafsihi wa zinata ʿarshihi wa midāda kalimātihi.",
+        "ar": "سُبْحَانَ اللَّهِ وَيَحْمَدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ.",
+        "terjemahan": "(Kami ucapkan) Maha Suci Allah dengan segala tahmidNya, sebanyak makhluk ciptaanNya, serela hatiNya, seberat timbangan 'ArasyNya dan sebanyak tinta kalimahNya."
+      },
+      {
+        "doaName": "Doa 8 Elak Bahaya",
+        "latin": "Bismillahi al-ladhi la yadurru ma'a ismihi shay'un fi al-ardi wa la fi as-sama'i wa huwa as-sami'u al-'alim.",
+        "ar": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.",
+        "terjemahan": "Dengan nama Allah; dengan nama-Nya tidak ada sesuatu di langit maupun di bumi yang dapat menimbulkan bahaya. Dan Dia Maha Mendengar lagi Maha Mengetahui."
+      },
+      {
+        "doaName": "Doa 9 Elak Syirik",
+        "latin": "Allahumma inna na'udhu bika min an nushrika bika shay'an na'lamuhu, wa nastaghfiruka lima la na'lamuhu.",
+        "ar": "اللَّهُمَّ إِنَّا نَعُوذُ بِكَ مِنْ أَنْ نُشْرِكَ بِكَ شَيْئًا نَعْلَمُهُ، وَنَسْتَغْفِرُكَ لِمَا لَا نَعْلَمُهُ.",
+        "terjemahan": "Ya Allah, sesungguhnya kami mohon perlindunganMu daripada mensyirikkanMu dengan sesuatu yang kami ketahui dan kami mohon ampun kepadaMu daripada apa jua perkara yang tidak kami ketahui."
+      },
+      {
+        "doaName": "Dia 10 Elak Kejahatan Makhluk",
+        "latin": "A'udhu bi kalimatillahi at-tammati min sharri ma khalaq.",
+        "ar": "أَعْوُدُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.",
+        "terjemahan": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan makhluk yang Dia ciptakan."
+      },
+      {
+        "doaName": "Doa 11 Elak Sikap Buruk",
+        "latin": "Allahumma inni a'udhu bika minal-hammi wal-huzni, wa a'udhu bika minal-'ajzi wal-kasali, wa a'udhu bika minal-bukhli wal-jubni, wa a'udhu bika min ghalabatid-dayni wa qahrir-rijal",
+        "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَأَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَأَعُوذُ بِكَ مِنَ الْبُخْلِ وَالْجُبْنِ، وَأَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ وَقَهْرِ الرِّجَالِ",
+        "terjemahan": "Ya Allah, sesungguhnya aku berlindung kepada-Mu dari kesedihan dan kecemasan, dan aku berlindung kepada-Mu dari kelemahan dan kemalasan, dan aku berlindung kepada-Mu dari kikir dan pengecut, dan aku berlindung kepada-Mu dari lilitan hutang dan penindasan orang-orang."
+      },
+      {
+        "doaName": "Doa 12 Sehat Badan",
+        "latin": "Allahumma 'afini fi badani, Allahumma 'afini fi sam'i, Allahumma 'afini fi basari.",
+        "ar": "اللَّهُمَّ عَافِنِيْ فِي بَدَنِيْ، اللَّهُمَّ عَافِنِيْ فِي سَمْعِيْ، اللَّهُمَّ عَافِنِيْ فِي بَصَرِيْ.",
+        "terjemahan": "Ya Allah, sejahterakanlah tubuh badanku. Ya Allah, sejahterakanlah pendengaranku dan Ya Allah sejahterakanlah penglihatanku."
+      },
+      {
+        "doaName": "Doa 13 Elak Fakir",
+        "latin": "Allahumma inni a'udhu bika minal-kufri wal-faqri, wa a'udhu bika min 'adhabi al-qabri, la ilaha illa anta.",
+        "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ.",
+        "terjemahan": "Ya Allah, sesungguhnya aku berlindung kepada-Mu dari kekufuran dan kefakiran, dan aku berlindung kepada-Mu dari siksa kubur. Tidak ada Tuhan selain Engkau."
+      },
+      {
+        "doaName": "Doa 14 Elak Jahat",
+        "latin": "Allahumma anta rabbi, la ilaha illa anta, khalaqtani wa ana 'abduka, wa ana 'ala ahdika wa wa'dika ma istata'tu. A'udhu bika min sharri ma sana'tu. Abu'u laka bini'matika 'alayya, wa abu'u bidhambi faghfir li, fa innahu la yaghfiru adh-dhunuba illa anta.",
+        "ar": "اللَّهُمَّ أَنْتَ رَبُّي، لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي، وَأَنَا عَبْدُكَ وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىٰ وَأَبُوءُ بِذَنبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.",
+        "terjemahan": "Ya Allah, Engkaulah Tuhanku, tiada tuhan selain Engkau. Engkaulah yang menciptakan diriku dan aku adalah hamba-Mu; aku berusaha sekuat mungkin untuk menegakkan janji-Mu dan memelihara perjanjian-Mu. Aku berlindung kepada-Mu dari kejahatan yang telah kulakukan. Aku mengakui nikmat-Mu kepadaku dan aku mengakui dosaku; maka ampunilah aku. Sesungguhnya tiada yang mengampuni dosa kecuali Engkau."
+      },
+      {
+        "doaName": "Doa 15 Istighfar Taubat",
+        "latin": "Astaghfirullāh al-ʿaẓīm, alladhī lā ilāha illā huwa al-ḥayy al-qayyūm, wa atawabtu ilayhi.",
+        "ar": "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ، الَّذِيْ لَا إِلَهَ إِلَّا هُوَ الْحَكْ الْقَيُّومُ وَأَتْوَبُ إِلَيْهِ.",
+        "terjemahan": "Aku mohon ampun kepada Allah yang tiada tuhan kecuali Dia, Tuhan yang sentiasa hidup dan berkekalan (mentadbir alam ini) dan aku bertaubat kepadaNya (akan segala dosaku)."
+      },
+      {
+        "doaName": "Doa 16 Tasbih Taubat",
+        "latin": "Subhanaka Allahumma wa yahmaduka, ash-hadu an la ilaha illa anta, astaghfiruka wa atubu ilayk.",
+        "ar": "سُبْحَانَكَ اللَّهُمَّ وَيَحْمَدِكَ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.",
+        "terjemahan": "Maha Suci Engkau ya Allah dan segala puji bagi-Mu. Aku bersaksi bahwa tiada Tuhan selain Engkau. Aku memohon ampun kepada-Mu dan bertaubat kepada-Mu."
+      },
+      {
+        "doaName": "Doa 17 Shalawat Nabi",
+        "latin": "Allahumma salli 'ala sayyidina Muhammad 'abduka wa nabiyyika wa rasuluka al-ummiyy, wa 'ala alihi wa sahbihi wa sallim taslīman 'adada ma aḥāṭa bihi 'ilmuka wa khatta bihi qalamuka wa aḥṣāhū kitābuka.",
+        "ar": "اللَّهُمَّ صَلَّى عَلَى سَيِّدِنَا مُحَمَّدٍ عَبْدِكَ وَنَبِيِّكَ وَرَسُولِكَ الْأُمِّيِّ، وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ تَسْلِيْمًا عَدَدَ مَا أَحَاطَ بِهِ عِلْمُكَ وَخَطَّ بِهِ قَلَمُكَ وَأَحْصَاهُ كِتَابُكَ.",
+        "terjemahan": "Ya Allah, restuilah dan berkatkanlah junjungan kami Muhammad, sebagai hamba, Nabi dan Rasul-Mu yang Ummi. Berkatilah keluarga dan sahabat Baginda. Sejahterakanlah Baginda selama-lamanya. Kami pohon sebanyak bilangan apa saja yang di ketahui oleh-Mu atau sebanyak perkara yang ditulis oleh kalam-Mu dan sebanyak yang dirangkum oleh kitab-Mu."
+      },
+      {
+        "doaName": "Doa 18 Doa Sahabat dan Tabi'in",
+        "latin": "Allahumma irdha 'an sadatina Abi Bakr wa Umar wa Uthman wa Ali wa 'an as-sahabah ajma'in, wa 'an at-tabi'in wa tabi'ihim bi-ihsan ila yawm ad-din, subhana rabbika rabbi al-izzati amma yasifun, wa salam 'ala al-mursalin, wal-hamdu lillahi rabbi al-alamin.",
+        "ar": "وَارْضَ اللَّهُمَّ عَنْ سَادَاتِنَا أَبِي بَكْرٍ وَعُمَرَ وَعُثْمَانَ وَعُلَىٰ وَعَنِ الصَّحَابَةِ أَجْمَعِينَ، وَعَنِ التَّابِعِينَ وَتَابِعِيهِمْ بِإِحْسَانٍ إِلَى يَوْمِ الدِّينِ، سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُوْنَ، وَسَلَامٌ عَلَى الْمُرْسَلِينَ وَالْحَمْدُ لُّهِ رَبِّ الْعَالَمِينَ.",
+        "terjemahan": "Terima dan redhailah ya Allah akan penghulu-penghulu kami, Sayidina Abu Bakar, Umar, Uthman, Ali dan para sahabat Baginda semuanya, juga para tabi'in dan orang yang mengikut jejak langkah mereka sehinggalah ke hari pembalasan. Terimalah (kepulangan) mereka dengan sebaik-baiknya."
+      },
+      {
+        "doaName": "Al-Imran (26-27)",
+        "latin": "Qulillāhumma mālika al-mulki tu'tī al-mulka man tashā'u wa tanzi'u al-mulka mimman tashā'u wa tu'izzu man tashā'u wa tuthillu man tashā'u biyadika al-khayru innaka 'alā kulli shay'in qadīr tuwliju al-layla fī an-nahāri wa tuwliju an-nahāra fī al-layli wa tukh'riju al-ḥayya mina al-mayti wa tukh'riju al-mayta mina al-ḥayyi wa tarzuqu man tashā'u bighayri ḥisāb",
+        "ar": "قُلِ اللَّهُمَّ مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَن تَشَاءُ وَتَنزِعُ الْمُلْكَ مِمَّن تَشَاءُ وَتُعِزُّ مَن تَشَاءُ وَتُذِلُّ مَن تَشَاءُ بِيَدِكَ الْخَيْرُ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ تُولِجُ اللَّيْلَ فِي النَّهَارِ وَتُولِجُ النَّهَارَ فِي اللَّيْلِ وَتُخْرِجُ الْحَيَّ مِنَ الْمَيْتِ وَتُخْرِجُ الْمَيْتَ مِنَ الْحَيِّ وَتَرْزُقُ مَن تَشَاءُ بِغَيْرِ حِسَابٍ",
+        "terjemahan": "Katakanlah: \"Ya Allah, Pemilik kerajaan. Engkau berikan kerajaan kepada siapa yang Engkau kehendaki dan Engkau cabut kerajaan dari siapa yang Engkau kehendaki. Engkau muliakan siapa yang Engkau kehendaki dan Engkau hinakan siapa yang Engkau kehendaki. Di tangan-Mu segala kebaikan. Sesungguhnya Engkau Maha Kuasa atas segala sesuatu. Engkau masukkan malam ke dalam siang dan Engkau masukkan siang ke dalam malam, dan Engkau keluarkan yang hidup dari yang mati, dan Engkau keluarkan yang mati dari yang hidup, dan Engkau memberi rezeki kepada siapa yang Engkau kehendaki tanpa hisab.\""
+      },
+      {
+        "doaName": "Doa 19 Syukur dan Kecukupan",
+        "latin": "Allahumma inna nas'aluka lisānan raṭīban bi dhikrika, wa qalban maf'ūman bi shukrika, wa badanan hayyinan layyinan bi ṭā'atika. Allahumma inna nas'aluka ishmānan kāmilan, wa nas'aluka qalban khāshi'an, wa nas'aluka 'ilman nāfi'an, wa nas'aluka yaqīnan ṣādiqan, wa nas'aluka dīnan qayyiman, wa nas'aluka al-'āfiyata min kulli baliyyah, wa nas'aluka tamāma al-ghinā 'ani al-nās, wahib lanā ḥaqīqata al-ithmān bika, ḥattā lā nukhāfa wa lā narjū ghayraka wa lā na'budha shay'an siwāka waj'al yadaka mabṣūṭatan 'alaynā, wa 'alā ahlīna wa awlādina wa man ma'ana bi raḥmatika, wa lā takilnā ilā anfusinā ṭarfata 'aynin, wa lā aqalla min dhālik, yā ni'ma al-muḥīb. Wa ṣallā Allāhu 'alā sayyidinā Muḥammadin an-nabiyy al-karīm wa 'alā ālihi wa ṣaḥbihi ajma'īn.",
+        "ar": "اللَّهُمَّ إِنَّا نَسْأَلُكَ لِسَانًا رَطِبًا بِذِكْرِكَ، وَقَلْبًا مَفْعُّمًا بِشُكْرِكَ، وَبَدَنًا هَيِّنًا لَيِّنًا بِطَاعَتِكَ، اللَّهُمَّ إِنَّا نَسْأَلُكَ إِثْمَانًا كَامِلاً، وَنَسْأَلُكَ قَلْبًا خَاشِعًا، وَنَسْأَلُكَ عِلْمًا نَافِعًا، وَنَسْأَلُكَ يَقِينًا صَادِقًا، وَنَسْأَلُكَ دِينًا قَيِّمًا، وَنَسْأَلُكَ الْعَافِيَةَ مِنْ كُلِّ بَلِيَّةٍ، وَنَسْأَلُكَ تَمَامَ الْغِنَى عَنِ النَّاسِ، وَهَبْ لَنَا حَقِيقَةَ الإِثْمَانِ بِكَ، حَتَّى لَا نُخَافَ وَلَا نَرْجُوْ غَيْرَكَ وَلَا نَعْبُدَ شَيْئًا سِوَاكَ وَاجْعَلْ يَدَكَ مَبْسُوطَةً عَلَيْنَا، وَعَلَى أَهْلِنَا وَأَوْلَادِنَا وَمَنْ مَعَنَا بِرَحْمَتِكَ، وَلَا تَكِلْنَا إِلَى أَنْفُسِنَا طَرْفَةَ عَيْنٍ، وَلَا أَقَلَّ مِنْ ذَلِكَ، يَا نِعْمَ الْمُحِيبُ. وَصَلَّى اللَّهُ عَلَى سَيِّدِنَا مُحَمَّدٍ النَّبِيِّ الْكَرِيمِ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
+        "terjemahan": "Ya Allah, sesungguhnya kami memohon kepada-Mu lidah yang basah karena mengingat-Mu, dan hati yang penuh syukur kepada-Mu, serta tubuh yang mudah dan patuh kepada-Mu. Ya Allah, kami memohon kepada-Mu kekayaan yang sempurna, dan kami memohon kepada-Mu hati yang khusyuk, ilmu yang bermanfaat, keyakinan yang benar, agama yang teguh, dan keselamatan dari segala bencana. Kami memohon kepada-Mu tercapainya kecukupan sehingga tidak bergantung kepada manusia. Anugerahkan kepada kami hakikat kecukupan karena Engkau, sehingga kami tidak takut dan tidak berharap kepada selain-Mu dan tidak menyembah selain-Mu. Jadikanlah tangan-Mu luas memberi kepada kami, kepada keluarga kami, anak-anak kami, dan orang-orang bersama kami dengan rahmat-Mu. Jangan Engkau serahkan kami kepada diri kami walau sekejap mata, dan jangan kurang dari itu, wahai Maha Pengasih. Semoga Allah memberi shalawat kepada junjungan kami Nabi Muhammad yang mulia, beserta keluarga dan sahabat-sahabatnya semuanya."
       }
     ]
   }

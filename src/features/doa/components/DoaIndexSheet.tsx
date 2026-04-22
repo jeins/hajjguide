@@ -109,6 +109,7 @@ export function DoaIndexSheet({
                 <DoaListItem
                   index={item.index}
                   title={item.doaName}
+                  subtitle={item.subCategoryLabel}
                   compact
                   active={item.index === activeIndex}
                   onClick={() => onSelect(item.index)}

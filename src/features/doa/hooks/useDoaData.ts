@@ -6,15 +6,19 @@ import type {
   DoaCategory,
   DoaItem,
   DoaSearchResult,
+  DoaSubCategory,
   RawCategoryEntry,
   RawDoaEntry,
   RawDoaItem,
+  RawDoaSubCategoryEntry,
 } from '../types/doa.types'
 
 const CATEGORY_ICONS: Record<string, string> = {
-  'haji&Umrah': '🕌',
-  kegiatanSehariHari: '🌙',
+  'umrah&Haji': '\u{1F54C}',
+  kegiatanSehariHari: '\u{1F319}',
 }
+
+const DEFAULT_SUBCATEGORY_ID = '__default__'
 
 function capitalizeToken(value: string): string {
   if (!value) {
@@ -55,7 +59,14 @@ export function formatCategoryLabel(id: string): string {
     .replace(/Sehari-\s+hari/gi, 'Sehari-hari')
 }
 
-function normalizeDoaItem(entry: RawDoaEntry, index: number): DoaItem | null {
+function normalizeDoaItem(
+  entry: RawDoaEntry,
+  index: number,
+  categoryId: string,
+  categoryLabel: string,
+  subCategoryId: string | null,
+  subCategoryLabel: string | null
+): DoaItem | null {
   const [doaId, rawValue] = Object.entries(entry)[0] ?? []
 
   if (!doaId || !rawValue) {
@@ -67,12 +78,24 @@ function normalizeDoaItem(entry: RawDoaEntry, index: number): DoaItem | null {
   return {
     id: doaId,
     index,
+    categoryId,
+    categoryLabel,
+    subCategoryId,
+    subCategoryLabel,
     doaName: value.doaName,
     latin: value.latin,
     ar: value.ar,
     arti: value.arti,
     referensi: value.referensi,
   }
+}
+
+function isSubCategoryEntry(
+  entry: RawDoaEntry | RawDoaSubCategoryEntry
+): entry is RawDoaSubCategoryEntry {
+  const firstValue = Object.values(entry)[0]
+
+  return Array.isArray(firstValue)
 }
 
 function normalizeCategories(rawCategories: RawCategoryEntry[] | null): DoaCategory[] {
@@ -87,17 +110,73 @@ function normalizeCategories(rawCategories: RawCategoryEntry[] | null): DoaCateg
       return []
     }
 
-    const items = rawEntries
-      .map((entry, index) => normalizeDoaItem(entry, index))
-      .filter((item): item is DoaItem => item !== null)
+    const categoryLabel = formatCategoryLabel(categoryId)
+    const subCategories: DoaSubCategory[] = []
+    const flatEntries: RawDoaEntry[] = []
+    let currentIndex = 0
+
+    rawEntries.forEach((entry) => {
+      if (isSubCategoryEntry(entry)) {
+        const [subCategoryId, subCategoryEntries] = Object.entries(entry)[0] ?? []
+
+        if (!subCategoryId || !Array.isArray(subCategoryEntries)) {
+          return
+        }
+
+        const subCategoryLabel = formatCategoryLabel(subCategoryId)
+        const items = subCategoryEntries
+          .map((subEntry) =>
+            normalizeDoaItem(
+              subEntry,
+              currentIndex++,
+              categoryId,
+              categoryLabel,
+              subCategoryId,
+              subCategoryLabel
+            )
+          )
+          .filter((item): item is DoaItem => item !== null)
+
+        subCategories.push({
+          id: subCategoryId,
+          label: subCategoryLabel,
+          items,
+          totalCount: items.length,
+        })
+        return
+      }
+
+      flatEntries.push(entry)
+    })
+
+    if (flatEntries.length > 0) {
+      const items = flatEntries
+        .map((entry) =>
+          normalizeDoaItem(entry, currentIndex++, categoryId, categoryLabel, null, null)
+        )
+        .filter((item): item is DoaItem => item !== null)
+
+      subCategories.unshift({
+        id: DEFAULT_SUBCATEGORY_ID,
+        label: categoryLabel,
+        items,
+        totalCount: items.length,
+        isDefault: true,
+      })
+    }
+
+    const items = subCategories.flatMap((subCategory) => subCategory.items)
 
     return [
       {
         id: categoryId,
-        label: formatCategoryLabel(categoryId),
-        icon: CATEGORY_ICONS[categoryId] ?? '📿',
+        label: categoryLabel,
+        icon: CATEGORY_ICONS[categoryId] ?? '\u{1F4D6}',
         items,
+        subCategories,
         totalCount: items.length,
+        hasStructuredSections:
+          subCategories.length > 1 || subCategories.some((subCategory) => !subCategory.isDefault),
       },
     ]
   })
@@ -151,6 +230,7 @@ export function useDoaData(): UseDoaDataReturn {
           .map((doa) => ({
             categoryId: category.id,
             categoryLabel: category.label,
+            subCategoryLabel: doa.subCategoryLabel,
             doa,
           }))
       )

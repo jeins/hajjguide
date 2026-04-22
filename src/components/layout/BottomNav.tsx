@@ -54,7 +54,7 @@ export function BottomNav() {
 
   return (
     <nav
-      className="bottom-nav absolute inset-x-0 bottom-0 z-20 border-t border-[var(--color-border)] bg-[var(--color-surface)] px-2 pt-2 shadow-[var(--shadow-nav)]"
+      className="bottom-nav absolute inset-x-0 bottom-0 z-20 bg-[color:color-mix(in_srgb,var(--color-surface)_92%,white_8%)] px-2 pt-2 shadow-[var(--shadow-nav)] backdrop-blur-xl"
       aria-label="Navigasi utama"
     >
       <ul className="grid grid-cols-4 gap-1">
@@ -73,28 +73,36 @@ export function BottomNav() {
                 end={item.route === '/'}
                 onClick={() => setActiveTab(item.value)}
                 className={cn(
-                  'flex min-h-[60px] flex-col items-center justify-center gap-1 rounded-[20px] px-2 py-1 text-center transition-all duration-200',
+                  'flex min-h-[60px] flex-col items-center justify-center gap-1 rounded-[22px] px-2 py-1.5 text-center transition-all duration-200',
                   isActive
-                    ? 'text-[var(--color-primary)]'
-                    : 'text-[var(--color-text-muted)] hover:text-[var(--color-text)]'
+                    ? 'bg-[color:color-mix(in_srgb,var(--color-primary)_18%,var(--color-surface)_82%)] text-[var(--color-primary-hover)] shadow-[0_12px_28px_rgba(1,105,111,0.18)]'
+                    : 'text-[var(--color-text-muted)] hover:bg-[var(--color-surface-2)]/70 hover:text-[var(--color-text)]'
                 )}
               >
-                <span className="relative flex items-center justify-center">
+                <span
+                  className={cn(
+                    'relative flex h-8 w-8 items-center justify-center rounded-full transition-all duration-200',
+                    isActive
+                      ? 'bg-[color:color-mix(in_srgb,var(--color-primary)_14%,white_86%)] shadow-[0_4px_14px_rgba(1,105,111,0.16)]'
+                      : 'bg-transparent'
+                  )}
+                >
                   <Icon
                     className={cn(
                       'h-5 w-5 transition-transform duration-200',
-                      isActive ? 'scale-105' : 'scale-100'
+                      isActive ? 'scale-110' : 'scale-100'
                     )}
                     strokeWidth={2.25}
                   />
-                  <span
-                    className={cn(
-                      'absolute -bottom-2 h-1.5 w-1.5 rounded-full bg-[var(--color-primary)] transition-opacity duration-200',
-                      isActive ? 'opacity-100' : 'opacity-0'
-                    )}
-                  />
                 </span>
-                <span className="text-[11px] leading-tight font-semibold">{item.label}</span>
+                <span
+                  className={cn(
+                    'text-[11px] leading-tight font-semibold transition-all duration-200',
+                    isActive ? 'tracking-[0.01em] text-[var(--color-primary-hover)]' : ''
+                  )}
+                >
+                  {item.label}
+                </span>
               </NavLink>
             </li>
           )

@@ -77,7 +77,7 @@ export function DoaPage() {
       setLayoutState({
         title: currentDoa.doaName,
         showBack: true,
-        backPath: `/doa`,
+        backPath: `/doa/${category.id}`,
         actions: ['open-doa-index', 'focus-search'],
         hideBottomNav: true,
       })

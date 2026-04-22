@@ -19,7 +19,7 @@ export function DoaDetailView({ category, item, onNavigate }: DoaDetailViewProps
 
   return (
     <div
-      className="relative min-h-full pb-4"
+      className="relative min-h-full pb-[calc(6.5rem+var(--safe-area-bottom))]"
       onTouchStart={(event) => {
         touchStartXRef.current = event.touches[0]?.clientX ?? null
       }}
@@ -32,7 +32,7 @@ export function DoaDetailView({ category, item, onNavigate }: DoaDetailViewProps
         }
 
         const deltaX = touchEndX - touchStartX
-        console.log(deltaX)
+
         if (deltaX <= -60 && item.index < category.totalCount - 1) {
           onNavigate(item.index + 1)
         }

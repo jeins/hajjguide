@@ -10,13 +10,21 @@ export interface RawDoaEntry {
   [doaId: string]: RawDoaItem
 }
 
+export interface RawDoaSubCategoryEntry {
+  [subCategoryId: string]: RawDoaEntry[]
+}
+
 export interface RawCategoryEntry {
-  [categoryId: string]: RawDoaEntry[]
+  [categoryId: string]: Array<RawDoaEntry | RawDoaSubCategoryEntry>
 }
 
 export interface DoaItem {
   id: string
   index: number
+  categoryId: string
+  categoryLabel: string
+  subCategoryId: string | null
+  subCategoryLabel: string | null
   doaName: string
   latin: string
   ar: string
@@ -24,16 +32,27 @@ export interface DoaItem {
   referensi?: string
 }
 
+export interface DoaSubCategory {
+  id: string
+  label: string
+  items: DoaItem[]
+  totalCount: number
+  isDefault?: boolean
+}
+
 export interface DoaCategory {
   id: string
   label: string
   icon: string
   items: DoaItem[]
+  subCategories: DoaSubCategory[]
   totalCount: number
+  hasStructuredSections: boolean
 }
 
 export interface DoaSearchResult {
   categoryId: string
   categoryLabel: string
+  subCategoryLabel?: string | null
   doa: DoaItem
 }
