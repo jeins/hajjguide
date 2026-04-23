@@ -2,6 +2,7 @@ import { BookMarked, Clock3, MapPinned, RefreshCw, Scroll, ScrollText } from 'lu
 import { useNavigate } from 'react-router-dom'
 
 import { Badge, Button, Card } from '@/components/ui'
+import { ChatBanner } from '@/features/home/components/ChatBanner'
 import { JadwalHajiBanner } from '@/features/home/components/JadwalHajiBanner'
 import { useAppDataPrefetch } from '@/hooks/useAppDataPrefetch'
 import { useJsonCache } from '@/hooks/useJsonCache'
@@ -106,6 +107,8 @@ export function HomePage() {
       </Card>
 
       <JadwalHajiBanner />
+
+      <ChatBanner />
 
       <section className="space-y-3">
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">

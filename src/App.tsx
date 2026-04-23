@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { lazy, Suspense, useEffect } from 'react'
 import {
   createHashRouter,
   Navigate,
@@ -7,6 +7,7 @@ import {
 } from 'react-router-dom'
 
 import { AppShell } from '@/components/layout'
+import { LoadingSpinner } from '@/components/ui'
 import { ProtectedAdminRoute } from '@/features/admin/components/ProtectedAdminRoute'
 import {
   AdminLoginPage,
@@ -22,11 +23,25 @@ import {
 } from '@/pages'
 import { useAppStore } from '@/store/useAppStore'
 
+const ChatPage = lazy(() =>
+  import('@/pages/ChatPage').then((module) => ({
+    default: module.ChatPage,
+  }))
+)
+
 function LegacyManasikVideoRedirect() {
   const { subCategoryId } = useParams()
   const target = subCategoryId ? `/media/video/${subCategoryId}` : '/media/video'
 
   return <Navigate to={target} replace />
+}
+
+function RouteFallback() {
+  return (
+    <div className="flex min-h-[220px] items-center justify-center">
+      <LoadingSpinner size="lg" />
+    </div>
+  )
 }
 
 const router = createHashRouter([
@@ -53,6 +68,18 @@ const router = createHashRouter([
         element: <HomePage />,
         handle: {
           title: 'Beranda',
+        },
+      },
+      {
+        path: 'chat',
+        element: (
+          <Suspense fallback={<RouteFallback />}>
+            <ChatPage />
+          </Suspense>
+        ),
+        handle: {
+          title: 'Teman Haji',
+          showBack: true,
         },
       },
       {
