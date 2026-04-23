@@ -3,7 +3,6 @@ import {
   CloudSun,
   MapPin,
   Moon,
-  Sparkles,
   Sun,
   Sunrise,
   Sunset,
@@ -120,7 +119,6 @@ function PrayerTimeWidgetError({ location }: { location: string }) {
 export function PrayerTimeWidget() {
   const {
     todaySlots,
-    currentPrayer,
     nextPrayer,
     countdown,
     currentTimeMakkah,
@@ -142,21 +140,23 @@ export function PrayerTimeWidget() {
   return (
     <PrayerTimeWidgetShell>
       <div className="space-y-4">
-        <div className="flex items-start justify-between gap-3">
+        <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-2.5 sm:flex sm:items-start sm:justify-between sm:gap-3">
           <div className="min-w-0 space-y-1.5">
             <div className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/8 px-3 py-1 text-[11px] font-semibold tracking-[0.16em] text-white/78 uppercase backdrop-blur-md">
               <MapPin className="h-3.5 w-3.5" />
-              Waktu {location}
+              Waktu Makkah
             </div>
           </div>
 
-          <div className="rounded-[20px] border border-white/10 bg-[linear-gradient(180deg,rgba(255,255,255,0.08),rgba(255,255,255,0.04))] px-3.5 py-2 text-right shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] backdrop-blur-md">
+          <div className="max-w-[164px] rounded-[18px] border border-white/10 bg-[linear-gradient(180deg,rgba(255,255,255,0.08),rgba(255,255,255,0.04))] px-3 py-2 text-right shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] backdrop-blur-md sm:max-w-none sm:rounded-[20px] sm:px-3.5">
             {hijriDateLabel && (
-              <span className="prayer-widget__hijri block text-[14px] font-semibold tracking-[-0.01em] text-[#f6cd69] sm:text-[15px]">
+              <span className="prayer-widget__hijri block text-[11px] leading-5 font-semibold tracking-[-0.02em] whitespace-nowrap text-[#f6cd69] sm:text-[15px]">
                 {hijriDateLabel}
               </span>
             )}
-            <p className="mt-0.5 text-[11px] font-medium text-white/72">{currentDateLabel}</p>
+            <p className="mt-0.5 text-[10px] leading-4 font-medium text-white/72 sm:text-[11px] sm:leading-5">
+              {currentDateLabel}
+            </p>
           </div>
         </div>
 
@@ -182,7 +182,7 @@ export function PrayerTimeWidget() {
           )}
         </div>
 
-        <div className="no-scrollbar flex gap-2.5 overflow-x-auto pb-1">
+        <div className="sm:no-scrollbar grid grid-cols-6 gap-1.5 pb-1 sm:flex sm:gap-2.5 sm:overflow-x-auto">
           {todaySlots.map((slot) => {
             const Icon = prayerIcons[slot.name]
 
@@ -190,7 +190,7 @@ export function PrayerTimeWidget() {
               <div
                 key={slot.name}
                 className={cn(
-                  'min-w-[84px] flex-1 rounded-[20px] border px-3 py-3 text-center backdrop-blur-sm transition-all duration-200',
+                  'rounded-[16px] border px-1.5 py-2.5 text-center backdrop-blur-sm transition-all duration-200 sm:min-w-[84px] sm:flex-1 sm:rounded-[20px] sm:px-3 sm:py-3',
                   slot.isCurrent
                     ? 'border-[#f6cb61]/45 bg-[linear-gradient(180deg,rgba(252,214,104,0.2),rgba(255,255,255,0.08))] shadow-[0_12px_28px_rgba(10,12,18,0.18)]'
                     : 'border-white/8 bg-white/8',
@@ -199,17 +199,17 @@ export function PrayerTimeWidget() {
               >
                 <div
                   className={cn(
-                    'mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-full border',
+                    'mx-auto mb-1.5 flex h-8 w-8 items-center justify-center rounded-full border sm:mb-2 sm:h-10 sm:w-10',
                     slot.isCurrent
                       ? 'border-[#f6cb61]/50 bg-[#f6cb61]/18 text-[#ffd56a]'
                       : 'border-white/12 bg-white/8 text-white'
                   )}
                 >
-                  <Icon className="h-5 w-5" />
+                  <Icon className="h-4 w-4 sm:h-5 sm:w-5" />
                 </div>
                 <p
                   className={cn(
-                    'text-[11px] font-semibold tracking-[0.12em] text-white/72 uppercase',
+                    'text-[9px] font-semibold tracking-[0.08em] text-white/72 uppercase sm:text-[11px] sm:tracking-[0.12em]',
                     slot.isCurrent && 'text-[#ffe4a3]'
                   )}
                 >
@@ -217,21 +217,12 @@ export function PrayerTimeWidget() {
                 </p>
                 <p
                   className={cn(
-                    'mt-1 text-[15px] font-bold text-white [font-variant-numeric:tabular-nums]',
+                    'mt-1 text-[10px] font-bold text-white [font-variant-numeric:tabular-nums] sm:text-[15px]',
                     slot.isCurrent && 'text-[#ffd56a]'
                   )}
                 >
                   {slot.time}
                 </p>
-                {slot.isCurrent ? (
-                  <p className="mt-1 text-[10px] font-semibold tracking-[0.14em] text-[#ffe4a3] uppercase">
-                    Sekarang
-                  </p>
-                ) : currentPrayer?.name === slot.name ? (
-                  <p className="mt-1 text-[10px] font-semibold tracking-[0.14em] text-transparent uppercase">
-                    Sekarang
-                  </p>
-                ) : null}
               </div>
             )
           })}
