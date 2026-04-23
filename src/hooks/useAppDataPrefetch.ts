@@ -9,14 +9,27 @@ interface PrefetchDataset {
   url: string
 }
 
-const PREFETCH_DATASETS: PrefetchDataset[] = [
-  { key: 'doa', url: '/data/doa.json' },
-  { key: 'dzikir', url: '/data/dzikir.json' },
-  { key: 'jadwal-sholat', url: '/data/jadwal-sholat.json' },
-  { key: 'jadwal-haji', url: '/data/jadwalHaji.json' },
-  { key: 'media', url: '/data/media.json' },
-  { key: 'panduan', url: '/data/panduan.json' },
-]
+const JSON_DATA_MANIFEST = import.meta.glob('/public/data/*.json')
+
+const PREFETCH_KEY_OVERRIDES: Record<string, string> = {
+  'jadwalHaji.json': 'jadwal-haji',
+}
+
+function buildPrefetchDatasets(): PrefetchDataset[] {
+  return Object.keys(JSON_DATA_MANIFEST)
+    .map((sourcePath) => {
+      const filename = sourcePath.split('/').pop() ?? 'unknown.json'
+      const defaultKey = filename.replace(/\.json$/i, '')
+
+      return {
+        key: PREFETCH_KEY_OVERRIDES[filename] ?? defaultKey,
+        url: sourcePath.replace(/^\/public/, ''),
+      }
+    })
+    .sort((left, right) => left.url.localeCompare(right.url))
+}
+
+const PREFETCH_DATASETS = buildPrefetchDatasets()
 
 async function persistJsonCache(url: string, response: Response): Promise<void> {
   if (!('caches' in window)) {

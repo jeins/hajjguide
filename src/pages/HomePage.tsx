@@ -1,24 +1,13 @@
-import { BookMarked, Clock3, MapPinned, RefreshCw, Scroll, ScrollText } from 'lucide-react'
+import { BookMarked, MapPinned, RefreshCw, Scroll, ScrollText } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 
-import { Badge, Button, Card } from '@/components/ui'
+import { Button, Card } from '@/components/ui'
 import { ChatBanner } from '@/features/home/components/ChatBanner'
 import { JadwalHajiBanner } from '@/features/home/components/JadwalHajiBanner'
+import { PrayerTimeWidget } from '@/features/home/components/PrayerTimeWidget'
+import type { PrayerScheduleData } from '@/features/home/types/prayerTime.types'
 import { useAppDataPrefetch } from '@/hooks/useAppDataPrefetch'
 import { useJsonCache } from '@/hooks/useJsonCache'
-
-interface PrayerTimesData {
-  location: string
-  timezone: string
-  updatedAt: string
-  prayers: {
-    fajr: string
-    dhuhr: string
-    asr: string
-    maghrib: string
-    isha: string
-  }
-}
 
 interface QuickAction {
   label: string
@@ -57,13 +46,12 @@ const quickActions: QuickAction[] = [
 export function HomePage() {
   const navigate = useNavigate()
   const { isPrefetching, readyCount, totalCount, refreshAll } = useAppDataPrefetch()
-  const { data, isLoading, error, isOffline } = useJsonCache<PrayerTimesData>(
+  const { data, isLoading, error, isOffline } = useJsonCache<PrayerScheduleData>(
     'jadwal-sholat',
     '/data/jadwal-sholat.json'
   )
 
   const isOfflineReady = totalCount > 0 && readyCount === totalCount
-  const prayerTime = data?.prayers.asr ?? '15:30'
   const isRefreshDisabled = isOffline || isPrefetching || isLoading
 
   const statusMessage =
@@ -87,24 +75,7 @@ export function HomePage() {
 
   return (
     <div className="space-y-4 pb-4">
-      <Card className="overflow-hidden border-transparent bg-[linear-gradient(145deg,_rgba(1,105,111,1)_0%,_rgba(39,139,145,0.92)_100%)] text-white">
-        <div className="space-y-4">
-          <Badge className="bg-white/16 text-white" variant="gold">
-            Haji Guidance 2026
-          </Badge>
-          <div className="space-y-2">
-            <h1 className="text-2xl font-extrabold tracking-[-0.02em]">Selamat Datang, Jamaah</h1>
-            <p className="max-w-[28ch] text-sm leading-6 text-white/80">
-              Fondasi aplikasi sudah siap untuk menemani doa, panduan, media, dan ziyarah selama
-              perjalanan Haji 2026.
-            </p>
-          </div>
-          <div className="inline-flex items-center gap-2 rounded-full bg-white/14 px-3 py-2 text-sm font-semibold backdrop-blur-sm">
-            <Clock3 className="h-4 w-4" />
-            <span>Asr - {prayerTime}</span>
-          </div>
-        </div>
-      </Card>
+      <PrayerTimeWidget />
 
       <JadwalHajiBanner />
 

@@ -1,0 +1,254 @@
+import { useEffect, useMemo, useState } from 'react'
+
+import { useJsonCache } from '@/hooks/useJsonCache'
+
+import type {
+  HijriahData,
+  PrayerEntry,
+  PrayerName,
+  PrayerScheduleData,
+  PrayerSlot,
+  PrayerTimeState,
+} from '../types/prayerTime.types'
+
+const MAKKAH_TIMEZONE = 'Asia/Riyadh'
+const FALLBACK_LOCATION = 'Makkah Al-Mukarramah'
+
+const PRAYER_ORDER: Array<{ name: PrayerName; key: keyof Omit<PrayerEntry, 'day'> }> = [
+  { name: 'Subuh', key: 'subuh' },
+  { name: 'Terbit', key: 'terbit' },
+  { name: 'Dzuhur', key: 'dzuhur' },
+  { name: 'Ashr', key: 'ashr' },
+  { name: 'Maghrib', key: 'maghrib' },
+  { name: 'Isya', key: 'isya' },
+]
+
+function getCurrentSourceTime() {
+  return new Date()
+}
+
+function getMakkahNow(sourceNow: Date) {
+  return new Date(sourceNow.toLocaleString('en-US', { timeZone: MAKKAH_TIMEZONE }))
+}
+
+function getMakkahClockLabel(sourceNow: Date) {
+  return sourceNow.toLocaleTimeString('en-GB', {
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hour12: false,
+    timeZone: MAKKAH_TIMEZONE,
+  })
+}
+
+function getMakkahDateLabel(sourceNow: Date) {
+  const label = sourceNow.toLocaleDateString('id-ID', {
+    weekday: 'long',
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+    timeZone: MAKKAH_TIMEZONE,
+  })
+
+  return label.charAt(0).toUpperCase() + label.slice(1)
+}
+
+function getPrayerDate(nowMakkah: Date, time: string) {
+  const [hours, minutes] = time.split(':').map(Number)
+
+  return new Date(
+    nowMakkah.getFullYear(),
+    nowMakkah.getMonth(),
+    nowMakkah.getDate(),
+    hours,
+    minutes,
+    0,
+    0
+  )
+}
+
+function formatCountdown(targetDate: Date, nowMakkah: Date) {
+  const diffMs = targetDate.getTime() - nowMakkah.getTime()
+  const totalMinutes = diffMs <= 0 ? 0 : Math.max(1, Math.ceil(diffMs / 60000))
+
+  if (totalMinutes < 60) {
+    return `\u00B1 ${totalMinutes} menit lagi`
+  }
+
+  const hours = Math.floor(totalMinutes / 60)
+  const minutes = totalMinutes % 60
+
+  if (minutes === 0) {
+    return `\u00B1 ${hours} jam lagi`
+  }
+
+  return `\u00B1 ${hours} jam ${minutes} menit lagi`
+}
+
+function getMonthKey(nowMakkah: Date) {
+  return nowMakkah.toLocaleString('en-US', { month: 'long' }).toLowerCase()
+}
+
+function getHijriDate(date: Date, hijriData: HijriahData): string {
+  const monthKey = date.toLocaleString('en-US', { month: 'long' })
+  const entry = hijriData[monthKey]
+
+  if (!entry) return ''
+
+  const day = date.getDate()
+  let hijriDay: number
+  let hijriMonth: string
+  let hijriYear: number
+
+  if (day >= entry.secondMonthStartDate) {
+    hijriMonth = entry.secondMonth
+    hijriYear = entry.secondMonthYear
+    hijriDay = day - entry.secondMonthStartDate + 1
+  } else {
+    hijriMonth = entry.firstMonth
+    hijriYear = entry.firstMonthYear
+    hijriDay = 30 - (entry.secondMonthStartDate - day)
+  }
+
+  return `${hijriDay} ${hijriMonth} ${hijriYear} H`
+}
+
+export function usePrayerTime(): PrayerTimeState {
+  const [sourceNow, setSourceNow] = useState(getCurrentSourceTime)
+  const { data, isLoading, error: dataError } = useJsonCache<PrayerScheduleData>(
+    'jadwal-sholat',
+    '/data/jadwal-sholat.json'
+  )
+  const { data: hijriData } = useJsonCache<HijriahData>('hijriah-date', '/data/hijriahDate.json')
+
+  useEffect(() => {
+    const intervalId = window.setInterval(() => {
+      setSourceNow(getCurrentSourceTime())
+    }, 1000)
+
+    return () => window.clearInterval(intervalId)
+  }, [])
+
+  return useMemo(() => {
+    const nowMakkah = getMakkahNow(sourceNow)
+    const currentTimeMakkah = getMakkahClockLabel(sourceNow)
+    const currentDateLabel = getMakkahDateLabel(sourceNow)
+    const hijriDateLabel = hijriData ? getHijriDate(nowMakkah, hijriData) : ''
+    const location = data?.location ?? FALLBACK_LOCATION
+    const loadingState = isLoading && !data
+
+    if (!data) {
+      return {
+        todaySlots: [],
+        currentPrayer: null,
+        nextPrayer: null,
+        countdown: 'Menunggu jadwal besok',
+        currentTimeMakkah,
+        currentDateLabel,
+        hijriDateLabel,
+        location,
+        isLoading: loadingState,
+        error: loadingState || !dataError ? null : 'Jadwal tidak tersedia',
+      }
+    }
+
+    const monthEntries = data.prayers[getMonthKey(nowMakkah)] ?? []
+    const todayEntry = monthEntries.find((entry) => entry.day === nowMakkah.getDate())
+
+    if (!todayEntry) {
+      return {
+        todaySlots: [],
+        currentPrayer: null,
+        nextPrayer: null,
+        countdown: 'Menunggu jadwal besok',
+        currentTimeMakkah,
+        currentDateLabel,
+        hijriDateLabel,
+        location,
+        isLoading: false,
+        error: 'Jadwal tidak tersedia',
+      }
+    }
+
+    const baseSlots = PRAYER_ORDER.map<PrayerSlot>((slot) => ({
+      name: slot.name,
+      time: todayEntry[slot.key],
+      isCurrent: false,
+      isNext: false,
+      isPast: false,
+    }))
+
+    const currentPrayerIndex = baseSlots.reduce((latestIndex, slot, index) => {
+      if (getPrayerDate(nowMakkah, slot.time).getTime() <= nowMakkah.getTime()) {
+        return index
+      }
+
+      return latestIndex
+    }, -1)
+
+    const nextPrayerIndex = baseSlots.findIndex(
+      (slot) => getPrayerDate(nowMakkah, slot.time).getTime() > nowMakkah.getTime()
+    )
+
+    if (nextPrayerIndex === -1) {
+      const lastPrayer = baseSlots[baseSlots.length - 1] as PrayerSlot
+
+      return {
+        todaySlots: baseSlots.map((slot, index) => ({
+          ...slot,
+          isCurrent: index === baseSlots.length - 1,
+          isPast: index !== baseSlots.length - 1,
+        })),
+        currentPrayer: {
+          ...lastPrayer,
+          isCurrent: true,
+          isNext: false,
+          isPast: false,
+        },
+        nextPrayer: null,
+        countdown: 'Menunggu jadwal besok',
+        currentTimeMakkah,
+        currentDateLabel,
+        hijriDateLabel,
+        location,
+        isLoading: false,
+        error: null,
+      }
+    }
+
+    const nextPrayer = baseSlots[nextPrayerIndex] as PrayerSlot
+    const countdown = formatCountdown(getPrayerDate(nowMakkah, nextPrayer.time), nowMakkah)
+    const currentPrayer =
+      currentPrayerIndex >= 0
+        ? ({
+            ...baseSlots[currentPrayerIndex],
+            isCurrent: true,
+            isNext: currentPrayerIndex === nextPrayerIndex,
+            isPast: true,
+          } as PrayerSlot)
+        : null
+
+    return {
+      todaySlots: baseSlots.map((slot, index) => ({
+        ...slot,
+        isCurrent: index === currentPrayerIndex,
+        isNext: index === nextPrayerIndex,
+        isPast: index < nextPrayerIndex && index !== currentPrayerIndex,
+      })),
+      currentPrayer,
+      nextPrayer: {
+        ...nextPrayer,
+        isCurrent: false,
+        isNext: true,
+        isPast: false,
+      },
+      countdown,
+      currentTimeMakkah,
+      currentDateLabel,
+      hijriDateLabel,
+      location,
+      isLoading: false,
+      error: null,
+    }
+  }, [data, dataError, hijriData, isLoading, sourceNow])
+}
