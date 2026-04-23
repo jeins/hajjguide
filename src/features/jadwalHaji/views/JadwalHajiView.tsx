@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 
+import { usePrayerTime } from '@/features/home/hooks/usePrayerTime'
+
 import { ActivityCard } from '../components/ActivityCard'
 import { DayHeader } from '../components/DayHeader'
 import { DaySelector } from '../components/DaySelector'
@@ -9,8 +11,66 @@ interface JadwalHajiViewProps {
   days: JadwalDay[]
 }
 
+function parseHijriLabel(label: string): { day: number; month: string } | null {
+  const parts = label.trim().split(' ')
+
+  if (parts.length < 4) {
+    return null
+  }
+
+  const day = Number.parseInt(parts[0] ?? '', 10)
+  const month = parts.slice(1, parts.length - 2).join(' ')
+
+  if (Number.isNaN(day) || !month) {
+    return null
+  }
+
+  return { day, month }
+}
+
+function isDzulhijjah(month: string): boolean {
+  const normalizedMonth = month.toLowerCase()
+
+  return normalizedMonth.includes('hijjah') || normalizedMonth.includes('hijja')
+}
+
+function extractDayNumber(dateStr: string): number {
+  return Number.parseInt(dateStr.split(' ')[0] ?? '', 10)
+}
+
+function getInitialDayIndex(days: JadwalDay[], hijriDateLabel: string): number {
+  if (!hijriDateLabel) {
+    return 0
+  }
+
+  const parsed = parseHijriLabel(hijriDateLabel)
+
+  if (!parsed) {
+    return 0
+  }
+
+  const { day, month } = parsed
+
+  if (!isDzulhijjah(month)) {
+    return 0
+  }
+
+  if (day < 8 || day > 13) {
+    return 0
+  }
+
+  const matchIndex = days.findIndex((currentDay) => extractDayNumber(currentDay.date) === day)
+
+  return matchIndex !== -1 ? matchIndex : 0
+}
+
 export function JadwalHajiView({ days }: JadwalHajiViewProps) {
-  const [selectedDayIndex, setSelectedDayIndex] = useState(0)
+  const { hijriDateLabel } = usePrayerTime()
+  const initialIndex = useMemo(
+    () => getInitialDayIndex(days, hijriDateLabel),
+    [days, hijriDateLabel]
+  )
+  const [selectedDayIndex, setSelectedDayIndex] = useState(initialIndex)
   const [openStepIndices, setOpenStepIndices] = useState<Set<number>>(new Set())
 
   useEffect(() => {

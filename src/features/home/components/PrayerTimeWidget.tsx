@@ -68,21 +68,21 @@ function PrayerTimeWidgetSkeleton() {
 
         <div className="rounded-[22px] border border-white/10 bg-[linear-gradient(180deg,rgba(8,28,35,0.52),rgba(7,23,29,0.68))] px-4 py-5 backdrop-blur-md">
           <div className="space-y-3 text-center">
-            <div className="mx-auto skeleton-shimmer h-[62px] w-[230px] rounded-[20px] bg-white/10" />
-            <div className="mx-auto skeleton-shimmer h-4 w-48 rounded-full bg-white/10" />
-            <div className="mx-auto skeleton-shimmer h-5 w-36 rounded-full bg-white/10" />
+            <div className="skeleton-shimmer mx-auto h-[62px] w-[230px] rounded-[20px] bg-white/10" />
+            <div className="skeleton-shimmer mx-auto h-4 w-48 rounded-full bg-white/10" />
+            <div className="skeleton-shimmer mx-auto h-5 w-36 rounded-full bg-white/10" />
           </div>
         </div>
 
-        <div className="flex gap-2.5 overflow-x-auto pb-1 no-scrollbar">
+        <div className="no-scrollbar flex gap-2.5 overflow-x-auto pb-1">
           {Array.from({ length: 6 }).map((_, index) => (
             <div
               key={index}
               className="min-w-[82px] flex-1 rounded-[18px] border border-white/8 bg-white/8 px-3 py-3"
             >
-              <div className="mx-auto mb-3 skeleton-shimmer h-10 w-10 rounded-full bg-white/10" />
-              <div className="mx-auto mb-2 skeleton-shimmer h-3 w-12 rounded-full bg-white/10" />
-              <div className="mx-auto skeleton-shimmer h-4 w-14 rounded-full bg-white/10" />
+              <div className="skeleton-shimmer mx-auto mb-3 h-10 w-10 rounded-full bg-white/10" />
+              <div className="skeleton-shimmer mx-auto mb-2 h-3 w-12 rounded-full bg-white/10" />
+              <div className="skeleton-shimmer mx-auto h-4 w-14 rounded-full bg-white/10" />
             </div>
           ))}
         </div>
@@ -97,7 +97,7 @@ function PrayerTimeWidgetError({ location }: { location: string }) {
       <div className="space-y-4">
         <div className="flex items-start justify-between gap-3">
           <div className="space-y-1">
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/8 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-white/78 backdrop-blur-md">
+            <div className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/8 px-3 py-1 text-[11px] font-semibold tracking-[0.16em] text-white/78 uppercase backdrop-blur-md">
               <MapPin className="h-3.5 w-3.5" />
               Makkah Time
             </div>
@@ -144,19 +144,13 @@ export function PrayerTimeWidget() {
       <div className="space-y-4">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0 space-y-1.5">
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/8 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-white/78 backdrop-blur-md">
+            <div className="inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/8 px-3 py-1 text-[11px] font-semibold tracking-[0.16em] text-white/78 uppercase backdrop-blur-md">
               <MapPin className="h-3.5 w-3.5" />
-              Waktu Makkah
+              Waktu {location}
             </div>
-            <p className="truncate text-base font-semibold tracking-[-0.02em] text-white">
-              {location}
-            </p>
           </div>
 
           <div className="rounded-[20px] border border-white/10 bg-[linear-gradient(180deg,rgba(255,255,255,0.08),rgba(255,255,255,0.04))] px-3.5 py-2 text-right shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] backdrop-blur-md">
-            <p className="text-[9px] font-semibold uppercase tracking-[0.18em] text-[#ffe29d]">
-              Live
-            </p>
             {hijriDateLabel && (
               <span className="prayer-widget__hijri block text-[14px] font-semibold tracking-[-0.01em] text-[#f6cd69] sm:text-[15px]">
                 {hijriDateLabel}
@@ -167,14 +161,9 @@ export function PrayerTimeWidget() {
         </div>
 
         <div
-          className="rounded-[24px] border border-white/12 bg-[linear-gradient(180deg,rgba(8,28,35,0.52),rgba(7,23,29,0.76))] px-4 py-4 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] backdrop-blur-md sm:px-5 sm:py-5"
+          className="rounded-[24px] border border-white/8 bg-white/8 px-4 py-4 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] sm:px-5 sm:py-5"
           aria-live="polite"
         >
-          <div className="mx-auto mb-2 inline-flex items-center gap-2 rounded-full bg-white/8 px-3 py-1 text-[11px] font-medium text-white/74">
-            <Sparkles className="h-3.5 w-3.5 text-[#f4c75d]" />
-            Zona waktu Asia/Riyadh
-          </div>
-
           <p className="text-[34px] font-black tracking-[-0.05em] text-white [font-variant-numeric:tabular-nums] sm:text-[46px]">
             {currentTimeMakkah}
           </p>
@@ -187,13 +176,13 @@ export function PrayerTimeWidget() {
               </p>
             </div>
           ) : (
-            <p className="mt-2 text-[13px] italic text-white/68">
+            <p className="mt-2 text-[13px] text-white/68 italic">
               Alhamdulillah, semua sholat hari ini selesai
             </p>
           )}
         </div>
 
-        <div className="flex gap-2.5 overflow-x-auto pb-1 no-scrollbar">
+        <div className="no-scrollbar flex gap-2.5 overflow-x-auto pb-1">
           {todaySlots.map((slot) => {
             const Icon = prayerIcons[slot.name]
 
@@ -220,7 +209,7 @@ export function PrayerTimeWidget() {
                 </div>
                 <p
                   className={cn(
-                    'text-[11px] font-semibold uppercase tracking-[0.12em] text-white/72',
+                    'text-[11px] font-semibold tracking-[0.12em] text-white/72 uppercase',
                     slot.isCurrent && 'text-[#ffe4a3]'
                   )}
                 >
@@ -228,18 +217,18 @@ export function PrayerTimeWidget() {
                 </p>
                 <p
                   className={cn(
-                    'mt-1 text-[15px] font-bold [font-variant-numeric:tabular-nums] text-white',
+                    'mt-1 text-[15px] font-bold text-white [font-variant-numeric:tabular-nums]',
                     slot.isCurrent && 'text-[#ffd56a]'
                   )}
                 >
                   {slot.time}
                 </p>
                 {slot.isCurrent ? (
-                  <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#ffe4a3]">
+                  <p className="mt-1 text-[10px] font-semibold tracking-[0.14em] text-[#ffe4a3] uppercase">
                     Sekarang
                   </p>
                 ) : currentPrayer?.name === slot.name ? (
-                  <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-transparent">
+                  <p className="mt-1 text-[10px] font-semibold tracking-[0.14em] text-transparent uppercase">
                     Sekarang
                   </p>
                 ) : null}
