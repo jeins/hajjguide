@@ -29,7 +29,10 @@ function shortDayLabel(name: string): string {
     return 'Tasy3'
   }
 
-  return name.replace(/^Hari\s+/i, '').replace(/\(.*?\)/g, '').trim()
+  return name
+    .replace(/^Hari\s+/i, '')
+    .replace(/\(.*?\)/g, '')
+    .trim()
 }
 
 interface DaySelectorProps {
@@ -54,7 +57,7 @@ export function DaySelector({ days, activeIndex, onSelect }: DaySelectorProps) {
   }, [activeIndex])
 
   return (
-    <div className="no-scrollbar sticky top-[calc(var(--top-bar-height)+var(--safe-area-top))] z-10 -mx-4 flex justify-center gap-2 overflow-x-auto border-b border-[var(--color-border)] bg-[var(--color-bg)] px-4 py-2.5">
+    <div className="no-scrollbar top-[calc(var(--top-bar-height)+var(--safe-area-top))] z-10 -mx-4 flex justify-center gap-2 overflow-x-auto border-b border-[var(--color-border)] bg-[var(--color-bg)] px-4 py-2.5">
       {days.map((day, index) => {
         const isActive = index === activeIndex
 

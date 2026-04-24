@@ -24,7 +24,7 @@ export function DayHeader({ day }: DayHeaderProps) {
   const arabicName = ARABIC_DAY_NAMES[day.name] ?? day.arabicName ?? ''
 
   return (
-    <section className="day-header mt-15 rounded-[20px] border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-[14px] shadow-[var(--shadow-card)]">
+    <section className="day-header rounded-[20px] border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-[14px] shadow-[var(--shadow-card)]">
       <div className="mb-1 flex items-baseline justify-between gap-2">
         <div className="flex min-w-0 items-center gap-2">
           <span className="inline-flex flex-shrink-0 rounded-full bg-[var(--color-primary-light)] px-2 py-0.5 text-xs font-medium text-[var(--color-primary)]">
