@@ -42,6 +42,7 @@ export interface HijriMonthEntry {
   secondMonth: string
   secondMonthYear: number
   secondMonthStartDate: number
+  secondaryMonthChangedate: number
   numberOfDays: number
 }
 

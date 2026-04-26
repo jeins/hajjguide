@@ -96,18 +96,19 @@ function getHijriDate(date: Date, hijriData: HijriahData): string {
   if (!entry) return ''
 
   const day = date.getDate()
+  const secondMonthChangeDate = entry.secondaryMonthChangedate || entry.secondMonthStartDate
   let hijriDay: number
   let hijriMonth: string
   let hijriYear: number
 
-  if (day >= entry.secondMonthStartDate) {
+  if (day >= secondMonthChangeDate) {
     hijriMonth = entry.secondMonth
     hijriYear = entry.secondMonthYear
-    hijriDay = day - entry.secondMonthStartDate + 1
+    hijriDay = day - secondMonthChangeDate + 1
   } else {
     hijriMonth = entry.firstMonth
     hijriYear = entry.firstMonthYear
-    hijriDay = 30 - (entry.secondMonthStartDate - day)
+    hijriDay = entry.secondMonthStartDate + day - 1
   }
 
   return `${hijriDay} ${hijriMonth} ${hijriYear} H`

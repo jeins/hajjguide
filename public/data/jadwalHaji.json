@@ -14,7 +14,7 @@
         "title": "Menuju Mina",
         "time": "Sebelum Dzuhur",
         "place": "Mina",
-        "details": "Pergi ke Mina dan masuk tenda. Shalat Dzuhur, Ashar, Maghrib, dan Isya (diqashar)."
+        "details": "Pergi ke Mina dan masuk tenda. Shalat Dzuhur, Ashar, Maghrib, dan Isya (diqashar tanpa di jamak)."
       },
       {
         "title": "Bermalam di Mina",
@@ -33,19 +33,19 @@
         "title": "Berangkat ke Arafah",
         "time": "Setelah Subuh",
         "place": "Arafah",
-        "details": "Pergi ke Padang Arafah, tempat wukuf. Shalat Dzuhur dan Ashar (diqashar) di Arafah."
+        "details": "Pergi ke Padang Arafah, tempat wukuf. Shalat Dzuhur dan Ashar (jamak qashar) di Arafah. Jika sampai di Arafah sebelum Dzuhur gunakan waktu untuk istirahat."
       },
       {
         "title": "Wukuf di Arafah",
         "time": "Dzuhur hingga Maghrib",
         "place": "Arafah",
-        "details": "Ibadah terpenting dalam Haji. Habiskan seluruh sore dengan doa, dzikir, dan permohonan. Jamak Dzuhur dan Ashar. Nabi ﷺ bersabda: 'Haji adalah Arafah.'"
+        "details": "Ibadah terpenting dalam Haji. Habiskan seluruh sore dengan doa, dzikir, dan permohonan. Berdoa di Arafah agar bisa lama jadikan doa sarana kita curhat dengan Allah SWT."
       },
       {
         "title": "Malam di Muzdalifah",
         "time": "Setelah Maghrib",
         "place": "Muzdalifah",
-        "details": "Setelah Maghrib, pergi ke Muzdalifah. Shalat Maghrib dan Isya (diqashar) di Muzdalifah. Bermalam di sana. Mengumpulkan krikil untuk lempar Jumrah 49 / 70 butir."
+        "details": "Setelah Maghrib, pergi ke Muzdalifah. Shalat Maghrib dan Isya (diqashar takhir) di Muzdalifah. Bermalam di sana / beristirahat, tidak ada ibadah khusus. Mengumpulkan krikil untuk lempar Jumrah 49 / 70 butir."
       }
     ]
   },
@@ -89,7 +89,7 @@
         "title": "Lempar Jumrah",
         "time": "Setelah Dzuhur",
         "place": "Jamarat, Mina",
-        "details": "Lempar Sughra (7), lalu Wusta (7), lalu Kubra (7) — berurutan. Total: 21 kerikil."
+        "details": "Lempar Sughra (7) -> berdoa -> Wusta (7) -> berdoa -> Kubra (7) — berurutan. Total: 21 kerikil."
       },
       {
         "title": "Berdiam di Mina",
@@ -108,7 +108,7 @@
         "title": "Lempar Jumrah",
         "time": "Setelah Dzuhur",
         "place": "Jamarat, Mina",
-        "details": "Lempar Sughra (7), lalu Wusta (7), lalu Kubra (7) — berurutan. Total: 21 kerikil. Jika pergi hari ini, tinggalkan Mina sebelum Maghrib."
+        "details": "Lempar Sughra (7) -> berdoa -> Wusta (7) -> berdoa -> Kubra (7) — berurutan. Total: 21 kerikil. Jika pergi hari ini, tinggalkan Mina sebelum Maghrib."
       },
       {
         "title": "Pilihan: Tinggal atau Pergi",
@@ -127,7 +127,7 @@
         "title": "Lempar Jumrah",
         "time": "Setelah Dzuhur",
         "place": "Jamarat, Mina",
-        "details": "Lempar Sughra (7), lalu Wusta (7), lalu Kubra (7) — berurutan. Total: 21 kerikil"
+        "details": "Lempar Sughra (7) -> berdoa -> Wusta (7) -> berdoa -> Kubra (7) — berurutan. Total: 21 kerikil"
       },
       {
         "title": "Tawaf Wada (Perpisahan)",
