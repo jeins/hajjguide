@@ -2,18 +2,23 @@ import { BookMarked, MapPinned, RefreshCw, Scroll, ScrollText } from 'lucide-rea
 import { useNavigate } from 'react-router-dom'
 
 import { Button, Card } from '@/components/ui'
+import { AmalanSummaryCard } from '@/features/amalan/components/AmalanSummaryCard'
 import { ChatBanner } from '@/features/home/components/ChatBanner'
 import { JadwalHajiBanner } from '@/features/home/components/JadwalHajiBanner'
 import { PrayerTimeWidget } from '@/features/home/components/PrayerTimeWidget'
 import type { PrayerScheduleData } from '@/features/home/types/prayerTime.types'
 import { useAppDataPrefetch } from '@/hooks/useAppDataPrefetch'
 import { useJsonCache } from '@/hooks/useJsonCache'
+import { cn } from '@/utils/cn'
 
 interface QuickAction {
   label: string
   description: string
   route: string
   icon: typeof BookMarked
+  badge?: string
+  className?: string
+  accentClassName?: string
 }
 
 const quickActions: QuickAction[] = [
@@ -22,26 +27,89 @@ const quickActions: QuickAction[] = [
     description: 'Kumpulan doa inti dan dzikir harian dalam satu alur.',
     route: '/doa',
     icon: BookMarked,
+    badge: 'Harian',
+    className: 'md:col-span-1 md:row-span-1',
+    accentClassName: 'from-[#eef7f7] via-white to-[#f6fbfb]',
   },
   {
     label: 'Panduan',
     description: 'Panduan umrah, larangan ihram, dan checklist barang.',
     route: '/panduan',
     icon: Scroll,
+    badge: 'Ringkas',
+    className: 'md:col-span-1 md:row-span-1',
+    accentClassName: 'from-[#fff8ea] via-white to-[#fffdfa]',
   },
   {
     label: 'Ziyarah',
     description: 'Lokasi penting untuk dikunjungi.',
     route: '/ziyarah',
     icon: MapPinned,
+    badge: 'Lokasi',
+    className: 'md:col-span-2 md:row-span-1',
+    accentClassName: 'from-[#edf7f4] via-white to-[#fbfefd]',
   },
   {
     label: 'Media',
     description: 'Video dan buku panduan untuk persiapan ibadah.',
     route: '/media',
     icon: ScrollText,
+    badge: 'Belajar',
+    className: 'md:col-span-1 md:row-span-1',
+    accentClassName: 'from-[#f3f4fb] via-white to-[#fcfcff]',
   },
 ]
+
+function FeatureMosaicCard({
+  item,
+  onOpen,
+}: {
+  item: QuickAction
+  onOpen: (route: string) => void
+}) {
+  const Icon = item.icon
+
+  return (
+    <button
+      type="button"
+      onClick={() => onOpen(item.route)}
+      className={cn(
+        'group relative flex h-full min-h-[152px] w-full overflow-hidden rounded-[26px] border border-[var(--color-border)] bg-[var(--color-surface)] p-4 text-left shadow-[var(--shadow-card)] transition-all duration-200 active:scale-[0.98]',
+        item.className
+      )}
+    >
+      <div
+        className={cn(
+          'absolute inset-0 bg-[linear-gradient(145deg,var(--tw-gradient-from),var(--tw-gradient-via),var(--tw-gradient-to))]',
+          item.accentClassName
+        )}
+      />
+      <div className="absolute right-0 bottom-0 h-24 w-24 rounded-full bg-white/80 blur-2xl transition-transform duration-300 group-hover:scale-110" />
+
+      <div className="relative flex h-full flex-col">
+        <div className="flex items-start justify-between gap-3">
+          <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--color-primary-light)] text-[var(--color-primary)]">
+            <Icon className="h-5 w-5" />
+          </div>
+          {item.badge ? (
+            <span className="rounded-full bg-white/85 px-2 py-0.5 text-[9px] font-semibold text-[var(--color-text-muted)] shadow-[0_1px_0_rgba(255,255,255,0.65)] sm:text-[10px]">
+              {item.badge}
+            </span>
+          ) : null}
+        </div>
+
+        <div className="mt-auto pr-2">
+          <h3 className="text-[15px] leading-[1.2] font-semibold tracking-[-0.02em] text-[var(--color-text)] sm:text-[17px]">
+            {item.label}
+          </h3>
+          <p className="mt-2 text-[13px] leading-[1.55] text-[var(--color-text-muted)] sm:text-sm sm:leading-6">
+            {item.description}
+          </p>
+        </div>
+      </div>
+    </button>
+  )
+}
 
 export function HomePage() {
   const navigate = useNavigate()
@@ -82,29 +150,11 @@ export function HomePage() {
       <ChatBanner />
 
       <section className="space-y-3">
-        <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-          {quickActions.map((item) => {
-            const Icon = item.icon
-
-            return (
-              <Card
-                key={item.route}
-                pressable
-                onClick={() => navigate(item.route)}
-                className="min-h-32 space-y-3"
-              >
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[var(--color-primary-light)] text-[var(--color-primary)]">
-                  <Icon className="h-5 w-5" />
-                </div>
-                <div className="space-y-1.5">
-                  <h3 className="text-sm font-semibold text-[var(--color-text)]">{item.label}</h3>
-                  <p className="text-xs leading-5 text-[var(--color-text-muted)]">
-                    {item.description}
-                  </p>
-                </div>
-              </Card>
-            )
-          })}
+        <div className="grid auto-rows-[152px] grid-cols-2 gap-3 md:auto-rows-[168px] md:grid-cols-4">
+          <AmalanSummaryCard className="row-span-2 md:col-span-1 md:row-span-2" />
+          {quickActions.map((item) => (
+            <FeatureMosaicCard key={item.route} item={item} onOpen={(route) => navigate(route)} />
+          ))}
         </div>
       </section>
 

@@ -10,10 +10,10 @@ import { AppShell } from '@/components/layout'
 import { LoadingSpinner } from '@/components/ui'
 import { ProtectedAdminRoute } from '@/features/admin/components/ProtectedAdminRoute'
 import {
+  AmalanPage,
   AdminLoginPage,
   AdminPage,
   DoaPage,
-  DzikirPage,
   HomePage,
   JadwalHajiPage,
   ManasikPage,
@@ -107,10 +107,9 @@ const router = createHashRouter([
       },
       {
         path: 'dzikir',
-        element: <DzikirPage />,
+        element: <Navigate to="/doa" replace />,
         handle: {
-          title: 'Dzikir',
-          showBack: true,
+          title: 'Doa & Dzikir',
         },
       },
       {
@@ -118,6 +117,14 @@ const router = createHashRouter([
         element: <ZiyarahPage />,
         handle: {
           title: 'Ziyarah',
+        },
+      },
+      {
+        path: 'amalan',
+        element: <AmalanPage />,
+        handle: {
+          title: 'Amalan Yaumiyah',
+          showBack: false,
         },
       },
       {

@@ -1,4 +1,4 @@
-import { BookHeart, type LucideIcon, MoonStar, Scroll, ScrollText } from 'lucide-react'
+import { BookHeart, CheckSquare, type LucideIcon, MoonStar, Scroll } from 'lucide-react'
 import { NavLink, useLocation } from 'react-router-dom'
 
 import { cn } from '@/utils/cn'
@@ -35,11 +35,11 @@ const navItems: NavItem[] = [
     icon: Scroll,
   },
   {
-    label: 'Media',
-    route: '/media',
-    value: 'media',
-    matchPaths: ['/media'],
-    icon: ScrollText,
+    label: 'Amalan',
+    route: '/amalan',
+    value: 'amalan',
+    matchPaths: ['/amalan'],
+    icon: CheckSquare,
   },
 ]
 

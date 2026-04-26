@@ -167,6 +167,13 @@
         }
       },
       {
+        "doaKeluarMasjid": {
+          "doaName": "Doa Keluar Masjid",
+          "latin": "Allâhummaghfirlî dzunûbî waftaḫ lî abwâba fadl-lik(a)",
+          "ar": "اَللّٰهُمَّ اغْفِرْ لِيْ ذُنُوْبِيْ وَافْتَحْ لِيْ أَبْوَابَ فَضْلِكَ"
+        }
+      },
+      {
         "bacaanShalawatNabi": {
           "doaName": "Bacaan Shalawat Nabi",
           "latin": "Allahumma salli 'ala Muhammad wa 'ala ali Muhammad",
@@ -174,10 +181,10 @@
         }
       },
       {
-        "doaSesudahShalawat": {
-          "doaName": "Doa Sesudah Shalawat",
-          "latin": "Allahumma inna nas'aluka ridhaka wal-jannah wa na'udzu bika min sakhatik wan-nar. Rabbana atina fiddunya hasanah wa fil-akhirati hasanah wa qina 'adhab an-nar.",
-          "ar": "اللهم إنا نسألك رضاك والجنة ونعوذ بك من سخطك والنار. ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار."
+        "doaMasukPasar": {
+          "doaName": "Doa Masuk Pasar atau Mal",
+          "latin": "Bismillâh allâhumma innî as-aluka khaira hâdzihi-s-sûqi wa khaira mâ fîhâ wa a‘ûdzubika min syarrihâ wa syarri mâ fîhâ. Allâhumma innî a‘ûdzubika an ushîba fîhâ yamînan fâjiratan au shafqatan khâsiratan",
+          "ar": "بِاسْمِ اللّٰهِ، اَللّٰهُمَّ إنِّيْ أَسْأَلُكَ خَيْرَ هٰذِهِ السُّوْقِ وَخَيْرَ مَا فِيْهَا وَأَعُوْذُ بِكَ مِنْ شَرِّهَا وَشَرِّ مَا فِيْهَا، اَللّٰهُمَّ إِنِّيْ أَعُوْذُ بِكَ أنْ أُصِيْبَ فِيْهَا يَمِيْنًا فَاجِرَةً أَوْ صَفْقَةً خَاسِرَةً "
         }
       }
     ]
