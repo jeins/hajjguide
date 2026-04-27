@@ -1,6 +1,10 @@
 import { useCallback, useMemo } from 'react'
 
 import { useJsonCache } from '@/hooks/useJsonCache'
+import doaIcon from '@/assets/doa.png'
+import tasbihIcon from '@/assets/tasbih.png'
+import openHandsIcon from '@/assets/open-hands.png'
+import umrahHajiIcon from '@/assets/umrah_hajj.png'
 
 import type {
   DoaCategory,
@@ -14,10 +18,12 @@ import type {
 } from '../types/doa.types'
 
 const CATEGORY_ICONS: Record<string, string> = {
-  'umrah&Haji': '\u{1F54C}',
-  kegiatanSehariHari: '\u{1F319}',
+  'umrah&Haji': umrahHajiIcon,
+  kegiatanSehariHari: openHandsIcon,
   dzikirPagi: '\u{1F305}',
   dzikirPetang: '\u{1F307}',
+  dzikirSetelahShalat: tasbihIcon,
+  doaSetelahShalat: doaIcon,
 }
 
 const DEFAULT_SUBCATEGORY_ID = '__default__'

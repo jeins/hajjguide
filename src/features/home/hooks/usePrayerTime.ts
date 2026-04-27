@@ -23,6 +23,8 @@ const PRAYER_ORDER: Array<{ name: PrayerName; key: keyof Omit<PrayerEntry, 'day'
   { name: 'Isya', key: 'isya' },
 ]
 
+const ACTIVE_PRAYER_NAMES: PrayerName[] = ['Subuh', 'Dzuhur', 'Ashr', 'Maghrib', 'Isya']
+
 function getCurrentSourceTime() {
   return new Date()
 }
@@ -53,15 +55,20 @@ function getMakkahDateLabel(sourceNow: Date) {
   return label.charAt(0).toUpperCase() + label.slice(1)
 }
 
-function getPrayerDate(nowMakkah: Date, time: string) {
-  const [hours, minutes] = time.split(':').map(Number)
+function getPrayerDate(nowMakkah: Date, name: PrayerName, time: string) {
+  const [rawHours = 0, rawMinutes = 0] = time.split(':').map(Number)
+  let normalizedHours = rawHours
+
+  if (['Ashr', 'Maghrib', 'Isya'].includes(name) && rawHours < 12) {
+    normalizedHours += 12
+  }
 
   return new Date(
     nowMakkah.getFullYear(),
     nowMakkah.getMonth(),
     nowMakkah.getDate(),
-    hours,
-    minutes,
+    normalizedHours,
+    rawMinutes,
     0,
     0
   )
@@ -179,17 +186,36 @@ export function usePrayerTime(): PrayerTimeState {
       isPast: false,
     }))
 
-    const currentPrayerIndex = baseSlots.reduce((latestIndex, slot, index) => {
-      if (getPrayerDate(nowMakkah, slot.time).getTime() <= nowMakkah.getTime()) {
-        return index
+    const slotDates = baseSlots.map((slot) => getPrayerDate(nowMakkah, slot.name, slot.time))
+    const slotDateMap = new Map(baseSlots.map((slot, index) => [slot.name, slotDates[index] as Date]))
+    const subuhDate = slotDateMap.get('Subuh')
+    const terbitDate = slotDateMap.get('Terbit')
+    const dzuhurDate = slotDateMap.get('Dzuhur')
+    const ashrDate = slotDateMap.get('Ashr')
+    const maghribDate = slotDateMap.get('Maghrib')
+    const isyaDate = slotDateMap.get('Isya')
+
+    let currentPrayerIndex = -1
+
+    if (subuhDate && terbitDate && nowMakkah >= subuhDate && nowMakkah < terbitDate) {
+      currentPrayerIndex = baseSlots.findIndex((slot) => slot.name === 'Subuh')
+    } else if (dzuhurDate && ashrDate && nowMakkah >= dzuhurDate && nowMakkah < ashrDate) {
+      currentPrayerIndex = baseSlots.findIndex((slot) => slot.name === 'Dzuhur')
+    } else if (ashrDate && maghribDate && nowMakkah >= ashrDate && nowMakkah < maghribDate) {
+      currentPrayerIndex = baseSlots.findIndex((slot) => slot.name === 'Ashr')
+    } else if (maghribDate && isyaDate && nowMakkah >= maghribDate && nowMakkah < isyaDate) {
+      currentPrayerIndex = baseSlots.findIndex((slot) => slot.name === 'Maghrib')
+    } else if (isyaDate && nowMakkah >= isyaDate) {
+      currentPrayerIndex = baseSlots.findIndex((slot) => slot.name === 'Isya')
+    }
+
+    const nextPrayerIndex = baseSlots.findIndex((slot, index) => {
+      if (!ACTIVE_PRAYER_NAMES.includes(slot.name)) {
+        return false
       }
 
-      return latestIndex
-    }, -1)
-
-    const nextPrayerIndex = baseSlots.findIndex(
-      (slot) => getPrayerDate(nowMakkah, slot.time).getTime() > nowMakkah.getTime()
-    )
+      return slotDates[index]!.getTime() > nowMakkah.getTime()
+    })
 
     if (nextPrayerIndex === -1) {
       const lastPrayer = baseSlots[baseSlots.length - 1] as PrayerSlot
@@ -218,14 +244,14 @@ export function usePrayerTime(): PrayerTimeState {
     }
 
     const nextPrayer = baseSlots[nextPrayerIndex] as PrayerSlot
-    const countdown = formatCountdown(getPrayerDate(nowMakkah, nextPrayer.time), nowMakkah)
+    const countdown = formatCountdown(slotDates[nextPrayerIndex] as Date, nowMakkah)
     const currentPrayer =
       currentPrayerIndex >= 0
         ? ({
             ...baseSlots[currentPrayerIndex],
             isCurrent: true,
-            isNext: currentPrayerIndex === nextPrayerIndex,
-            isPast: true,
+            isNext: false,
+            isPast: false,
           } as PrayerSlot)
         : null
 
@@ -234,7 +260,7 @@ export function usePrayerTime(): PrayerTimeState {
         ...slot,
         isCurrent: index === currentPrayerIndex,
         isNext: index === nextPrayerIndex,
-        isPast: index < nextPrayerIndex && index !== currentPrayerIndex,
+        isPast: slotDates[index]!.getTime() <= nowMakkah.getTime() && index !== currentPrayerIndex,
       })),
       currentPrayer,
       nextPrayer: {
