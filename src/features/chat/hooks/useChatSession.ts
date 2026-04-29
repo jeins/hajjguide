@@ -7,7 +7,7 @@ const OFFLINE_MESSAGE =
   'Tidak ada koneksi internet. Fitur ini memerlukan koneksi aktif untuk menjawab pertanyaan Anda.'
 
 const WELCOME_MESSAGE =
-  "Assalamu'alaikum! Saya asisten ibadah haji Anda\n\nSilakan tanyakan seputar doa, dzikir, tata cara, atau panduan ibadah haji dan umrah berdasarkan buku resmi Kemenag RI 1447H/2026M."
+  "Assalamu'alaikum! Saya asisten ibadah haji & umrah Anda\n\nSilakan tanyakan seputar doa, dzikir, tata cara, atau panduan ibadah haji dan umrah."
 
 interface UseChatSessionReturn {
   messages: ChatMessage[]
@@ -76,10 +76,7 @@ export function useChatSession(): UseChatSessionReturn {
       return
     }
 
-    setMessages((currentMessages) => [
-      ...currentMessages,
-      createMessage('user', trimmedText),
-    ])
+    setMessages((currentMessages) => [...currentMessages, createMessage('user', trimmedText)])
     setIsLoading(true)
 
     try {

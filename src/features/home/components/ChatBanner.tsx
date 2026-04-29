@@ -36,7 +36,7 @@ export function ChatBanner() {
       )}
     >
       <div className="pointer-events-none absolute inset-y-0 left-0 w-1 bg-[var(--color-primary)]" />
-      <div className="pointer-events-none absolute -right-10 -top-12 h-28 w-28 rounded-full bg-[var(--color-primary-light)]/70" />
+      <div className="pointer-events-none absolute -top-12 -right-10 h-28 w-28 rounded-full bg-[var(--color-primary-light)]/70" />
 
       <div className="relative z-[1] flex items-center gap-3">
         <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-2xl bg-[linear-gradient(135deg,var(--color-primary)_0%,#0a8a91_100%)] text-white shadow-[0_10px_22px_rgba(1,105,111,0.2)]">
@@ -55,10 +55,10 @@ export function ChatBanner() {
             ) : null}
           </div>
           <p className="line-clamp-1 text-xs leading-5 text-[var(--color-text-muted)]">
-            Tanya seputar doa, manasik, dan ibadah haji
+            Tanya seputar ibadah haji & umrah
           </p>
           <p className="text-[11px] font-semibold text-[var(--color-primary)]">
-            {isOffline ? 'Memerlukan koneksi internet' : 'Didukung Kemenag RI 1447H'}
+            {isOffline ? 'Memerlukan koneksi internet' : ''}
           </p>
         </div>
 
