@@ -2,109 +2,419 @@
   {
     "umrah&Haji": [
       {
+        "kendaraan": [
+          {
+            "naikKendaraan": {
+              "doaName": "Naik Kendaraan",
+              "ar": "بِسْمِ اللَّهِ حَجَرَهَا وَمُرْسَاهَا، إِنَّ رَبِّي لَغَفُورٌ رَحِيمٌ",
+              "latin": "bismi allāhi ḥajarahaā wamursaāhaā, iinna rabbiy laghafuwrun raḥiymun",
+              "terjemahan": "Dengan nama Allah di waktu berangkat dan berlabuh, sesungguhnya Tuhanku benar benar Maha Pengampun dan Maha Penyayang."
+            }
+          },
+          {
+            "dalamKendaraan": {
+              "doaName": "Dalam Kendaraan",
+              "ar": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ. سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ . اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنْ الْعَمَلِ مَا تَرْضَى اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا، وَاطْوُ عَنَّا بُعْدَهُ اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الْأَهْلِ . اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعَثَاءِ السَّفَرِ، وَكَآبَةِ الْمَنْظَرِ، وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ وَالْوَلَدِ.",
+              "latin": "allāhu ākbaru, allāhu ākbaru, allāhu ākbaru. subḥaāna ālladziy sakhkhara lanaā hadzaā wamaā kunnaā lahu muqriniyna, waiinnaā iilaā rabbinaā lamunqalibuwna . allāhumma iinnaā nasāluka fiy safarinaā hadzaā ālbirra waālttaqwaā, wamin āl‘amali maā tarḍaā allāhumma hawwin ‘alaynaā safaranaā hadzaā, waāṭwu ‘annaā bu‘dahu allāhumma ānta ālṣṣaāḥibu fiy ālssafari waālkhaliyfahu fiy ālāhli . allāhumma iinniy ā‘uwdzu bika min wa‘atsaā’i ālssafari, wakaābahi ālmanẓari, wasuw’i ālmunqalabi fiy ālmaāli waālāhli waālwaladi.",
+              "terjemahan": "Allah Maha Besar, Allah Maha Besar, Allah Maha Besar. Maha Suci Allah yang telah menggerakkan untuk kami kendaraan ini padahal kami tiada kuasa menggerakkannya. Dan sesungguhnya kami pasti kepada Tuhan, kami pasti akan kembali. Ya Allah, kami memohon kepada Mu dalam perjalanan kami ini kebaikan dan taqwa serta amal perbuatan yang Kau ridhai. Ya Allah, mudahkanlah perjalanan kami ini dan dekatkan jauhnya. Ya Allah, Engkau adalah yang menyertai dalam bepergian dan pelindung terhadap keluarga yang ditinggalkan. Ya Allah, kami berlindung kepada Mu dari kesukaran dalam bepergian, penampilan yang buruk, kepulangan yang menyusahkan dan hubungan dengan harta benda, keluarga."
+            }
+          }
+        ],
         "niat&Talbiyah": [
           {
-            "bacaanNiatUmrahDiMiqat": {
-              "doaName": "Bacaan Niat Umrah di Miqat",
-              "latin": "Labbayka Allāhumma 'umratan",
-              "ar": "لَبَّيْكَ اللَّهُمَّ عُمْرَةً"
+            "niat": {
+              "doaName": "Niat",
+              "ar": "لَبَّيْكَ اللَّهُمَّ عُمْرَةً نَوَيْتُ الْعُمْرَةَ وَأَحْرَمْتُ بِهَا لِلَّهِ تَعَالَى",
+              "latin": "labbayka allāhumma ‘umrahan nawaytu āl‘umraha wāaḥramtu bihaā lillahi ta‘aālaā",
+              "terjemahan": "Aku sambut panggilan Mu ya Allah untuk berumrah. Atau: Aku niat umrah dengan berihram karena Allah ta’ala."
             }
           },
           {
-            "bacaanNiatHaji": {
-              "doaName": "Bacaan Niat Haji",
-              "latin": "Labbaik Allahumma Hajjan",
-              "ar": "لَبَّيْكَ اللَّهُمَّ حَجًّا"
-            }
-          },
-          {
-            "bacaanTalbiyah": {
+            "talbiyah": {
               "doaName": "Bacaan Talbiyah",
-              "latin": "Labbaik Allohumma labbaik, labbaika laa syariika laka labbaik, innal hamda wanni'mata laka wal mulk laa syariika lak",
-              "ar": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيْكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنَّعْمَةَ لَكَ وَالْمُلْكَ لَا شَرِيْكَ لَكَ"
+              "ar": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ لَا شَرِيكَ لَكَ",
+              "latin": "labbayka allāhumma labbayka, labbayka laā syariyka laka labbayka, iinna ālḥamda waālnni‘maha laka waālmulka laā syariyka laka",
+              "terjemahan": "Aku datang memenuhi panggilan Mu Ya Allah, aku datang memenuhi panggilan Mu, tidak ada sekutu bagi Mu, aku datang memenuhi panggilan Mu. Sesungguhnya segala puji,kemuliaan dan segenap kekuasaan adalah milik Mu, tidak ada se kutu bagi Mu."
             }
           }
-        ]
-      },
-      {
-        "keadatangan": [
+        ],
+        "kedatangan": [
           {
-            "doaMasukMasjidilHaram": {
-              "doaName": "Doa Masuk Masjidil Haram",
-              "latin": "Allohumma antas salaam wa minkas salaam fahayyinaa robbanaa bissalaam. Allohumma ftah lii abwaaba rohmatik.",
-              "ar": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ فَحَيْنَا رَبَّنَا بِالسَّلَامِ. اللَّهُمَّ افْتَحْ لِيْ أَبْوَابَ رَحْمَتِكَ."
+            "memasukiDaerahHaram": {
+              "doaName": "Memasuki Daerah Haram",
+              "ar": "اللَّهُمَّ هَذَا حَرَمُكَ وَأَمْنُكَ فَحَرِّمْ لَحْمِي وَدَمِي وَسَعْرِي وَبَشَرِي عَلَى النَّارِ وَآمِنِّي مِنْ عَذَابِكَ يَوْمَ تُبْعَثُ عِبَادَكَ وَاجْعَلْنِي مِنْ أَوْلِيَائِكَ وَأَهْلِ طَاعَتِكَ",
+              "latin": "allāhumma hadzaā ḥaramuka wāamnuka faḥarrim laḥmiy wadamiy wasa‘riy wabasyariy ‘alaā ālnnaāri waāminniy min ‘adzaābika yawma tub‘atsu ‘ibaādaka waāj‘alniy min āwliyaāiika wāahli ṭaā‘atika",
+              "terjemahan": "Ya Allah, kota ini adalah Tanah Haram Mu dan tempat aman Mu, maka hindarkanlah daging, darah, rambut, dan kulitku dari neraka. Dan selamatkanlah diriku dari siksa Mu pada hari Engkau membangkitkan kembali hamba Mu, dan jadikanlah aku termasuk orang orang yang selalu dekat dan taat kepada Mu."
             }
           },
           {
-            "doaMelihatKabah": {
-              "doaName": "Doa Melihat Kabah",
-              "latin": "Allohumma zid haadzal baita tasyriifan wa ta'zhiman wa takriiman wa mahaabatan wa zid man syarrofahu wa karromahu mimman hajjahu awi'tamarohu tasyriifan wa ta'zhiman wa takriiman wa birron",
-              "ar": "اللَّهُمَّ زِدْ هَذَا الْبَيْتِ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَمَهَابَةً وَزِدْ مَنْ شَرَّفَهُ وَكَرَّمَهُ مِمَّنْ حَجَّهُ أَوِ اعْتَمَرَهُ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَبِرًّا"
+            "masukMasjidilHaram": {
+              "doaName": "Masuk Masjidil Haram",
+              "ar": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ وَإِلَيْكَ يَعُودُ السَّلَامُ فَحَيِّنَا رَبَّنَا بِالسَّلَامِ وَأَدْخِلْنَا الْجَنَّةَ دَارَ السَّلَامِ تَبَارَكَتْ رَبَّنَا وَتَعَالَى لَيْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ . بِسْمِ اللَّهِ وَالْحَمْدُ لِلَّهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ",
+              "latin": "allāhumma ānta ālssalaāmu waminka ālssalaāmu waiilayka ya‘uwdu ālssalaāmu faḥayyinaā rabbanaā biālssalaāmi wāadkhilnaā āljannaha daāra ālssalaāmi tabaārakat rabbanaā wata‘aālaā layta yaā dzaā āljalaāli waāliikraāmi allāhumma āftaḥ liy ābwaāba raḥmatika . bismi allāhi waālḥamdu lillahi waālṣṣalaāhu waālssalaāmu ‘alaā rasuwli allāhi",
+              "terjemahan": "Ya Allah, Engkau sumber keselamatan, dari pada Mulah datangnya keselamatan, dan kepada Mu kembalinya keselamatan. Maka hidupkanlah kami, wahai Tuhan kami,dengan selamat sejahtera dan masukkanlah kami ke dalam surga negeri keselamatan. Maha banyak anugerah Mu dan MahaTinggi Engkau Wahai Tuhan yang memiliki keagungan dan kehormatan. Ya Allah, bukakanlah untukku pintu pintu rahmat Mu. (aku masuk masjid ini) dengan nama Allah disertai dengan segala puji bagi Allah serta shalawat dan salam untuk Rasulullah."
+            }
+          },
+          {
+            "melihatKabahMuazzamah": {
+              "doaName": "Melihat Ka'bah Muazzamah",
+              "ar": "اللَّهُمَّ زِدْ هَذَا الْبَيْتَ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَمَهَابَةً وَزِدْ مَنْ شَرَّفَهُ وَعَظَّمَهُ وَكَرَّمَهُ مِنْ حَجَّةٍ أَوْعُمْرَةٍ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِمًا وَبَرًّا",
+              "latin": "allāhumma zid hadzaā ālbayta tasyriyfanā wata‘ẓiymanā watakriymanā wamahaābahan wazid man syarrafahu wa‘aẓẓamahu wakarramahu min ḥajjahin āw‘umrahin tasyriyfanā wata‘ẓiymanā watakrimanā wabarranā",
+              "terjemahan": "Ya Allah, tambahkanlah kemuliaan, ke agung an, kehormatan dan wibawa pada Bait (Ka’bah) ini. Dan tambahkan pula pada orang orang yang memuliakan, Meng agungkan dan menghormatinya di antara mereka yang berhaji atau yang berumrah dengan kemuliaan, ke agungan, kehormatan,dan kebaikan."
             }
           }
-        ]
-      },
-      {
+        ],
         "tawaf": [
           {
-            "doaHendakMemulaiThowaf": {
-              "doaName": "Doa Hendak Memulai Thowaf",
-              "latin": "Bismillaahi Allohu Akbar, Allahumma iimanan bika wa tashdiqan bikitaabika wa wafaa-an bi'ahdika wa-ittibaa-an lisunnati nabiyyika Muhammadin shallallahu 'alaihi wasallam",
-              "ar": "بِسْمِ ٱللَّٰهِ ٱللَّٰهُ أَكْبَرُ، ٱللَّهُمَّ إِيْمَانًا بِكَ وَتَصْدِيقًا بِكِتَابِكَ وَوَفَاءً بِعَهْدِكَ وَاتِّبَاعًا لِسُنَّةِ نَبِيِّكَ مُحَمَّدٍ صَلَّى ٱللَّٰهُ عَلَيْهِ وَسَلَّمَ"
+            "mulaiTawaf": {
+              "doaName": "Mulai Tawaf",
+              "ar": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+              "latin": "bismi allāhi ālrraḥmaāni ālrraḥiymi",
+              "terjemahan": "Dengan menyebut nama Allah SWT. Allah Maha Besar"
             }
           },
           {
-            "dzikirThawaf": {
-              "doaName": "Dzikir Thawaf",
-              "latin": "Subhaanalloohi walhamdu lillaahi wa laa ilaaha illalloohu walloohu akbar wa laa haula wa laa quwwata illaa billaahi",
-              "ar": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ"
+            "diantaraHajarAswadDanMaqamIbrahim": {
+              "doaName": "Doa di antara Hajar Aswad dan Maqam Ibrahim",
+              "ar": "اللَّهُمَّ إِيمَانًا بِكَ وَتَصْدِيقًا بِكِتَابِكَ وَوَفَاءً بِعَهْدِكَ وَاتِّبَاعًا لِسُنَّةِ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+              "latin": "allāhumma iiymaānanā bika wataṣdiyqanā bikitaābika wawafaā’an bi‘ahdika waāttibaā‘anā lisunnahi nabiyyika muḥammadin ṣallaā allāhu ‘alayhi wasallama",
+              "terjemahan": "Ya Allah, dengan beriman kepada Mu, membenarkan Kitab Mu (Al Qur’an), setia kepada janji Mu dan dengan mengikuti Sunnah Nabi Mu (aku berthawaf disekeliling Ka’bah ini)."
             }
           },
           {
-            "dzikirDariRukunYamaniHinggaRukunHajarAswad": {
-              "doaName": "Dzikir Dari Rukun Yamani Hingga Rukun Hajar Aswad",
-              "latin": "Bismillāhi Allāhu Akbar, rabbana ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāba n-nār. Wa adkhilnā al-jannata maʿa al-abrār yā ʿazīzu yā ghaffāru yā rabbal-ʿālamīn.",
-              "ar": "بِسْمِ اللَّهِ اللَّهُ أَكْبَرُ، رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ. وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ يَا عَزِيزُ يَا غَفَّارُ يَا رَبَّ الْعَالَمِينَ."
+            "sejajarMultazam": {
+              "doaName": "Doa Sejajar Multazam",
+              "ar": "اللَّهُمَّ لَكَ الْحَمْدُ حَمْدًا يُوَافِي نِعَمَكَ وَيُكَافِي مَزِيدَ كَرِيمِكَ أَحْمَدُكَ جَمِيعَ خَامِدِكَ مَا عِلْمْتُ مِنْهَا وَمَا لَمْ أَعْلَمْ وَعَلَى جَمِيعِ نِعَمِكَ مَا عَلِمْتُ مِنْهَا وَمَا لَمْ أَعْلَمْ",
+              "latin": "allāhumma laka ālḥamdu ḥamdanā yuwaāfiy ni‘amaka wayukaāfiy maziyda kariymika āḥmaduka jamiy‘a khaāmidika maā ‘ilmtu minhaā wamaā lam ā‘lam wa‘alaā jamiy‘i ni‘amika maā ‘alimtu minhaā wamaā lam ā‘lam",
+              "terjemahan": ""
             }
           },
           {
-            "doaKetikaMeminumAirZam-zam": {
-              "doaName": "Doa Ketika Meminum Air Zam-zam",
-              "latin": "Allohumma innii as aluka 'ilman naafi'an wa rizqon waasi'an wa syifaa-an min kulli daa-in wa saqomin birohmatika yaa arhamar roohimiin",
-              "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَشِفَاءً مِنْ كُلِّ دَاءٍ وَسَقَمٍ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ"
+            "shalawatDiMaqamIbrahim": {
+              "doaName": "Shalawat di Maqam Ibrahim",
+              "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+              "latin": "allāhumma ṣalli ‘alaā muḥammadin wa‘alaā āli muḥammadin kamaā ṣallayta ‘alaā iibraāhiyma wa‘alaā āli iibraāhiyma iinnaka ḥamiydun majiydun allāhumma baārik ‘alaā muḥammadin wa‘alaā āli muḥammadin kamaā baārakta ‘alaā iibraāhiyma wa‘alaā āli iibraāhiyma iinnaka ḥamiydun majiydun",
+              "terjemahan": ""
+            }
+          },
+          {
+            "doaAntaraRukunIraqiDanRukunSyami": {
+              "doaName": "Doa antara Rukun Iraqi dan Rukun Syami",
+              "ar": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ لَا أَكْبَرَ. وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
+              "latin": "subḥaāna allāhi waālḥamdu lillahi walaā iilaha iillaā allāhu laā ākbara. walaā ḥawla walaā quwwaha iillaā biallāhi āl‘aliyyi āl‘aẓiymi",
+              "terjemahan": "Maha suci Allah, segala bentuk pujian hanya pantas disanjungkan kepada Nya, sebab tiada Tuhan selain Allah, Dzat Yang Maha Besar. Tidak ada daya dan kekuatan kecuali berasal dari sisi Nya yang Maha Mulia lagi Maha Agung."
+            }
+          },
+          {
+            "doaAntaraRukunSyamiDanRukunYamani": {
+              "doaName": "Doa antara Rukun Syami dan Rukun Yamani",
+              "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ حَيٌّ لَا يَمُوتُ، بِيَدِهِ الْخَيْرُ ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ اللَّهُمَّ مُنْزِلَ الْكِتَابِ سَرِيعَ الْحِسَابِ اهْزِمِ الْأَحْزَابَ اللَّهُمَّ اهْزِمْهُمْ وَانْصُرْنَا عَلَيْهِمْ وَزَلْزِلْهُمْ اللَّهُمَّ يَا مُحِبَّ الْمُضْطَرِّينَ وَيَا صَرِيخَ الْمَكْرُوبِينَ اكْشِفْ عَنَّا هَمَّنَا وَغَمَّنَا وَكُرْبَتَنَا فَإِنَّكَ تَرَى مَا نَزَلَ بِنَا وَبِالْمُؤْمِنِينَ جَمِيعًا اللَّهُمَّ اسْتُرْ عَوْرَاتِنَا بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ",
+              "latin": "laā iilaha iillaā allāhu waḥdahu laā syariyka lahu, lahu ālmulku walahu ālḥamdu yuḥyiy wayumiytu wahuwa ḥayyun laā yamuwtu, biyadihi ālkhayru , wahuwa ‘alaā kulli syay’in qadiyrun allāhumma munzila ālkitaābi sariy‘a ālḥisaābi āhzimi ālāḥzaāba allāhumma āhzimhum waānṣurnaā ‘alayhim wazalzilhum allāhumma yaā muḥibba ālmuḍṭarriyna wayaā ṣariykha ālmakruwbiyna āksyif ‘annaā hammanaā waghammanaā wakurbatanaā faiinnaka taraā maā nazala binaā wabiālmuuminiyna jamiy‘anā allāhumma āstur ‘awraātinaā biraḥmatika yaā ārḥama ālrraāḥimiyna",
+              "terjemahan": "Tidak ada Tuhan (yang berhak disembah) selain Allah semata, tiada sekutu bagi Nya. Bagi Nya kerajaan, bagi Nya segala pujian. Dia lah Yang Menghidupkan dan Yang Mematikan. Dia lah Yang Hidup, tidak akan mati. Di tangan Nya kebaikan. Dia lah Yang Maha Kuasa atas segala sesuatu. Ya Allah, yang menurunkan Kitab, yang cepat perhitungannya, hancurkanlah pasukan bersekutu. Ya Allah, hancurkanlah mereka dan tolonglah kami atas mereka, dan porak–porandakanlah mereka. Ya Allah yang Maha mengabulkan doanya orang yang dalam kesulitan dan wahai penghibur orang yang tertimpa kesusahan, angkatlah dari kami kesusahan kami dan kegundahan kami dan derita kami. Sesungguhnya Engkau melihat apa apa yang Engkau turunkan kepada kami dan kepada seluruh mukmin. Ya Allah tutuplah aurat aurat kami dengan rahmat Engkau wahai arhama rahimin"
+            }
+          },
+          {
+            "doaAntaraRukunYamaniDanHajarAswad": {
+              "doaName": "Doa antara Rukun Yamani dan Hajar Aswad",
+              "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ , وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَبْرَارِ , يَا عَزِيزُ يَا غَفَّارُ يَا رَبَّ الْعَالَمِينَ",
+              "latin": "rabbanaā ātinaā fiy ālddunyaā ḥasanahan wafiy ālākhirahi ḥasanahan waqinaā ‘adzaāba ālnnaāri , wāadkhilnaā āljannaha ma‘a ālābraāri , yaā ‘aziyzu yaā ghaffaāru yaā rabba āl‘aālamiyna",
+              "terjemahan": "Wahai Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat dan hindarkanlah kami dari siksa neraka. Dan masukkanlah kami ke dalam surga bersama orang orang yang berbuat baik,wahai Tuhan Yang Maha Perkasa, Maha Pengampun dan Tuhan yang menguasai seluruh alam."
+            }
+          },
+          {
+            "doaThawafPutaran1": {
+              "doaName": "Doa Thawaf Putaran 1",
+              "ar": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ أَكْبَرُ. وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ. وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. اللَّهُمَّ إِيْمَانًا بِكَ وَتَصَدِّيقًا بِكِتَابِكَ وَوَفَاءً بِعَهْدِكَ وَاتِّبَاعًا لِسُنَّةِ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَى وَالْعَافِيَةَ الدَّائِمَةَ فِي الدِّينِ وَالدُّنْيَا وَالْآخِرَةِ وَالْفَوْزَ بِالْجَنَّةِ وَالنَّجَاةِ مِنَ النَّارِ",
+              "latin": "subḥaāna allāhi waālḥamdu lillahi walaā iilaha iillaā allāhu ākbaru. walaā ḥawla walaā quwwaha iillaā biallāhi āl‘aliyyi āl‘aẓiymi. waālṣṣalaāhu waālssalaāmu ‘alaā rasuwli allāhi ṣallaā allāhu ‘alayhi wasallama. allāhumma iiymaānanā bika wataṣaddiyqanā bikitaābika wawafaā’an bi‘ahdika waāttibaā‘anā lisunnahi nabiyyika muḥammadin ṣallaā allāhu ‘alayhi wasallama. allāhumma iinniy āsāluka āl‘afwaā waāl‘aāfiyaha ālddaāiimaha fiy ālddiyni waālddunyaā waālākhirahi waālfawza biāljannahi waālnnajaāhi mina ālnnaāri",
+              "terjemahan": "Maha suci Allah, segala bentuk pujian hanya pantas disanjungkan kepada Nya, sebab tiada Tuhan selain Allah, Dzat Yang Maha Besar. Tidak ada daya dan kekuatan kecuali berasal dari sisi Nya yang Maha Mulia lagi Maha Agung. Shalawat serta salam semoga senantiasa tertuju kepada Rasulullah, sebagaimana Allah selalu mencurahkan shalawat dan salam kepada beliau. Ya Allah, aku melakukan tawaf ini hanya karena beriman kepada Mu, membenarkan kitab Mu, dan memenuhi janjiku pada Mu, serta mengikuti sunnah Nabi Mu Muhammad Saw. Ya Allah, sesungguhnya aku memohon ampunan kepada Mu, kesehatan, dan perlindungan yang kekal dalam menjalankan aturan agama, baik urusan dunia maupun akhiratku, juga untuk beroleh kenikmatan surga dan terhindar dari azab neraka."
+            }
+          },
+          {
+            "doaThawafPutaran2": {
+              "doaName": "Doa Thawaf Putaran 2",
+              "ar": "اللَّهُمَّ إِنَّ هَذَا الْبَيْتَ بَيْتُكَ وَالْحَرَامُ حَرَامُكَ وَالْأَمْنُ أَمْنُكَ وَالْعَبْدُ عَبْدُكَ وَأَنَا عَبْدُكَ وَابْنُ عَبْدِكَ وَهَذَا مَقَامُ عَائِدِكَ بِكَ مِنْ النَّارِ فَحَرِّمْ لُحُومَنَا وَبَشَرَنَا عَلَى النَّارِ اللَّهُمَّ حَبِّبْ إِلَيْنَا الْإِيمَانَ وَزَيِّنْهُ فِي قُلُوبِنَا وَكْرِهْ إِلَيْنَا الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ وَاجْعَلْنَا مِنَ الرَّاشِدِينَ اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ اللَّهُمَّ ارْزُقْنَا الْجَنَّةَ بِغَيْرِ حِسَابٍ",
+              "latin": "allāhumma iinna hadzaā ālbayta baytuka waālḥaraāmu ḥaraāmuka waālāmnu āmnuka waāl‘abdu ‘abduka wāanaā ‘abduka waābnu ‘abdika wahadzaā maqaāmu ‘aāiidika bika min ālnnaāri faḥarrim luḥuwmanaā wabasyaranaā ‘alaā ālnnaāri allāhumma ḥabbib iilaynaā āliiymaāna wazayyinhu fiy quluwbinaā wakrih iilaynaā ālkufra waālfusuwqa waāl‘iṣyaāna waāj‘alnaā mina ālrraāsyidiyna allāhumma qiniy ‘adzaābaka yawma tab‘atsu ‘ibaādaka allāhumma ārzuqnaā āljannaha bighayri ḥisaābin",
+              "terjemahan": "Ya Allah, sesungguhnya ya Ka’bah ini adalah rumah Mu, tanah yang mulia di sekitarnya adalah tanah Mu, negeri yang aman ini adalah negeri Mu, hamba ini adalah hamba Mu, anak dari hamba Mu, dan tempat ini adalah tempat para hamba berlindung kepada Mu dari siksa api neraka. Haramkanlah daging dan kulit kami dari jilatan api neraka. Ya Allah, cintakanlah kami kepada iman dan biarkanlah keimanan itu menghiasi hati kami. Tanamkanlah kebencian terhadap perbuatan kufur, fasik, dan durhaka kepada Mu, dan masukkanlah kami ke dalam golongan hamba Mu yang mendapat petunjuk. Ya Allah, lindungilah aku dari azab Mu pada hari Engkau kelak membangkitkan hamba hamba Mu. Ya Allah, anugerahkanlah surga kepadaku tanpa melalui perhitungan."
+            }
+          },
+          {
+            "doaThawafPutaran3": {
+              "doaName": "Doa Thawaf Putaran 3",
+              "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الشَّكِّ وَالشِّرْكِ وَالنِّفَاقِ وَسُوءِ الْأَخْلَاقِ وَسُوءِ الْمَنْظَرِ وَالْمُنْقَلِبِ فِي الْمَالِ وَالْأَهْلِ وَالْوَلَدِ اللَّهُمَّ إِنِّي أَسْأَلُكَ رِضَاكَ وَالْجَنَّةَ وَأَعُوذُ بِكَ مِنْ سَخَطِكَ وَالنَّارِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ فِتْنَةِ الْقَبْرِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْحَيَا وَالْمَوْتِ",
+              "latin": "allāhumma iinniy ā‘uwdzu bika mina ālsysyakki waālsysyirki waālnnifaāqi wasuw’i ālākhlaāqi wasuw’i ālmanẓari waālmunqalibi fiy ālmaāli waālāhli waālwaladi allāhumma iinniy āsāluka riḍaāka waāljannaha wāa‘uwdzu bika min sakhaṭika waālnnaāri allāhumma iinniy ā‘uwdzu bika min fitnahi ālqabri wāa‘uwdzu bika min fitnahi ālḥayaā waālmawti",
+              "terjemahan": "Ya Allah, aku berlindung kepada Mu dari keraguan syirik, bantah bantahan, kemunafikan, akhlak yang buruk, dan penampilan serta kondisi kembali yang buruk, dalam hubungannya dengan harta benda, keluarga, dan anak anak. Ya Allah, sesungguhnya aku memohon kepada Mu keridhaan Mu dan surga. Aku juga berlindung kepada Mu dari murka Mu dan siksa api neraka. Ya Allah, aku berlidung kepada Mu dari fitnah kehidupan dan derita kematian."
+            }
+          },
+          {
+            "doaThawafPutaran4": {
+              "doaName": "Doa Thawaf Putaran 4",
+              "ar": "اللَّهُمَّ اجْعَلْنِي حَجًّا مَبْرُورًا وَسَعْيًا مَشْكُورًا وَذُنْبًا مَغْفُورًا وَعَمَلًا صَالِحًا مَقْبُولًا وَتِجَارَةً لَنْ تَبُورَا. يَا عَالِمَ مَا فِي الصُّدُورِ أَخْرِجْنِي مِنَ الظُّلُمَاتِ إِلَى النُّورِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ وَعَزَائِمِ مَغْفِرَتِكَ وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ وَالْفَوْزَ بِالْجَنَّةِ مِنْ النَّارِ رَبِّي قَنِّعْنِي بِمَا رَزَقْنِي وَبَارِكْ لِي فِيمَا أَعْطَيْتِنِي وَأَحْلِفْ عَلَيْنَا كُلَّ غَيَّةٍ مِنْكَ بِخَيْرٍ",
+              "latin": "allāhumma āj‘alniy ḥajjanā mabruwranā wasa‘yanā masykuwranā wadzunbanā maghfuwranā wa‘amalanā ṣaāliḥanā maqbuwlanā watijaārahan lan tabuwraā. yaā ‘aālima maā fiy ālṣṣuduwri ākhrijniy mina ālẓẓulumaāti iilaā ālnnuwri, allāhumma iinniy āsāluka muwjibaāti raḥmatika wa‘azaāiimi maghfiratika waālssalaāmaha min kulli iitsmin waālghaniymaha min kulli birrin waālfawza biāljannahi min ālnnaāri rabbiy qanni‘niy bimaā razaqniy wabaārik liy fiymaā ā‘ṭaytiniy wāaḥlif ‘alaynaā kulla ghayyahin minka bikhayrin",
+              "terjemahan": "Ya Allah, karunikanlah kepada kami haji yang mabrur, sa’i yang diterima, dosa yang diampuni, amal saleh yang diterima, dan usaha yang tidak mengalami kerugian. Wahai Tuhan Yang Maha Mengetahui segala yang terkandung dalam sanubari, keluarkanlah aku dari kegelapan menuju cahaya yang terang bendenrang. Ya Allah, aku memohon kepada Mu segala urusan yang mendatangkan kasih sayang Mu dan keteguhan ampunan Mu, selamat dari segala desa dan beruntung karena memperoleh surga dan terhindar dari siksa api neraka. Ya Tuhanku, puaskanlah aku dengan anugerah yang telah Engkau berikan dan berkatilah untukku semua yang Engkau anugerahkan anugerahkan kepadaku dan gantilah segala yang terlepas dari pandangananku dengan kebaikan yang berasal dari sisi Mu."
+            }
+          },
+          {
+            "doaThawafPutaran5": {
+              "doaName": "Doa Thawaf Putaran 5",
+              "ar": "اللَّهُمَّ أَظِلَّنِي تَحْتَ ظِلِّ عَرْشِكَ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّكَ وَلَا بَقِيَ إِلَّا وَجْهُكَ وَأَسْقِنِي مِنْ حَوْضِ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شُرْبَةً هَنِيئَةً مَرِيئَةً لَا أَظُومُ بَعْدَهَا أَبَدًا. اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ مِنْهُ نَبِيُّكَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَعُوذُ بِكَ مِنْ شَرِّ مَا عَاذَ بِهِ مِنْهُ نَبِيُّكَ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَسَلَّم اللَّهُ إِلَيْهِ فِي أَسْأَلُكَ الْجَنَّةَ وَمَا يُقَرِّبُنِي إِلَيْهَا مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ عَمَلٍ وَأَعُوذُ بِكَ مِنَ النَّارِ وَمَا يُقَرِّبُنِي إِلَيْهَا مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ عَمَلٍ عَمَلٍ",
+              "latin": "allāhumma āẓillaniy taḥta ẓilli ‘arsyika yawma laā ẓilla iillaā ẓilluka walaā baqiya iillaā wajhuka wāasqiniy min ḥawḍi nabiyyika muḥammadin ṣallaā allāhu ‘alayhi wasallama syurbahan haniyiahan mariyiahan laā āẓuwmu ba‘dahaā ābadanā. allāhumma iinniy āsāluka min khayri maā sāalaka minhu nabiyyuka muḥammadin ṣallaā allāhu ‘alayhi wasallama wāa‘uwdzu bika min syarri maā ‘aādza bihi minhu nabiyyuka muḥammadun ṣallaā allāhu ‘alayhi wasallama wasallam allāhu iilayhi fiy āsāluka āljannaha wamaā yuqarribuniy iilayhaā min qawlin āw fi‘lin āw ‘amalin wāa‘uwdzu bika mina ālnnaāri wamaā yuqarribuniy iilayhaā min qawlin āw fi‘lin āw ‘amalin ‘amalin",
+              "terjemahan": "Ya Allah, lindungilah aku di bawah naungan singgasana Mu pada hari ketika tak ada naungan selain naungan Mu dan tidak ada yang kekal kecuali Dzat Mu. Berikanlah aku minuman dari telaga Nabi Mu, Muhammad SAW minuman yang lezat, segar, dan nyaman, yang sesudah itu aku tidak akan merasa kehausan selamanya. Ya Allah, aku memohon kepada Mu kebaikan yang dimohonkan oleh Nabi Mu, Muhammad Saw dan keburukan yang dimintakan perlindungan kepada Mu. Ya Allah, aku memohon kepada Mu surga serta kenikmatannya dan apa saja yang dapat mendekatkan aku kepadanya, baik ucapan maupun perbuatan, dan aku juga berlindung kepada Mu dari api neraka serta apa saya yang mendekatkan aku kepadanya baik ucapan maupun perbuatan."
+            }
+          },
+          {
+            "doaThawafPutaran6": {
+              "doaName": "Doa Thawaf Putaran 6",
+              "ar": "اللَّهُمَّ إِنَّا لَكَ عَلَىٰ حُقُوقًا كَثِيرًا فِيمَا بَيْنِي وَبَيْنَكَ وَحُقُوقًا كَثِيرًا فِيمَا بَيْنِي وَبَيْنَ خَلْقِكَ اللَّهُمَّ مَا كَانَ لَكَ مِنْهَا فَاغْفِرْهُ لِي وَمَا كَانَ لِخَلْقِكَ وَتَحَمَّلَهُ عَنِّي وَأَغْنِنِي بِحَلَالِكَ عَنْ حَرَائِمِكَ وَبِطَاعَتِكَ عَنْ مَعْصِيَّتِكَ وَبِفَضْلِكَ عَمَّنْ سَوَاكَ يَا وَاسِعَ الْمَغْفِرَةِ اللَّهُمَّ إِنَّ بَيْتَكَ عَظِيمٌ وَوَجْهَكَ كَرِيمٌ وَأَنْتَ يَا اللَّهُ حَلِيمٌ كَرِيمٌ عَظِيمٌ تُحِبُّ الْعَفُوَ فَاعْفُ عَنَّا",
+              "latin": "allāhumma iinnaā laka ‘alaāā ḥuquwqanā katsiyranā fiymaā bayniy wabaynaka waḥuquwqanā katsiyranā fiymaā bayniy wabayna khalqika allāhumma maā kaāna laka minhaā faāghfirhu liy wamaā kaāna likhalqika wataḥammalahu ‘anniy wāaghniniy biḥalaālika ‘an ḥaraāiimika wabiṭaā‘atika ‘an ma‘ṣiyyatika wabifaḍlika ‘amman sawaāka yaā waāsi‘a ālmaghfirahi allāhumma iinna baytaka ‘aẓiymun wawajhaka kariymun wāanta yaā allāhu ḥaliymun kariymun ‘aẓiymun tuḥibbu āl‘afuwa faā‘fu ‘annaā",
+              "terjemahan": "Ya Allah, sesungguhnya Engkau mempunyai banyak sekali hak dalam hubunganku dengan Mu dan dengan makhluk Mu. Ya Allah, apa yang menjadi hak Mu kepadaku maka ampunilah diriku jika melalikannya. dan apa saja yang menjadi hak Mu kepada makhluk Mu maka tangguhkanlah dariku. Cukupkanlah aku dengan rezeki dari sisi Mu yang halal, terhindar dari kemaksiatan, dan dengan anugerah Mu aku terhindar dari harapan terhadap selain Engkau, wahai Zat yang Maha Pengampun. Ya Allah, sesungguhnya rumah Mu (Ka’bah) ini sangat agung, Zat Mu pun Maha Mulia, Engkau penyabar, Maha Pemurah, dan Maha Agung, serta sangat suka memberi ampunan, maafkan dan ampunilah aku."
+            }
+          },
+          {
+            "doaThawafPutaran7": {
+              "doaName": "Doa Thawaf Putaran 7",
+              "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ إِيمَانًا كَامِلًا وَيَقِينًا صَادِقًا وَرِزْقًا وَاسِعًا وَقَلْبًا خَاشِعًا وَلِسَانًا ذَاكِرًا وَحَلَالًا طَيِّبًا وَتَوْبَةً نَصُوحًا وَتَوْبَةً قَبْلَ الْمَوْتِ وَرَاحَةً عِنْدَ الْمَوْتِ وَمَغْفِرَةً وَرَحْمَةً بَعْدَ الْمَوْتِ وَالْعَفُوَ عِنْدَ الْحِسَابِ وَالْفَوْزَ بِالْجَنَّةِ وَالنَّجَاةِ مِنَ النَّارِ بِرَحْمَتِكَ يَا غَزِيرُ بِالصَّالِحِينَ",
+              "latin": "allāhumma iinniy āsāluka iiymaānanā kaāmilanā wayaqiynanā ṣaādiqanā warizqanā waāsi‘anā waqalbanā khaāsyi‘anā walisaānanā dzaākiranā waḥalaālanā ṭayyibanā watawbahan naṣuwḥanā watawbahan qabla ālmawti waraāḥahan ‘inda ālmawti wamaghfirahan waraḥmahan ba‘da ālmawti waāl‘afuwa ‘inda ālḥisaābi waālfawza biāljannahi waālnnajaāhi mina ālnnaāri biraḥmatika yaā ghaziyru biālṣṣaāliḥiyna",
+              "terjemahan": "Ya Allah, aku memohon kepada Mu iman yang sempurna, keyakinan yang benar, rezeki yang luas, hati yang khusyuk, lisan yang selalu berzikir mengagungkan nama Mu, rezeki yang halal dan baik, taubat yang diterima, taubat sebelum mati, ampunan pada saat diadakan perhitungan amal, keberuntungan memperoleh surga, rahmat dan kasih sayang Mu, wahai Tuhan yang Maha Perkasa lagi Maha Pengampun. Ya Allah, berilah aku tambahan ilmu pengetahuan dan gabungkanlah aku ke dalam hamba hamba Mu yang saleh."
+            }
+          },
+          {
+            "doaSetelahShalatSunnahTawaf": {
+              "doaName": "Doa Setelah Shalat Sunnah Tawaf",
+              "ar": "اللَّهُمَّ إِنَّكَ تَعْلَمُ سِرِّي وَعَلَانِيَّتِي، فَاَقْبَل مَعَذِرَتِي، وَتَعْلَمُ حَاجَتِي، فَاَعْطِنِي سُؤْلِي، وَتَعْلَمُ مَا فِي نَفْسِي، فَاَغْفِرْ لِي ذُنُوبِي اللَّهُمَّ إِنِّي أَسْأَلُكَ إِيمَانًا دَائِمًا يُبَاشِرُ قَلْبِي، وَيُقِينًا صَادِقًا حَتَّى أَعْلَمَ أَنَّهُ لَا يُصِيبَنِي إِلَّا مَا كَتَبْتَ لِي رِضًا مِنْكَ بِمَا قَسَمْتَ لِي، أَنْتَ وَلِيٌّ فِي الدُّنْيَا وَالْآخِرَةِ. تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالْحَقِّ اللَّهُمَّ لَا تَدْعُ لَنَا فِي مَقَامِنَا هَذَا ذَنْبًا إِلَّا غَفَرْتَهُ، وَلَا هَمًّا إِلَّا فَرَّجْتَهُ، وَلَا حَاجَةً إِلَّا قَضَيْتَهَا، وَلَا سَقْمًا، فَيَسَّرْتَهَا، فَيَسِّرْ أُمُورَنَا وَاَشْرَحْ صُدُورَنَا، وَانُورْ قُلُوبَنَا، وَاَخْتِمْ بِالصَّالِحَاتِ أَعْمَالَنَا اللَّهُمَّ تَوَفَّنَا مُسْلِمِينَ وَأَحْيِنَا مُسْلِمِينَ وَأَلْحِقْنَا بِالصَّالِحِينَ غَيْرَ خَزَايَا وَلَا مَفْتُونِينَ",
+              "latin": "allāhumma iinnaka ta‘lamu sirriy wa‘alaāniyyatiy, faāqbal ma‘adziratiy, wata‘lamu ḥaājatiy, faā‘ṭiniy suuliy, wata‘lamu maā fiy nafsiy, faāghfir liy dzunuwbiy allāhumma iinniy āsāluka iiymaānanā daāiimanā yubaāsyiru qalbiy, wayuqiynanā ṣaādiqanā ḥattaā ā‘lama ānnahu laā yuṣiybaniy iillaā maā katabta liy riḍanā minka bimaā qasamta liy, ānta waliyyun fiy ālddunyaā waālākhirahi. tawaffaniy muslimanā wāalḥiqniy biālḥaqqi allāhumma laā tad‘u lanaā fiy maqaāminaā hadzaā dzanbanā iillaā ghafartahu, walaā hammanā iillaā farrajtahu, walaā ḥaājahan iillaā qaḍaytahaā, walaā saqmanā, fayassartahaā, fayassir aumuwranaā waāsyraḥ ṣuduwranaā, waānuwr quluwbanaā, waākhtim biālṣṣaāliḥaāti ā‘maālanaā allāhumma tawaffanaā muslimiyna wāaḥyinaā muslimiyna wāalḥiqnaā biālṣṣaāliḥiyna ghayra khazaāyaā walaā maftuwniyna",
+              "terjemahan": "Ya Allah, Ya Allah, sesungguhnya Engkau Maha Mengetahui rahasiaku yang tersembunyi dan amal perbuatanku yang nyata, maka terimalah ratapanku. Engkau Maha Mengetahui apapun yang terkandung dalam hatiku, maka ampunilah dosaku. Ya Allah, aku ini mohon pada Mu iman yang tetap yang melekat terus di hati, keyakinan yang sungguh sungguh sehingga aku dapat mengetahui bahwa tiada suatu yang menimpa daku selain dari yang Engkau tetapkan bagiku. Jadikanlah aku rela terhadap apapun yang Engkau bagikan padaku. Wahai Tuhan yang Maha Pengasih dari segala yang pengasih. Engkau adalah pelindungku di dunia dan di akhirat. Wafatkanlah aku dalam keadaan muslim dan gabungkanlah kami kedalam orang orang shaleh. Ya Allah, janganlah Engkau biarkan di tempat kami itu suatu dosapun kecuali Engkau ampunkan, tiada suatu kesusahan hati, kecuali Engkau lapangkan, tiada satu hajat keperluan kecuali Engkau penuhi dan mudahkan, maka mudahkanlah segenap urusan kami dan lapangkanlah dada kami, terangkan hati kami dan sudahilah semua amal perbuatan kami dengan amal yang shaleh. Ya Allah matikanlah kami dalam keadaan muslim, hidupkanlah kami dalam keadaan muslim, dan masukkanlah kami kedalam golongan orang orang yang shaleh tanpa kenistaan dan fitnah."
             }
           }
-        ]
-      },
-      {
-        "sa'i&Tahallul": [
+        ],
+        "zamzam": [
           {
-            "doaDiantaraDuaPilarHijau": {
-              "doaName": "Doa Diantara Dua Pilar Hijau",
-              "latin": "Robbighfir warham wa'fu wa takarrom wa tajaawaz 'ammaa ta'lam innaka ta'lamu maa laa na'lam innaka antalloohul a'azzul akrom",
-              "ar": "رَبِّ اغْفِرْ وَارْحَمْ وَاعْفُ وَتَكَرَّمْ وَتَجَاوَزْ عَمَّا تَعْلَمْ إِنَّكَ تَعْلَمْ مَا لَا تَعْلَمْ إِنَّكَ أَنْتَ اللَّهُ الْأَعْزُّ الْأَكْرَمُ"
+            "minumAirZamzam": {
+              "doaName": "Minum Air Zamzam",
+              "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَشِفَاءً مِنْ كُلِّ دَاءٍ وَسَقَمٍ",
+              "latin": "allāhumma iinniy āsāluka ‘ilmanā naāfi‘anā warizqanā waāsi‘anā wasyifaā’an min kulli daā’in wasaqamin",
+              "terjemahan": "Ya Allah, aku mohon pada Mu ilmu pengetahuan yang bermanfaat, rizqi yang luas dan kesembuhan dari segala penyakit dan kepedihan dengan rahmat Mu ya Allah Tuhan Yang Maha Pengasih dari segenap yang pengasih."
+            }
+          }
+        ],
+        "sa'i": [
+          {
+            "menujuBukitSafa": {
+              "doaName": "Menuju Bukit Safa",
+              "ar": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا وَمَنْ تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ .",
+              "latin": "bismi allāhi ālrraḥmani ālrraḥiymi iinna ālṣṣafaā waālmarwaha min sya‘aāiiri allāhi faman ḥajja ālbayta āwi ā‘tamara falaā junaāḥa ‘alayhi ān yaṭṭawwafa bihimaā waman taṭawwa‘a khayranā faiinna allāha syaākirun ‘aliymun .",
+              "terjemahan": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang. Aku mulai dengan apa yang telah dimulai oleh Allah dan Rasul Nya. Sesungguhnya Shafa dan Marwah sebagian dari syiar syiar (tanda kebesaran) Allah. Maka barang siapa yang beribadah haji ke Baitullah atau pun berumrah, maka tidak ada dosa baginya mengerjakan sa’iantara keduanya. Dan barang siapa yangmengerjakan suatu kebajikan dengan ke re laan hati, maka sesungguhnya Allah Maha Penerima Kebaikan lagi Maha Mengetahui."
             }
           },
           {
-            "doaMendakiBukitShafaAtauMarwah": {
-              "doaName": "Doa Mendaki Bukit Shafa Atau Marwah",
-              "latin": "Innash shofaa wal marwata min sya'aairillah faman hajjal baita awi'tamaro falaa junaaha 'alaihi ayyaththowwafa bihimaa waman tathowwa'a khoiron fainnallooha syaakirun 'aliim (abda-u bimaa bada-alloohu bih)",
-              "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوْ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَوْفَ بِهِمَا وَمَنْ تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ (أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ)"
+            "diatasBukitSafa": {
+              "doaName": "Doa di Atas Bukit Safa",
+              "ar": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَبِالْحَمْدِ , اللَّهُ أَكْبَرُ عَلَى مَا هَدَانَا وَالْحَمْدُ لِلَّهِ عَلَى مَا أَوْلَانَا . لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ , لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ بِيَدِهِ الْخَيْرُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ . لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ أَنْجَزَ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الْأَحْزَابَ وَحْدَهُ لَا إِلَهَ إِلَّا اللَّهُ وَلَا نَعْبُدُ إِلَّا إِيَّاهُ مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الْكَافِرُونَ",
+              "latin": "allāhu ākbaru allāhu ākbaru allāhu ākbaru wabiālḥamdi , allāhu ākbaru ‘alaā maā hadaānaā waālḥamdu lillahi ‘alaā maā āwlaānaā . laā iilaha iillaā allāhu waḥdahu laā syariyka lahu , lahu ālmulku walahu ālḥamdu yuḥyiy wayumiytu biyadihi ālkhayru wahuwa ‘alaā kulli syay’in qadiyrun . laā iilaha iillaā allāhu waḥdahu laā syariyka lahu ānjaza wa‘dahu wanaṣara ‘abdahu wahazama ālāḥzaāba waḥdahu laā iilaha iillaā allāhu walaā na‘budu iillaā iiyyaāhu mukhliṣiyna lahu ālddiyna walaw kariha ālkaāfiruwna",
+              "terjemahan": "Allah Mahabesar, Allah Mahabesar, Allah Mahabesar. Segala puji bagi Allah, Allah Mahabesar, atas petunjuk yang diberikan Nya kepada kami, segala puji bagi Alloh atas karunia yang telah dianugerahkan Nya kepada kami, tidak ada Tuhan selain Alloh Yang Maha Esa, tidak ada sekutu bagi Nya. Bagi Nya kerajaan dan pujian. Dialah yang menghidupkan dan mematikan, pada kekuasaan Nya lah segala kebaikan dan Dia berkuasa atas segala sesuatu, Tiada Tuhan Selain Alloh Yang Maha Esa, tidak ada sekutu bagi Nya, yang telah menepati janji Nya, menolong hamba Nya dan menghancurkan sendiri musuh musuh Nya, Tidak ada Tuhan selain Alloh dan kami tidak menyembah kecuali kepada Nya dengan memurnikan (ikhlas) kepatuhan semata kepada Nya, walaupun orang orang kafir membenci."
             }
           },
           {
-            "doaDiPuncakShafaDanMarwah(SambilMenghadapKa'bah)": {
-              "doaName": "Doa Di Puncak Shafa dan Marwah (Sambil Menghadap Ka'bah)",
-              "latin": "Alloohu Akbar 3X, Laa ilaaha illalloohu wahdahu laa syariikalah lahul mulku walahul hamdu wahuwa 'alaa kulli syai'in qodiir. Laa ilaaha illalloohu wahdah anjaza wa'dah wa nashoro 'abdah wa hazamal ahzaaba wahdah",
-              "ar": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ أَنْجَزَ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الْأَحْزَابَ وَحْدَهُ"
+            "doaAntaraBukitSafaDanPilarHijauPutaran1": {
+              "doaName": "Putaran 1: Doa antara Bukit Safa dan Pilar Hijau",
+              "ar": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ , اللَّهُ أَكْبَرُ كَبِيرًا وَالْحَمْدُ لِلَّهِ كَثِيرًا وَسُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ الْكَرِيمُ بُكْرَةً وَأَصِيلًا وَمِنَ اللَّيْلِ فَاسْجُدْ لَهُ وَسَبِّحْهُ لَيْلًا طَوِيلًا لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ أَعْجَزَ وَعَدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الْأَحْزَابَ وَحْدَهُ لَا شَيْءَ قِبَلَهُ وَلَا بَعْدَهُ يُحْيِي وَيُمِيتُ وَهُوَ حَيٌّ لَا يَمُوتُ وَلَا يَفُوتُ أَبَدًا بِيَدِهِ الْخَيْرُ وَإِلَيْهِ الْمَصِيرُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+              "latin": "allāhu ākbaru allāhu ākbaru allāhu ākbaru , allāhu ākbaru kabiyranā waālḥamdu lillahi katsiyranā wasubḥaāna allāhi āl‘aẓiymi wabiḥamdihi ālkariymu bukrahan wāaṣiylanā wamina ālllayli faāsjud lahu wasabbiḥhu laylanā ṭawiylanā laā iilaha iillaā allāhu waḥdahu ā‘jaza wa‘adahu wanaṣara ‘abdahu wahazama ālāḥzaāba waḥdahu laā syay’a qibalahu walaā ba‘dahu yuḥyiy wayumiytu wahuwa ḥayyun laā yamuwtu walaā yafuwtu ābadanā biyadihi ālkhayru waiilayhi ālmaṣiyru wahuwa ‘alaā kulli syay’in qadiyrun",
+              "terjemahan": "Allah Maha Besar Allah Maha Besar Allah Maha Besar, Allah Maha Besar dengan segala kebesaraNya. Segala puji bagi Allah Yang Maha Agung dengan segala pujianNya yang tidak terhingga. Maha Suci Allah dengan pujian Yang Maha Mulia diwaktu pagi dan petang. Bersujud dan bertasbihlah padaNya sepanjang malam. Tidak ada Tuhan selain Allah Yang Maha Esa yang menepati janjiNya membela hamba hmbaNya yang menghancurkan musuh musuhNya dengan keEsaanNya tidak ada sesuatu sebelumNya dengan keEsaanNya, tidak ada sesuatu sebelumNya atau sesudahNya. Dialah yang menghidupkan dan mematikan dan Dia adalah Maha Hidup kekal tiada mati dan tiada musnah (hilang) untuk selama lamanya. Hanya ditanganNyalah terletak kebajikan dan kepadaNyalah tempat kembali dan hanya Dialah Yang Maha Kuasa atas segala sesuatu."
             }
           },
-
           {
-            "doaBercukur(Tahallul)": {
-              "doaName": "Doa Bercukur (Tahallul)",
-              "latin": "Allahumma ighfir lil-muhalliqiina wal-muqassiriina",
-              "ar": "اللَّهُمَّ اغْفِرْ لِلْمُحَلِّقِينَ وَالْمُقَصِّرِينَ"
+            "doaDuaPilarHijauPutaran1": {
+              "doaName": "Putaran 1: Doa di antara Dua Pilar Hijau",
+              "ar": "رَبِّ اغْفِرْ وَارْحَمْ وَأَعْفُ وَتَكَرَّمْ وَتَجَاوَزْ عَمَّا تَعْلَمُ إِنَّكَ أَنْتَ الْأَعَزُّ الْأَكْرَمُ تَعْلَمُ مَا لَا نَعْلَمُ إِنَّكَ أَنْتَ اللَّهُ الْأَعَزُّ الْأَكْرَمُ",
+              "latin": "rabbi āghfir waārḥam wāa‘fu watakarram watajaāwaz ‘ammaā ta‘lamu iinnaka ānta ālā‘azzu ālākramu ta‘lamu maā laā na‘lamu iinnaka ānta allāhu ālā‘azzu ālākramu",
+              "terjemahan": "Ya Allah ampunilah, sayangilah, maafkanlah, bermurah hatilah dan hapuskanlah apa apa yang Engkau ketahui. Sesungguhnya Engkau Maha Mengetahui apa apa yang kami sendiri tidak tahu. Sesungguhnya Engkau Ya Allah Maha Mulia dan Maha Pemurah."
+            }
+          },
+          {
+            "doaAntaraPilarHijauDanBukitMarwahPutaran1": {
+              "doaName": "Putaran 1: Doa antara Pilar Hijau dan Bukit Marwah",
+              "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ",
+              "latin": "iinna ālṣṣafaā waālmarwaha min sya‘aāiiri allāhi faman ḥajja ālbayta āwi ā‘tamara falaā junaāḥa ‘alayhi ān yaṭṭawwafa bihimaā waman taṭawwa‘a khayranā faiinna allāha syaākirun ‘aliymun",
+              "terjemahan": "Sesungguhnya Shafa dan Marwah sebagian dari syiar syiar (tanda kebesaran) Allah. Maka barang siapa yang beribadah haji ke Baitullah ataupun berumrah, maka tidak ada dosa baginya berkeliling (mengerjakan sa’i antara keduanya). Dan barang siapa. mengerjakan sesuatu kebajikan dengan kerelaan hati, maka sesungguhnya Allah Maha Menerima Kebaikan lagi Maha Mengetahui."
+            }
+          },
+          {
+            "doaAntaraBukitMarwahDanPilarHijauPutaran2": {
+              "doaName": "Putaran 2: Doa antara Bukit Marwah dan Pilar Hijau",
+              "ar": "الله أكبر الله أكبر لا إله إلا الله، الله أكبر الله أكبر ولله الحمد، الواحد الصمد الذي لم يلد ولم يولد، ولم يكن له كفوًا أحد. وكبره تكبيرًا. اللهم إنك قلت في كتابك المنزل أدعوني أستجب لكم دعونكم ربنا فاغفر لنا كما أمرتنا إننا لا نخلف الميعاد. ربنا سمعنا مناديًا ينادي للإيمان أَن آمَنُوا بِرَبِّكُمْ فَآمَنَّا , رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ , رَبَّنَا وَأَتِنَا مَا وَعَدْتَنَا عَلَىٰ رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيَامَةِ إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ . رَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ . رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِّلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَّحِيمٌ",
+              "latin": "āllh akbr āllh akbr lā ilh ilā āllh, āllh akbr āllh akbr wllh ālḥmd, ālwāḥd ālṣmd āldzy lm yld wlm ywld, wlm ykn lh kfwanā aḥd. wkbrh tkbyranā. āllhm ink qlt fy ktābk ālmnzl ad‘wny astjb lkm d‘wnkm rbnā fāghfr lnā kmā amrtnā innā lā nkhlf ālmy‘ād. rbnā sm‘nā mnādyanā ynādy lliymān ān āmanuwā birabbikum faāmannaā , rabbanaā faāghfir lanaā dzunuwbanaā wakaffir ‘annaā sayyiiaātinaā watawaffanaā ma‘a ālābraāri , rabbanaā wāatinaā maā wa‘adtanaā ‘alaāā rusulika walaā tukhzinaā yawma ālqiyaāmahi iinnaka laā tukhlifu ālmiy‘aāda . rabbanaā ‘alayka tawakkalnaā waiilayka ānabnaā waiilayka ālmaṣiyru . rabbanaā āghfir lanaā dzunuwbanaā waliiikhwaāninaā ālladziyna sabaquwnaā biāliiymaāni walaā taj‘al fiy quluwbinaā ghillanā llilladziyna āmanuwā rabbanaā iinnaka ra’uwfun rraḥiymun",
+              "terjemahan": "Allah Maha Besar, Allah maha Besar, Allah Maha Besar, hanya bagi Allahlah segala pujian. Tidak ada Tuhan selain Allah Yang Maha Esa. Tumpuan segala maksud dan hajat. Tidak beristri dan tidak beranak, tidak bersekutu dalam kekuasaan. Tidak menjadi pelindung kehinaan. Agungkanlah Dia dengan segenap kebesaran. Ya Allah, sesungguhnya Engkau telah berfirman dalam Qur'anMu :\"Berdo'alah kepadaKu niscaya akan Kuperkenankan bagimu\". Sekarang kami telah memohon kepadaMu wahai Tuhan kami. Ampunilah kami seperti halnya Engkau telah perintahkan kepada kami, sesungguhnya Engkau tidak akan memungkiri janji. Ya Tuhan kami, sesungguhnya kami mendengar (seruan) yang menyeru kepada iman (yaitu)\"berimanlah kamu kepada Tuhanmu\", maka kamipun beriman. Ya Tuhan kami, ampunilah dosa dosa kami dan hapuskanlah kesalahan kesalahan kami dan wafatkanlah kami beserta orang orang yang berbakti. Ya Tuhan kami berilah kami apa yang Engkau telah janjikan kepada kami dengan perantaraan rasul rasul Engkau. Dan janganlah Engkau hinakan kmi di hari kiamat. Sesungguhnya Engkau tidak menyalahi janji. Ya Allah, hanya kepada Engkaulah kami bertawakal, dan hanya kepada Engkaulah tumpuan segala sesuatu dan kepada Engkaulah tempat kembali. Ya Allah, ampunilh kami serta semua saudara kami yang telah mendahului kami beriman kepada Engkau dan jangan menjadikan kedengkian dalam kalbu kami terhadap mereka yang telah beriman. Ya Allah, sesungguhnya Engkau Maha Pengasih dan Maha Penyayang."
+            }
+          },
+          {
+            "doaDuaPilarHijauPutaran2": {
+              "doaName": "Putaran 2: Doa di antara Dua Pilar Hijau",
+              "ar": "رَبِّ اغْفِرْ وَارْحَمْ وَأَعْفُ وَتَكْرَمُ وَتَجَاوَزْ عَمَّا تَعْلَمُ إِنَّكَ أَنْتَ الْأَعَزُّ الْأَكْرَمُ تَعْلَمُ مَا لَا نَعْلَمُ إِنَّكَ أَنْتَ اللَّهُ الْأَعَزُّ الْأَكْرَمُ",
+              "latin": "rabbi āghfir waārḥam wāa‘fu watakramu watajaāwaz ‘ammaā ta‘lamu iinnaka ānta ālā‘azzu ālākramu ta‘lamu maā laā na‘lamu iinnaka ānta allāhu ālā‘azzu ālākramu",
+              "terjemahan": "Ya Allah ampunilah, sayangilah, maafkanlah, bermurah hatilah dan hapuskanlah apa apa yang Engkau ketahui. Sesungguhnya Engkau Maha Mengetahui apa apa yang kami sendiri tidak tahu. Sesungguhnya Engkau Ya Allah Maha Mulia dan Maha Pemurah."
+            }
+          },
+          {
+            "doaAntaraPilarHijauDanBukitSafaPutaran2": {
+              "doaName": "Putaran 2: Doa antara Pilar Hijau dan Bukit Safa",
+              "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا وَمَنْ تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ",
+              "latin": "iinna ālṣṣafaā waālmarwaha min sya‘aāiiri allāhi faman ḥajja ālbayta āwi ā‘tamara falaā junaāḥa ‘alayhi ān yaṭṭawwafa bihimaā waman taṭawwa‘a khayranā faiinna allāha syaākirun ‘aliymun",
+              "terjemahan": "Sesungguhnya Shafa dan Marwah sebagian dari syiar syiar (tanda kebesaran) Allah. Maka barang siapa yang beribadah haji ke Baitullah ataupun berumrah, maka tidak ada dosa baginya berkeliling (mengerjakan sa’i antara keduanya). Dan barang siapa. mengerjakan sesuatu kebajikan dengan kerelaan hati, maka sesungguhnya Allah Maha Menerima Kebaikan lagi Maha Mengetahui."
+            }
+          },
+          {
+            "doaAntaraBukitSafaDanPilarHijauPutaran3": {
+              "doaName": "Putaran 3: Doa antara Bukit Safa dan Pilar Hijau",
+              "ar": "الله أكبر الله أكبر الله أكبر و لله الحمد ربنا أتمم لنا نورنا واغفر لنا إنك على كل شيء قدير . اللهم إني أسألك الخير كله عاجله وآجله واستغفرك لذنبی وأسألك رحمتك يا أرحم الراحمين",
+              "latin": "āllh akbr āllh akbr āllh akbr w llh ālḥmd rbnā atmm lnā nwrnā wāghfr lnā ink ‘lā kl syy’ qdyr . āllhm iny asalk ālkhyr klh ‘ājlh wājlh wāstghfrk ldznbی wasalk rḥmtk yā arḥm ālrāḥmyn",
+              "terjemahan": "Maha Besar, Allah Maha Besar, Allah Maha Besar. Hanya bagi Allah semua pujian. Ya Allah sempurnakanlah cahaya terang bagi kami, ampunilah kami, sesungguhnya Engkau Maha Kuasa Atas segala sesuatu. Ya Allah, sesungguhnya aku mohon padaMu segala kebaikan yang cepat atau lambat dan aku mohon ampunan padaMU akan dosaku serta aku mohon padaMu rahmatMu wahai Tuhan yang Maha Pengasih dari segenap yang pengasih"
+            }
+          },
+          {
+            "doaDuaPilarHijauPutaran3": {
+              "doaName": "Putaran 3: Doa di antara Dua Pilar Hijau",
+              "ar": "رَبِّ اغْفِرْ وَارْحَمْ وَأَعْفُ وَتَكْرَمُ وَتَجَاوَزْ عَمَّا تَعْلَمُ إِنَّكَ أَنْتَ الْأَعَزُّ الْأَكْرَمُ تَعْلَمُ مَا لَا نَعْلَمُ إِنَّكَ أَنْتَ اللَّهُ الْأَعَزُّ الْأَكْرَمُ",
+              "latin": "rabbi āghfir waārḥam wāa‘fu watakramu watajaāwaz ‘ammaā ta‘lamu iinnaka ānta ālā‘azzu ālākramu ta‘lamu maā laā na‘lamu iinnaka ānta allāhu ālā‘azzu ālākramu",
+              "terjemahan": "Ya Allah ampunilah, sayangilah, maafkanlah, bermurah hatilah dan hapuskanlah apa apa yang Engkau ketahui. Sesungguhnya Engkau Maha Mengetahui apa apa yang kami sendiri tidak tahu. Sesungguhnya Engkau Ya Allah Maha Mulia dan Maha Pemurah."
+            }
+          },
+          {
+            "doaAntaraPilarHijauDanBukitMarwahPutaran3": {
+              "doaName": "Putaran 3: Doa antara Pilar Hijau dan Bukit Marwah",
+              "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا ۖ وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ",
+              "latin": "iinna ālṣṣafaā waālmarwaha min sya‘aāiiri allāhi faman ḥajja ālbayta āwi ā‘tamara falaā junaāḥa ‘alayhi ān yaṭṭawwafa bihimaā waman taṭawwa‘a khayranā faiinna allāha syaākirun ‘aliymun",
+              "terjemahan": "Sesungguhnya Shafa dan Marwah sebagian dari syiar syiar (tanda kebesaran) Allah. Maka barang siapa yang beribadah haji ke Baitullah ataupun berumrah, maka tidak ada dosa baginya berkeliling (mengerjakan sa’i antara keduanya). Dan barang siapa. mengerjakan sesuatu kebajikan dengan kerelaan hati, maka sesungguhnya Allah Maha Menerima Kebaikan lagi Maha Mengetahui."
+            }
+          },
+          {
+            "doaAntaraBukitMarwahDanPilarHijauPutaran4": {
+              "doaName": "Putaran 4: Doa antara Bukit Marwah dan Pilar Hijau",
+              "ar": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَبِاللهِ الْحَمْدُ اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا تَعْلَمُ وَأَعُوذُ بِكَ مِنْ شَرِّ مَا تَعْلَمُ، وَأَسْتَغْفِرُكَ مِنْ كُلِّ مَا تَعْلَمُ إِنَّكَ أَنْتَ عَلَّامُ الْغُيُوبِ، لَا إِلَهَ إِلَّا اللَّهُ الْمَلِكُ الْحَقُّ الْمُبِينُ، مُحَمَّدٌ رَسُولُ اللَّهِ صَادِقُ الْوَعْدِ الْأَمِينُ. اللَّهُمَّ إِنِّي أَسْأَلُكَ كَمَا هَدَيْتَنِي لِلْإِسْلَامِ أَنْ لَا تَزْعَعَ مِنِّي حَتَّى تَتَوَفَّنِي وَأَنَا مُسْلِمٌ، اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا وَفِي سَمْعِي نُورًا وَفِي بَصَرِي نُورًا، اللَّهُمَّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي وَأَعُوذُ بِكَ مِنْ وَسَاوِسِ الصَّدْرِ وَشَتَاتِ الْأَمْرِ وَفِتْنَةِ الْقَبْرِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا يَلْجُ فِي اللَّيْلِ وَشَرَّ مَا يَلِجُ فِي النَّهَارِ وَمِنْ شَرِّ مَا تَخْرُجُ بِهِ الرِّيَاحُ يَا أَرْحَمَ الرَّحِيمِينَ . سُبْحَانَكَ مَا عَبَدْنَاكَ حَقَّ عِبَادَتِكَ يَا اللَّهُ سُبْحَانَكَ مَا ذَكَرْنَاكَ حَقَّ ذِكْرِكَ يَا اللَّهُ",
+              "latin": "allāhu ākbaru allāhu ākbaru allāhu ākbaru wabiāllhi ālḥamdu allāhumma iinniy āsāluka min khayri maā ta‘lamu wāa‘uwdzu bika min syarri maā ta‘lamu, wāastaghfiruka min kulli maā ta‘lamu iinnaka ānta ‘allaāmu ālghuyuwbi, laā iilaha iillaā allāhu ālmaliku ālḥaqqu ālmubiynu, muḥammadun rasuwlu allāhi ṣaādiqu ālwa‘di ālāmiynu. allāhumma iinniy āsāluka kamaā hadaytaniy liliislaāmi ān laā taz‘a‘a minniy ḥattaā tatawaffaniy wāanaā muslimun, allāhumma āj‘al fiy qalbiy nuwranā wafiy sam‘iy nuwranā wafiy baṣariy nuwranā, allāhumma āsyraḥ liy ṣadriy wayassir liy āmriy wāa‘uwdzu bika min wasaāwisi ālṣṣadri wasyataāti ālāmri wafitnahi ālqabri, allāhumma iinniy ā‘uwdzu bika min syarri maā yalju fiy ālllayli wasyarra maā yaliju fiy ālnnahaāri wamin syarri maā takhruju bihi ālrriyaāḥu yaā ārḥama ālrraḥiymiyna . subḥaānaka maā ‘abadnaāka ḥaqqa ‘ibaādatika yaā allāhu subḥaānaka maā dzakarnaāka ḥaqqa dzikrika yaā allāhu",
+              "terjemahan": "Allah Maha Besar, Allah Maha Besar, Allah Maha Besar. Segala puji bagi Allah. Ya Allah Tuhanku, aku mohon padaMu dari kebaikan yang Engkau tahu dan berlindung padaMu dari kejahatan yang Engkau tahu, dan aku mohon ampun padaMu dari segala kesalahan yang Engkau ketahui, sesungguhnya Engkau Maha mengetahui yang gaib. Tidak ada Tuhan selain Allah Maha Raja yang sebenar benarnya. Muhammad utusan Allah yang selalu menepati janji lagi terpercaya. Ya Allah sebagaimana Engkau telah menunjuki aku memilih Islam, maka aku mohon kepadaMu untuk tidak mencabutnya sehingga aku meninggal dalam keadaan Muslim. Ya Allah berilah cahaya terang dalam hati, telinga dan penglihatanku. Ya Allah lapangkanlah dadaku dan mudahkan bagiku segala urusan. Dan aku telinga dan penglihatanku. Ya Allah lapangkanlah dadaku dan mudahkan bagiku segala urusan. Dan aku berlindung padaMu dari keraguan, simpang siur urusan dan fitnah kubur. Ya Allah aku berlindung padaMu dari kejahatan yang tersembunyi diwaktu malam dan siang hari, serta kejahatan yang dibawa angin lalu, wahai Tuhan Yang Maha Pengasih dari segenap yang pengasih. Ya Allah, Maha Suci Engkau kami tidak menyembahMu dengan pengabdian yang semestinya ya Allah."
+            }
+          },
+          {
+            "doaDuaPilarHijauPutaran4": {
+              "doaName": "Putaran 4: Doa di antara Dua Pilar Hijau",
+              "ar": "رَبِّ اغْفِرْ وَارْحَمْ وَأَعْفُ وَتَكَرَّمْ وَتَجَاوَزْ عَمَّا تَعْلَمُ إِنَّكَ أَنْتَ الْأَعَزُّ الْأَكْرَمُ تَعْلَمُ مَا لَا نَعْلَمُ إِنَّكَ أَنْتَ اللَّهُ الْأَعَزُّ الْأَكْرَمُ",
+              "latin": "rabbi āghfir waārḥam wāa‘fu watakarram watajaāwaz ‘ammaā ta‘lamu iinnaka ānta ālā‘azzu ālākramu ta‘lamu maā laā na‘lamu iinnaka ānta allāhu ālā‘azzu ālākramu",
+              "terjemahan": "Ya Allah ampunilah, sayangilah, maafkanlah, bermurah hatilah dan hapuskanlah apa apa yang Engkau ketahui. Sesungguhnya Engkau Maha Mengetahui apa apa yang kami sendiri tidak tahu. Sesungguhnya Engkau Ya Allah Maha Mulia dan Maha Pemurah."
+            }
+          },
+          {
+            "doaAntaraPilarHijauDanBukitSafaPutaran4": {
+              "doaName": "Putaran 4: Doa antara Pilar Hijau dan Bukit Safa",
+              "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ۖ وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ",
+              "latin": "iinna ālṣṣafaā waālmarwaha min sya‘aāiiri allāhi faman ḥajja ālbayta āwi ā‘tamara falaā junaāḥa ‘alayhi ān yaṭṭawwafa bihimaā waman taṭawwa‘a khayranā faiinna allāha syaākirun ‘aliymun",
+              "terjemahan": "Sesungguhnya Shafa dan Marwah sebagian dari syiar syiar (tanda kebesaran) Allah. Maka barang siapa yang beribadah haji ke Baitullah ataupun berumrah, maka tidak ada dosa baginya berkeliling (mengerjakan sa’i antara keduanya). Dan barang siapa mengerjakan sesuatu kebajikan dengan kerelaan hati, maka sesungguhnya Allah Maha Menerima Kebaikan lagi Maha Mengetahui."
+            }
+          },
+          {
+            "doaAntaraBukitSafaDanPilarHijauPutaran5": {
+              "doaName": "Putaran 5: Doa antara Bukit Safa dan Pilar Hijau",
+              "ar": "الله أكبر الله أكبر الله أكبر و لله الحمد سبحانك ما أعلى شأنك يا الله , اللهم حبب إلينا الإيمان وزينهُ في قلوبنا وكره إلينا الكفر والفسوق والعصيان واجعلنا من الراشدينَ",
+              "latin": "āllh akbr āllh akbr āllh akbr w llh ālḥmd sbḥānk mā a‘lā syank yā āllh , āllhm ḥbb ilynā āliymān wzynhu fy qlwbnā wkrh ilynā ālkfr wālfswq wāl‘ṣyān wāj‘lnā mn ālrāsydyna",
+              "terjemahan": "Allah Maha Besar Allah Maha Besar Allah Maha Besar. Hanya untuk Allah segala puji. Maha Suci Engkau seperti kami bersyukur pada Mu sebenar benar syukur wahai Allah. Maha Suci Engkau sepadan ketinggian Mu wahai Allah. Ya Allah cintakanlah kami kepada iman dan hiaskanlah di hati kami, bencikanlah kami pada perbuatan kufur, fasiq dan durhaka. Masukkanlah kami kedalam golongan orang orang yang mendapat petunjuk."
+            }
+          },
+          {
+            "doaDuaPilarHijauPutaran5": {
+              "doaName": "Putaran 5: Doa di antara Dua Pilar Hijau",
+              "ar": "رَبِّ اغْفِرْ وَارْحَمْ وَأَعْفُ وَتَكَرَّمْ وَتَجَاوَزْ عَمَّا تَعْلَمُ إِنَّكَ أَنْتَ الْأَعَزُّ الْأَكْرَمُ تَعْلَمُ مَا لَا نَعْلَمُ إِنَّكَ أَنْتَ اللَّهُ الْأَعَزُّ الْأَكْرَمُ",
+              "latin": "rabbi āghfir waārḥam wāa‘fu watakarram watajaāwaz ‘ammaā ta‘lamu iinnaka ānta ālā‘azzu ālākramu ta‘lamu maā laā na‘lamu iinnaka ānta allāhu ālā‘azzu ālākramu",
+              "terjemahan": "Ya Allah ampunilah, sayangilah, maafkanlah, bermurah hatilah dan hapuskanlah apa apa yang Engkau ketahui. Sesungguhnya Engkau Maha Mengetahui apa apa yang kami sendiri tidak tahu. Sesungguhnya Engkau Ya Allah Maha Mulia dan Maha Pemurah."
+            }
+          },
+          {
+            "doaAntaraPilarHijauDanBukitMarwahPutaran5": {
+              "doaName": "Putaran 5: Doa antara Pilar Hijau dan Bukit Marwah",
+              "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا وَمَنْ تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ",
+              "latin": "iinna ālṣṣafaā waālmarwaha min sya‘aāiiri allāhi faman ḥajja ālbayta āwi ā‘tamara falaā junaāḥa ‘alayhi ān yaṭṭawwafa bihimaā waman taṭawwa‘a khayranā faiinna allāha syaākirun ‘aliymun",
+              "terjemahan": "Sesungguhnya Shafa dan Marwah sebagian dari syiar syiar (tanda kebesaran) Allah. Maka barang siapa yang beribadah haji ke Baitullah ataupun berumrah, maka tidak ada dosa baginya berkeliling (mengerjakan sa’i antara keduanya). Dan barang siapa. mengerjakan sesuatu kebajikan dengan kerelaan hati, maka sesungguhnya Allah Maha Menerima Kebaikan lagi Maha Mengetahui."
+            }
+          },
+          {
+            "doaAntaraBukitMarwahDanPilarHijauPutaran6": {
+              "doaName": "Putaran 6: Doa antara Bukit Marwah dan Pilar Hijau",
+              "ar": "الله أكبر الله أكبر الله أكبر و لله الحمد لا إله إلا الله، وحده صدق وعده ونصر عبده وهزم الأحزاب وحده. لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير. اللهم لا مانع لما أعطيت ولا معطي لما منعت ولا ينفع ذا الجد منك الجد. وَأَعُوذُ بِكَ مِنْ سَخَطِكَ وَالنَّارِ وَمَا يُقَرِّبُنِي إِلَيْهَا مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ عَمَلٍ . اللَّهُمَّ بِنُورِكَ اهْتَدَيْنَا وَبِفَضْلِكَ اسْتَغْنَيْنَا وَبِنِعْمَتِكَ كَفَانَا وَعَطَاءِكَ وَإِحْسَانِكَ أَصْبَحْنَا وَأَمْسَيْنَا أَنْتَ الْأَوَّلُ فَلَا قَبَلَكَ شَيْءٌ وَالْآخِرُ فَلَا بَعْدَكَ شَيْءٌ وَالظَّاهِرُ فَلَا شَيْءَ فَوْقَكَ وَالْبَاطِنُ فَلَا شَيْءَ دُونَكَ نَعُوذُ بِكَ مِنَ الْفَسَادِ وَالْكَسَلِ وَعَذَابِ الْقَبْرِ وَفِتْنَةِ الْغِنَى وَنَسْأَلُكَ الْفَوْزَ بِالْجَنَّةِ",
+              "latin": "āllh akbr āllh akbr āllh akbr w llh ālḥmd lā ilh ilā āllh, wḥdh ṣdq w‘dh wnṣr ‘bdh whzm ālaḥzāb wḥdh. lā ilh ilā āllh wḥdh lā syryk lh, lh ālmlk wlh ālḥmd whw ‘lā kl syy’ qdyr. āllhm lā mān‘ lmā a‘ṭyt wlā m‘ṭy lmā mn‘t wlā ynf‘ dzā āljd mnk āljd. wāa‘uwdzu bika min sakhaṭika waālnnaāri wamaā yuqarribuniy iilayhaā min qawlin āw fi‘lin āw ‘amalin . allāhumma binuwrika āhtadaynaā wabifaḍlika āstaghnaynaā wabini‘matika kafaānaā wa‘aṭaā’ika waiiḥsaānika āṣbaḥnaā wāamsaynaā ānta ālāwwalu falaā qabalaka syay’un waālākhiru falaā ba‘daka syay’un waālẓẓaāhiru falaā syay’a fawqaka waālbaāṭinu falaā syay’a duwnaka na‘uwdzu bika mina ālfasaādi waālkasali wa‘adzaābi ālqabri wafitnahi ālghinaā wanasāluka ālfawza biāljannahi",
+              "terjemahan": "Allah Maha Besar, Allah Maha Besar, Allah Maha Besar Segala puji hanya untuk Allah. Tidak ada Tuhan selain Allah Yang Maha Esa, yang menepati janjiNya, menolong hambaNya dan menghancurkan musuh dengan ke Esaan Nya. Tiada Tuhan yang disembah selain Allah. Dan kami tidak menyembah selain dari Dia dengan ikhlas tunduk dan patuh pada agama sekalipun orang orang kafir benci. Ya Allah aku mohon padaMu petunjuk, pemeliharaan, penjagaan dan kekayaan. Ya Allah, padaMu lah segala puji seperti yang kami ucapkan bahkan lebih baik dari yang kami sendiri ucapkan. Ya Allah, kami mohon padaMu ridho dan surga dan aku berlindung padaMu dari murkaMu dan neraka, dan apapun yang kekal yang mendekatkan daku kepadanya, baik ucapan, perbuatan maupun pekerjaan. Ya Allah, hanya dengan nur cahayaMu kami ini mendapat petunjuk, dengan pemberianMu kami merasa cukup, dalam naunganMu, nikmatMu, anugerahMu dan kebajikannMu jualah kami ini berada diwaktu pagi dan petang. Engkaulah yang mula pertama, tidak ada suatupun yang ada sebelumMu dan Engkau pulalah yang paling akhir dan tidak ada sesuatupun yang ada sebelumMu dan Engkau pulalah yang paling akhir dan tidak ada sesuatupun yang ada dibelakangMu. Engkaulah yang dzahir, maka tidak ada sesuatupun yang mengatasi Engkau. Engkau pulalah yang batin, maka tidak ada sesuatupun menghalangi Engkau. Kami Engkau . Engkau pulalah yang batin , maka tidak ada sesuatupun menghalangi Engkau . Kami berlindung padaMu dari pailit, malas,siksa kubur dan fitnah kekayaan serta kami mohon padaMu kemenangan memperoleh surga."
+            }
+          },
+          {
+            "doaDuaPilarHijauPutaran6": {
+              "doaName": "Putaran 6: Doa di antara Dua Pilar Hijau",
+              "ar": "رَبِّ اغْفِرْ وَارْحَمْ وَأَعْفُ وَتَكْرَمُ وَتَجَاوَزْ عَمَّا تَعْلَمُ إِنَّكَ أَنْتَ الْأَعَزُّ الْأَكْرَمُ تَعْلَمُ مَا لَا نَعْلَمُ إِنَّكَ أَنْتَ اللَّهُ الْأَعَزُّ الْأَكْرَمُ",
+              "latin": "rabbi āghfir waārḥam wāa‘fu watakramu watajaāwaz ‘ammaā ta‘lamu iinnaka ānta ālā‘azzu ālākramu ta‘lamu maā laā na‘lamu iinnaka ānta allāhu ālā‘azzu ālākramu",
+              "terjemahan": "Ya Allah ampunilah, sayangilah, maafkanlah, bermurah hatilah dan hapuskanlah apa apa yang Engkau ketahui. Sesungguhnya Engkau Maha Mengetahui apa apa yang kami sendiri tidak tahu. Sesungguhnya Engkau Ya Allah Maha Mulia dan Maha Pemurah."
+            }
+          },
+          {
+            "doaAntaraPilarHijauDanBukitSafaPutaran6": {
+              "doaName": "Putaran 6: Doa antara Pilar Hijau dan Bukit Safa",
+              "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا وَمَنْ تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ",
+              "latin": "iinna ālṣṣafaā waālmarwaha min sya‘aāiiri allāhi faman ḥajja ālbayta āwi ā‘tamara falaā junaāḥa ‘alayhi ān yaṭṭawwafa bihimaā waman taṭawwa‘a khayranā faiinna allāha syaākirun ‘aliymun",
+              "terjemahan": "Sesungguhnya Shafa dan Marwah sebagian dari syiar syiar (tanda kebesaran) Allah. Maka barang siapa yang beribadah haji ke Baitullah ataupun berumrah, maka tidak ada dosa baginya berkeliling (mengerjakan sa’i antara keduanya). Dan barang siapa. mengerjakan sesuatu kebajikan dengan kerelaan hati, maka sesungguhnya Allah Maha Menerima Kebaikan lagi Maha Mengetahui."
+            }
+          },
+          {
+            "doaAntaraBukitSafaDanPilarHijauPutaran7": {
+              "doaName": "Putaran 7: Doa antara Bukit Safa dan Pilar Hijau",
+              "ar": "الله أكبر الله أكبر الله أكبر كبيراً , والحمد لله كثيراً , اللهم حبب إليَّ الإيمان وزينه في قلبي وكره إليَّ الكفر والفسوق والعصيان واجعلني من الراشدين",
+              "latin": "āllh akbr āllh akbr āllh akbr kbyrān , wālḥmd llh ktsyrān , āllhm ḥbb ilyya āliymān wzynh fy qlby wkrh ilyya ālkfr wālfswq wāl‘ṣyān wāj‘lny mn ālrāsydyn",
+              "terjemahan": "Allah Maha Besar Allah Maha Besar Allah Maha Besar. Segala puji kembali kepada Allah. Ya Allah cintakanlah aku kepada iman, hiaskanlah ia dikalbuku. Bencikanlah padaku perbuatan kufur, fasiq dan durhaka. Dan masukkanlah pula aku dalam golongan orang yang mendapat petunjuk."
+            }
+          },
+          {
+            "doaDuaPilarHijauPutaran7": {
+              "doaName": "Putaran 7: Doa di antara Dua Pilar Hijau",
+              "ar": "رَبِّ اغْفِرْ وَارْحَمْ وَأَنْتَ خَيْرُ الرَّاحِمِينَ تَعْلَمُ مَا فِي قُلُوبِ الْعَالَمِينَ وَمَا لَيْسَ فِي قُلُوبِهِمْ أَنْتَ عَلِيمٌ بِالْغَيْبِ وَالشَّهَادَةِ إِنَّكَ أَنْتَ الْحَكِيمُ الْعَلِيمُ",
+              "latin": "rabbi āghfir waārḥam wāanta khayru ālrraāḥimiyna ta‘lamu maā fiy quluwbi āl‘aālamiyna wamaā laysa fiy quluwbihim ānta ‘aliymun biālghaybi waālsysyahaādahi iinnaka ānta ālḥakiymu āl‘aliymu",
+              "terjemahan": "Ya Allah ampunilah, sayangilah, maafkanlah, bermurah hatilah dan hapuskanlah apa apa yang Engkau ketahui. Sesungguhnya Engkau Maha Mengetahui apa apa yang kami sendiri tidak tahu. Sesungguhnya Engkau Ya Allah Maha Mulia dan Maha Pemurah."
+            }
+          },
+          {
+            "doaAntaraPilarHijauDanBukitMarwahPutaran7": {
+              "doaName": "Putaran 7: Doa antara Pilar Hijau dan Bukit Marwah",
+              "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ۚ وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ",
+              "latin": "iinna ālṣṣafaā waālmarwaha min sya‘aāiiri allāhi faman ḥajja ālbayta āwi ā‘tamara falaā junaāḥa ‘alayhi ān yaṭṭawwafa bihimaā waman taṭawwa‘a khayranā faiinna allāha syaākirun ‘aliymun",
+              "terjemahan": "Sesungguhnya Shafa dan Marwah sebagian dari syiar syiar (tanda kebesaran) Allah. Maka barang siapa yang beribadah haji ke Baitullah ataupun berumrah, maka tidak ada dosa baginya berkeliling (mengerjakan sa’i antara keduanya). Dan barang siapa. mengerjakan sesuatu kebajikan dengan kerelaan hati, maka sesungguhnya Allah Maha Menerima Kebaikan lagi Maha Mengetahui."
+            }
+          },
+          {
+            "doaDiBukitMarwah": {
+              "doaName": "Doa di Bukit Marwah",
+              "ar": "اللَّهُمَّ يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ. اللَّهُمَّ إِنِّي أَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ وَعَزَائِمَ مَغْفِرَتِكَ وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ وَالْفَوْزَ بِالْجَنَّةِ وَالنَّجَاةَ مِنَ النَّارِ. اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى، وَالْعَفَافَ، وَالْغِنَى. اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ. اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ الْخَيْرِ كُلِّهِ مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ. اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ.",
+              "latin": "allāhumma yaā muqalliba ālquluwbi tsabbit qalbiy ‘alaā diynika. allāhumma iinniy āsāluka muwjibaāti raḥmatika wa‘azaāiima maghfiratika waālssalaāmaha min kulli iitsmin waālfawza biāljannahi waālnnajaāha mina ālnnaāri. allāhumma iinniy āsāluka ālhudaā waālttuqaā, waāl‘afaāfa, waālghinaā. allāhumma ā‘inniy ‘alaā dzikrika wasyukrika waḥusni ‘ibaādatika. allāhumma iinniy āsāluka min ālkhayri kullihi maā ‘alimtu minhu wamaā lam ā‘lam. allāhumma iinniy āsāluka āljannaha wamaā qarraba iilayhaā min qawlin āw ‘amalin, wāa‘uwdzu bika mina ālnnaāri wamaā qarraba iilayhaā min qawlin āw ‘amalin.",
+              "terjemahan": "Ya Allah Zat yang membolak balikkan hati, teguhkanlah hati kami di atas agama Mu. Ya Allah, sesungguhnya aku memohon kepada Mu sebuah wasilah yang dapat mengantarkanku untuk mendapatkan rahmat Mu, ampunan Mu, selamat dari berbagai macam dosa, memasukkan ke surga, dan selamat dari neraka Jahanam. Ya Allah, sesungguhnya aku memohon kepada Mu petunjuk, takwa, terjaga (dari perbuatan yang merusak kehormatan), dan kekayaan. Ya Allah, bantulah aku untuk mengingat Mu (berzikir), dan bersyukur kepada Mu, dan khususnya memperbaiki ibadah kepada Mu. Ya Allah, aku memohon kepada Mu seluruh kebaikan yang aku ketahui atau yang tidak aku ketahui. Ya Allah, sesungguhnya aku memohon kepada Mu surga dan hal hal yang dapat mendekatkanku kepadanya berupa ucapan dan perbuatan, dan aku berlindung kepada Mu dari api neraka dan hal hal yang dapat mengantarkan aku kepadanya, baik ucapan maupun perbuatan."
+            }
+          }
+        ],
+        "tahalul": [
+          {
+            "doaAkanMencukurRambut": {
+              "doaName": "Doa Akan Mencukur Rambut",
+              "ar": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَالْحَمْدُ لِلَّهِ عَلَى مَا هَدَانَا وَالْحَمْدُ لِلَّهِ عَلَى مَآنْعَمَ بِهِ عَلَيْنَا, اللَّهُمَّ هَذِهِ ناصِيَتِي فَتَقَبَّلْ مِنِّي وَاعْفُ عَن ذُنُوبِي, اللَّهُمَّ اغْفِرْ لِي وَلِلْمُحْلِقِينَ وَالْمُقَصِّرِينَ, يَاوَاسِعِ الْمَغْفِرَةِ اللَّهُمَّ اثْبُتْ لِي بِكُلِّ شَعْرَةٍ حَسَنَةً وَأَمْحُ عَنِّي بِهَا سَيِّئَةً. وَارْفَعْ لِي بِهَا عِنْدَكَ دَرَجَةً",
+              "latin": "allāhu ākbaru allāhu ākbaru allāhu ākbaru waālḥamdu lillahi ‘alaā maā hadaānaā waālḥamdu lillahi ‘alaā maān‘ama bihi ‘alaynaā, allāhumma hadzihi nāṣiyatiy fataqabbal minniy waā‘fu ‘an dzunuwbiy, allāhumma āghfir liy walilmuḥliqiyna waālmuqaṣṣiriyna, yaāwaāsi‘i ālmaghfirahi allāhumma ātsbut liy bikulli sya‘rahin ḥasanahan wāamḥu ‘anniy bihaā sayyiiahan. waārfa‘ liy bihaā ‘indaka darajahan",
+              "terjemahan": "Allah Maha Besar, Allah Maha Besar, Allah Maha Besar. Segala puji bagi Allah yang telah memberi petunjuk kepada kita dan segala puji Bagi Allah tentang apa apa yang telah Allah karuniakan kepada kami. Ya Allah ini ubun ubunku, maka terimalah dariku (amal perbuatanku) dan ampunilah dosa dosaku. Ya Allah ampunilah orang orang yang mencukur dan memendekkan rambutnya wahai Tuhan yang Maha Luas ampunan Nya. Ya Allah tetapkanlah untuk diriku setiap helai rambut kebajikan dan hapuskanlah untuk ku dengan setiap helai rambut ke jelekan. Dan angkatlah derajatku di sisimu"
+            }
+          },
+          {
+            "doaSetelahSelesaiMencukurRambut": {
+              "doaName": "Doa Setelah Selesai Mencukur Rambut",
+              "ar": "ٱلْحَمْدُ لِلَّهِ ٱلَّذِى قَضَىٰ عَنَّا مَنَاسِكَنَا. ٱللَّهُمَّ ٱرْزُقْنَا إِيمَانًا وَيَقِينًا وَعَوْنًا وَاعْفِرْ لَنَا وَلِوَٰلِدَيْنَا وَلِسَائِرِ ٱلْمُسْلِمِينَ وَٱلْمُسْلِمَٰتِ",
+              "latin": "alḥamdu lillahi alladziā qaḍaāā ‘annaā manaāsikanaā. alllahumma arzuqnaā iiymaānanā wayaqiynanā wa‘awnanā waā‘fir lanaā waliwaālidaynaā walisaāiiri almuslimiyna wālmuslimaāti",
+              "terjemahan": "Segala puji bagi Allah yang telah menyelesaikan manasik kami, Ya Allah tambahkanlah kepada kami iman, keyakinan dan pertolongan dan ampunilah kami, kedua orang tua kami dan seluruh kaum muslimin dan muslimat."
+            }
+          }
+        ],
+        "keluarMasjid": [
+          {
+            "keluarMasjidilHaram": {
+              "doaName": "Keluar Masjidil Haram",
+              "ar": "بِسْمِ اللَّهِ وَالْحَمْدُ لِلَّهِ وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ . اللَّهُمَّ اعْصِمْنِي مِنَ الشَّيْطَانِ الرَّجِيمِ .",
+              "latin": "bismi allāhi waālḥamdu lillahi waālṣṣalaāhu waālssalaāmu ‘alaā rasuwli allāhi allāhumma iinniy āsāluka min faḍlika . allāhumma ā‘ṣimniy mina ālsysyayṭaāni ālrrajiymi .",
+              "terjemahan": "(aku keluar masjid ini) dengan nama Allah disertai dengan segala puji bagi Allah serta shalawat dan salam untuk Rasulullah.”Wahai Tuhanku, sesungguhnya aku memohon kepada Mu akan segala keutamaan Mu. Ya Allah lindungilah aku dari godaan syaitan yang terkutuk"
             }
           }
         ]
