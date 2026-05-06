@@ -14,7 +14,8 @@ import type {
 } from '../types/manasik.types'
 
 export function extractYouTubeId(url: string): string {
-  const regex = /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([^&\n?#]+)/
+  const regex =
+    /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/|youtube\.com\/shorts\/)([^&\n?#/]+)/
   const match = url.match(regex)
 
   return match?.[1] ?? ''
@@ -56,21 +57,23 @@ function normalizeVideoItem(item: RawVideoItem, index: number): VideoItem {
   }
 }
 
-function normalizeVideoSubCategory(entry: RawVideoSubCategory): VideoSubCategory | null {
-  const [subCategoryId, rawItems] = Object.entries(entry)[0] ?? []
+function normalizeVideoSubCategory(entry: RawVideoSubCategory): VideoSubCategory[] {
+  return Object.entries(entry).flatMap(([subCategoryId, rawItems]) => {
+    if (!subCategoryId || !Array.isArray(rawItems)) {
+      return []
+    }
 
-  if (!subCategoryId || !Array.isArray(rawItems)) {
-    return null
-  }
+    const items = rawItems.map((item, index) => normalizeVideoItem(item, index))
 
-  const items = rawItems.map((item, index) => normalizeVideoItem(item, index))
-
-  return {
-    id: subCategoryId,
-    label: formatSubCategoryLabel(subCategoryId),
-    videoCount: items.length,
-    items,
-  }
+    return [
+      {
+        id: subCategoryId,
+        label: formatSubCategoryLabel(subCategoryId),
+        videoCount: items.length,
+        items,
+      },
+    ]
+  })
 }
 
 function normalizeBukuItem(item: RawBukuItem, index: number): BukuItem {
@@ -90,9 +93,7 @@ function normalizeManasikData(rawData: RawManasikEntry[] | null): ManasikData | 
   }
 
   return {
-    videoSubCategories: (root.video ?? [])
-      .map((entry) => normalizeVideoSubCategory(entry))
-      .filter((entry): entry is VideoSubCategory => entry !== null),
+    videoSubCategories: (root.video ?? []).flatMap((entry) => normalizeVideoSubCategory(entry)),
     bukuItems: (root.buku ?? []).map((item, index) => normalizeBukuItem(item, index)),
   }
 }

@@ -12,10 +12,7 @@ interface ManasikCategoryViewProps {
   activeTab: 'video' | 'buku'
 }
 
-export function ManasikCategoryView({
-  videoSubCategories,
-  activeTab,
-}: ManasikCategoryViewProps) {
+export function ManasikCategoryView({ videoSubCategories, activeTab }: ManasikCategoryViewProps) {
   const navigate = useNavigate()
 
   return (
@@ -31,7 +28,7 @@ export function ManasikCategoryView({
             <GraduationCap className="h-6 w-6" />
           </div>
           <div className="space-y-1.5">
-            <p className="text-lg font-bold tracking-[-0.02em]">Media Haji Guidance</p>
+            <p className="text-lg font-bold tracking-[-0.02em]">Media</p>
             <p className="text-sm leading-6 text-white/80">
               Pilih kategori video untuk membuka pemutar dan playlist pembelajaran.
             </p>
