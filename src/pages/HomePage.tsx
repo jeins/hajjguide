@@ -1,4 +1,4 @@
-import { BookMarked, MapPinned, RefreshCw, Scroll, ScrollText } from 'lucide-react'
+import { BookMarked, Landmark, RefreshCw, Scroll, ScrollText } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 
 import { Button, Card } from '@/components/ui'
@@ -41,13 +41,13 @@ const quickActions: QuickAction[] = [
     accentClassName: 'from-[#fff8ea] via-white to-[#fffdfa]',
   },
   {
-    label: 'Ziyarah',
-    description: 'Lokasi penting untuk dikunjungi.',
-    route: '/ziyarah',
-    icon: MapPinned,
+    label: 'Ziarah',
+    description: 'Jelajahi lokasi-lokasi bersejarah di Makkah dan Madinah.',
+    route: '/ziarah',
+    icon: Landmark,
     badge: 'Lokasi',
     className: 'md:col-span-2 md:row-span-1',
-    accentClassName: 'from-[#edf7f4] via-white to-[#fbfefd]',
+    accentClassName: 'from-[#fff3d2] via-white to-[#fffaf0]',
   },
   {
     label: 'Media',

@@ -101,18 +101,6 @@ function normalizeDoaItem(
   }
 }
 
-function isSubCategoryEntry(
-  entry: RawDoaEntry | RawDoaSubCategoryEntry | RawDoaItem
-): entry is RawDoaSubCategoryEntry {
-  if (isDirectDoaItem(entry)) {
-    return false
-  }
-
-  const firstValue = Object.values(entry)[0]
-
-  return Array.isArray(firstValue)
-}
-
 function isDirectDoaItem(
   entry: RawDoaEntry | RawDoaSubCategoryEntry | RawDoaItem
 ): entry is RawDoaItem {
@@ -121,6 +109,10 @@ function isDirectDoaItem(
     typeof (entry as RawDoaItem).latin === 'string' &&
     typeof (entry as RawDoaItem).ar === 'string'
   )
+}
+
+function isDoaEntry(entry: RawDoaEntry | RawDoaSubCategoryEntry | RawDoaItem): entry is RawDoaEntry {
+  return !isDirectDoaItem(entry) && Object.values(entry).every((value) => !Array.isArray(value))
 }
 
 function slugify(value: string): string {
@@ -149,41 +141,46 @@ function normalizeCategories(rawCategories: RawCategoryEntry[] | null): DoaCateg
     let currentIndex = 0
 
     rawEntries.forEach((entry) => {
-      if (isSubCategoryEntry(entry)) {
-        const [subCategoryId, subCategoryEntries] = Object.entries(entry)[0] ?? []
+      if (!isDirectDoaItem(entry)) {
+        const subCategoryEntries = Object.entries(entry).filter(([, value]) => Array.isArray(value))
 
-        if (!subCategoryId || !Array.isArray(subCategoryEntries)) {
+        if (subCategoryEntries.length > 0) {
+          subCategoryEntries.forEach(([subCategoryId, rawSubCategoryEntries]) => {
+            const subCategoryLabel = formatCategoryLabel(subCategoryId)
+            const items = rawSubCategoryEntries
+              .map((subEntry: RawDoaEntry | RawDoaItem) =>
+                normalizeDoaItem(
+                  subEntry,
+                  currentIndex++,
+                  categoryId,
+                  categoryLabel,
+                  subCategoryId,
+                  subCategoryLabel
+                )
+              )
+              .filter((item: DoaItem | null): item is DoaItem => item !== null)
+
+            subCategories.push({
+              id: subCategoryId,
+              label: subCategoryLabel,
+              items,
+              totalCount: items.length,
+            })
+          })
+
           return
         }
-
-        const subCategoryLabel = formatCategoryLabel(subCategoryId)
-        const items = subCategoryEntries
-          .map((subEntry) =>
-            normalizeDoaItem(
-              subEntry,
-              currentIndex++,
-              categoryId,
-              categoryLabel,
-              subCategoryId,
-              subCategoryLabel
-            )
-          )
-          .filter((item): item is DoaItem => item !== null)
-
-        subCategories.push({
-          id: subCategoryId,
-          label: subCategoryLabel,
-          items,
-          totalCount: items.length,
-        })
-        return
       }
 
       if (isDirectDoaItem(entry)) {
         containsDirectEntries = true
+        flatEntries.push(entry)
+        return
       }
 
-      flatEntries.push(entry)
+      if (isDoaEntry(entry)) {
+        flatEntries.push(entry)
+      }
     })
 
     if (flatEntries.length > 0) {

@@ -10,7 +10,7 @@ interface RouteHandle {
   showBack?: boolean
 }
 
-const rootTabs = new Set(['/', '/doa', '/panduan', '/media', '/ziyarah'])
+const rootTabs = new Set(['/', '/doa', '/panduan', '/media', '/ziarah', '/ziyarah'])
 
 export function TopBar() {
   const matches = useMatches()

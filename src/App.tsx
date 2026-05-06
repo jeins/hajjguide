@@ -3,6 +3,7 @@ import {
   createHashRouter,
   Navigate,
   RouterProvider,
+  useLocation,
   useParams,
 } from 'react-router-dom'
 
@@ -34,6 +35,12 @@ function LegacyManasikVideoRedirect() {
   const target = subCategoryId ? `/media/video/${subCategoryId}` : '/media/video'
 
   return <Navigate to={target} replace />
+}
+
+function LegacyZiyarahRedirect() {
+  const location = useLocation()
+
+  return <Navigate to={location.pathname.replace(/^\/ziyarah/, '/ziarah')} replace />
 }
 
 function RouteFallback() {
@@ -113,11 +120,40 @@ const router = createHashRouter([
         },
       },
       {
-        path: 'ziyarah',
+        path: 'ziarah',
         element: <ZiyarahPage />,
         handle: {
-          title: 'Ziyarah',
+          title: 'Ziarah',
+          showBack: false,
         },
+      },
+      {
+        path: 'ziarah/:city',
+        element: <ZiyarahPage />,
+        handle: {
+          title: 'Ziarah',
+          showBack: false,
+        },
+      },
+      {
+        path: 'ziarah/:city/:placeId',
+        element: <ZiyarahPage />,
+        handle: {
+          title: 'Ziarah',
+          showBack: true,
+        },
+      },
+      {
+        path: 'ziyarah',
+        element: <LegacyZiyarahRedirect />,
+      },
+      {
+        path: 'ziyarah/:city',
+        element: <LegacyZiyarahRedirect />,
+      },
+      {
+        path: 'ziyarah/:city/:placeId',
+        element: <LegacyZiyarahRedirect />,
       },
       {
         path: 'amalan',

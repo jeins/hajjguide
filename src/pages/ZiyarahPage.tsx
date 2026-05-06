@@ -1,68 +1,122 @@
-import { MapPinned, RefreshCw } from 'lucide-react'
+import { AlertCircle, MapPin, WifiOff } from 'lucide-react'
+import { useEffect, useMemo } from 'react'
+import { useNavigate, useParams } from 'react-router-dom'
 
-import { Badge, Button, Card, EmptyState, SkeletonCard } from '@/components/ui'
-import { useJsonCache } from '@/hooks/useJsonCache'
-import type { ZiyarahItem } from '@/types'
+import { Card, EmptyState } from '@/components/ui'
+import {
+  useZiarahData,
+  type ZiarahCity,
+  type ZiarahPlace,
+  ZiarahDetailView,
+  ZiarahListView,
+  ZiarahSkeleton,
+} from '@/features/ziarah'
+import { useAppStore } from '@/store/useAppStore'
 
-function getZiyarahDescription(
-  error: 'offline-no-cache' | 'fetch-failed' | null,
-  count: number
-): string {
-  if (error === 'offline-no-cache') {
-    return count > 0
-      ? 'Offline · menampilkan data ziyarah yang sudah tersimpan.'
-      : 'Buka koneksi internet untuk memuat data ziyarah ini pertama kali.'
-  }
-
-  if (error === 'fetch-failed') {
-    return 'Data ziyarah belum bisa diperbarui. Coba lagi sebentar lagi.'
-  }
-
-  return `File /public/data/ziyarah.json tersedia dan saat ini berisi ${count} item.`
+function isZiarahCity(value: string | undefined): value is ZiarahCity {
+  return value === 'makkah' || value === 'madinah'
 }
 
 export function ZiyarahPage() {
-  const { data, error, isLoading, refresh } = useJsonCache<ZiyarahItem[]>(
-    'ziyarah',
-    '/data/ziyarah.json'
-  )
+  const navigate = useNavigate()
+  const { city: cityParam, placeId } = useParams()
+  const setLayoutState = useAppStore((state) => state.setLayoutState)
+  const resetLayoutState = useAppStore((state) => state.resetLayoutState)
+  const { data, isLoading, error, isOffline, refresh } = useZiarahData()
 
-  return (
-    <div className="space-y-4 pb-4">
+  const isDetailRoute = typeof placeId === 'string'
+  const hasCitySegment = cityParam !== undefined
+  const validCity = isZiarahCity(cityParam) ? cityParam : null
+  const activeCity: ZiarahCity = validCity ?? 'makkah'
+
+  const currentPlace = useMemo(() => {
+    if (!data || !validCity || !placeId) {
+      return null
+    }
+
+    return data[validCity].find((place) => place.id === placeId) ?? null
+  }, [data, placeId, validCity])
+
+  useEffect(() => {
+    setLayoutState({
+      title: isDetailRoute ? '' : 'Ziarah',
+      showBack: isDetailRoute,
+      backPath: null,
+      actions: [],
+      hideBottomNav: false,
+    })
+  }, [isDetailRoute, setLayoutState])
+
+  useEffect(() => resetLayoutState, [resetLayoutState])
+
+  if (isLoading && !data) {
+    return <ZiarahSkeleton variant={isDetailRoute ? 'detail' : 'list'} />
+  }
+
+  if (error && !data) {
+    return (
       <Card>
-        <div className="flex items-center justify-between gap-3">
-          <div className="space-y-2">
-            <Badge>Ziyarah</Badge>
-            <h1 className="text-lg font-bold tracking-[-0.02em] text-[var(--color-text)]">
-              Lokasi Ziyarah
-            </h1>
-            <p className="text-sm leading-6 text-[var(--color-text-muted)]">
-              Placeholder card Nusuk-style untuk daftar tempat ziyarah yang akan diisi pada fase
-              berikutnya.
-            </p>
-          </div>
-          <Button
-            variant="ghost"
-            size="sm"
-            leftIcon={<RefreshCw className="h-4 w-4" />}
-            onClick={() => void refresh()}
-          >
-            Refresh
-          </Button>
-        </div>
+        <EmptyState
+          icon={
+            isOffline ? <WifiOff className="h-6 w-6" /> : <AlertCircle className="h-6 w-6" />
+          }
+          title={isOffline ? 'Tidak Ada Koneksi' : 'Gagal Memuat Data'}
+          description={error}
+          action={{
+            label: 'Coba Lagi',
+            onClick: () => void refresh(),
+          }}
+        />
       </Card>
+    )
+  }
 
-      {isLoading && !data ? (
-        <SkeletonCard size="lg" />
-      ) : (
+  if (!data) {
+    return null
+  }
+
+  if (hasCitySegment && !validCity) {
+    return (
+      <Card>
+        <EmptyState
+          icon={<MapPin className="h-6 w-6" />}
+          title="Kota Tidak Ditemukan"
+          description="Rute ziarah yang Anda buka tidak tersedia."
+          action={{
+            label: 'Kembali ke Daftar Ziarah',
+            onClick: () => navigate('/ziarah'),
+          }}
+        />
+      </Card>
+    )
+  }
+
+  if (isDetailRoute) {
+    if (!currentPlace) {
+      return (
         <Card>
           <EmptyState
-            icon={<MapPinned className="h-6 w-6" />}
-            title="Data ziyarah masih kosong"
-            description={getZiyarahDescription(error, data?.length ?? 0)}
+            icon={<MapPin className="h-6 w-6" />}
+            title="Lokasi Tidak Ditemukan"
+            description="Lokasi ziarah yang Anda buka belum tersedia pada data lokal."
+            action={{
+              label: 'Kembali ke Daftar Ziarah',
+              onClick: () => navigate('/ziarah'),
+            }}
           />
         </Card>
-      )}
-    </div>
+      )
+    }
+
+    return <ZiarahDetailView place={currentPlace} />
+  }
+
+  return (
+    <ZiarahListView
+      data={data}
+      activeCity={activeCity}
+      onChangeCity={(city) => navigate(`/ziarah/${city}`)}
+      onSelectPlace={(place: ZiarahPlace) => navigate(`/ziarah/${place.city}/${place.id}`)}
+    />
   )
 }
