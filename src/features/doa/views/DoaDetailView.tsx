@@ -1,10 +1,7 @@
 import { useRef } from 'react'
 
-import { useAppStore } from '@/store/useAppStore'
-
 import { DoaContent } from '../components/DoaContent'
 import { DoaNavBar } from '../components/DoaNavBar'
-import { FontSizeControl } from '../components/FontSizeControl'
 import type { DoaCategory, DoaItem } from '../types/doa.types'
 
 interface DoaDetailViewProps {
@@ -14,8 +11,8 @@ interface DoaDetailViewProps {
 }
 
 export function DoaDetailView({ category, item, onNavigate }: DoaDetailViewProps) {
-  const doaFontSize = useAppStore((state) => state.doaFontSize)
   const touchStartXRef = useRef<number | null>(null)
+  const arabicFontSize = 26
 
   return (
     <div
@@ -43,8 +40,7 @@ export function DoaDetailView({ category, item, onNavigate }: DoaDetailViewProps
       }}
     >
       <div className="space-y-5">
-        <DoaContent item={item} fontSize={doaFontSize} />
-        <FontSizeControl />
+        <DoaContent item={item} fontSize={arabicFontSize} />
       </div>
 
       <DoaNavBar

@@ -15,11 +15,9 @@ interface LayoutState {
 interface AppState {
   activeTab: AppTab
   theme: AppTheme
-  doaFontSize: number
   layout: LayoutState
   setActiveTab: (tab: AppTab) => void
   setTheme: (theme: AppTheme) => void
-  setDoaFontSize: (size: number) => void
   setLayoutState: (layout: Partial<LayoutState>) => void
   resetLayoutState: () => void
 }
@@ -35,11 +33,9 @@ const defaultLayoutState: LayoutState = {
 export const useAppStore = create<AppState>((set) => ({
   activeTab: 'home',
   theme: 'light',
-  doaFontSize: 32,
   layout: defaultLayoutState,
   setActiveTab: (activeTab) => set({ activeTab }),
   setTheme: (theme) => set({ theme }),
-  setDoaFontSize: (doaFontSize) => set({ doaFontSize }),
   setLayoutState: (layout) =>
     set((state) => ({
       layout: {
